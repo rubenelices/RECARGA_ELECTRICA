@@ -23,6 +23,8 @@ cd codigo
 
 Todos los programas se ejecutan desde la carpeta `codigo/` y escriben en `codigo/resultados/`. Los resultados del informe ya están en esa carpeta, así que no hace falta recalcularlos para consultarlos.
 
+**Comprobación rápida.** `python ejecutar_todo.py` lanza los experimentos más rápidos (el ejemplo, Madrid, rc105-5, rc102-10 y el análisis de la tabla 7) y compara cada resultado con la cifra del informe. Tarda menos de dos minutos.
+
 ## Qué programa da cada cifra
 
 | Apartado del informe | Comando | Tiempo aproximado |
@@ -52,6 +54,7 @@ RECARGA_ELECTRICA/
 │   ├── cotas.py                cotas de vehículos y estaciones
 │   ├── rutas_exacto.py         enumeración de rutas y partición de conjuntos
 │   ├── verificar.py            comprobación independiente de las rutas
+│   ├── ejecutar_todo.py        comprobación rápida de las cifras del informe
 │   ├── ...                     programas de cada experimento (tabla de arriba)
 │   ├── tabla7_articulo.csv     tabla 7 de Schiffer y Walther (2017), transcrita
 │   ├── datos/

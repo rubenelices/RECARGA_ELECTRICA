@@ -54,6 +54,7 @@ El detalle de cada resultado está en [Resultados](docs/resultados.md).
 | [`cotas.py`](codigo/cotas.py) | Cotas inferiores del número de vehículos y de estaciones |
 | [`rutas_exacto.py`](codigo/rutas_exacto.py) | Segundo método exacto: enumeración de rutas y partición de conjuntos |
 | [`verificar.py`](codigo/verificar.py) | Comprobación independiente de la hora, la batería y la mercancía de cada ruta |
+| [`ejecutar_todo.py`](codigo/ejecutar_todo.py) | Comprobación rápida de las cifras principales del informe |
 | [`ejemplo_informe2.py`](codigo/ejemplo_informe2.py) | Ejemplo de cinco clientes |
 | [`caso_madrid.py`](codigo/caso_madrid.py) | Caso de los doce municipios de Madrid |
 | [`validacion_schneider.py`](codigo/validacion_schneider.py), [`validacion_rutas.py`](codigo/validacion_rutas.py) | Validación con las instancias originales |
@@ -67,14 +68,22 @@ Requisitos: Python 3.10 o posterior.
 ```bash
 pip install -r requirements.txt
 cd codigo
-python ejemplo_informe2.py
+python ejecutar_todo.py
 ```
 
-Eso resuelve las cuatro variantes del ejemplo en unos segundos y deja la tabla y la figura en `codigo/resultados/`. Para el caso de Madrid:
+En menos de dos minutos resuelve el ejemplo, el caso de Madrid, rc105-5 y rc102-10, y compara cada resultado con la cifra del informe:
 
-```bash
-python caso_madrid.py calcular
 ```
+[OK] Ejemplo de cinco clientes (4.6): cuatro variantes: 208.76 / 206.96 / 174.71 / 174.71 km (3 s)
+[OK] Caso de Madrid (4.7): 80 km y tres cargadores: 346.64 frente a 324.98 km (6 s)
+[OK] Validación con rc105-5 (4.5): rc105-5: 241.3 / 233.77 / 228.95 / 227.18 (73 s)
+[OK] rc102-10 y la reducción (29) (4.5): rc102-10: 388,01 frente a 407,20 del artículo (0 s)
+[OK] Resumen de la tabla 7 (4.3): recarga parcial: 12 instancias distintas (0 s)
+[OK] Columna de estaciones de la tabla 7 (4.3): columna st.: 72 de 72 (0 s)
+Todas las cifras coinciden con el informe.
+```
+
+Los experimentos largos (días simulados, tiempos y validación completa) y el programa que da cada cifra están en [Reproducirlo](docs/reproducir.md).
 
 ## Documentación
 

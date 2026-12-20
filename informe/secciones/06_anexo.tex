@@ -1,6 +1,14 @@
 \chapter{Código y reproducción de los resultados}\label{sec:anexo}
 
-El código se entrega en un archivo aparte, \texttt{Codigo\_ELRP-TWPR.zip}. Está escrito en Python y usa el solucionador libre HiGHS. El archivo \texttt{LEEME.md} explica cómo instalarlo y qué programa genera cada cifra; la tabla~\ref{tab:codigo} resume los principales.
+El código está en el repositorio \url{https://github.com/rubenelices/RECARGA_ELECTRICA}, junto con los datos, los resultados y las instrucciones. Es la versión de referencia; el archivo \texttt{Codigo\_ELRP-TWPR.zip} que acompaña a este informe contiene el mismo código. Está escrito en Python y usa el solucionador libre HiGHS.
+
+Para ejecutarlo basta con instalar las dependencias y lanzar la comprobación rápida desde la carpeta \texttt{codigo}:
+\begin{verbatim}
+pip install -r requirements.txt
+cd codigo
+python ejecutar_todo.py
+\end{verbatim}
+Esa orden resuelve el ejemplo, el caso de Madrid, la instancia rc105-5 y rc102-10, y compara cada resultado con la cifra del informe. La página \path{docs/reproducir.md} del repositorio indica qué programa genera cada cifra y cuánto tarda; la tabla~\ref{tab:codigo} resume los principales.
 
 \begin{table}[htbp]
 \centering\small
@@ -13,6 +21,7 @@ El código se entrega en un archivo aparte, \texttt{Codigo\_ELRP-TWPR.zip}. Est�
 \texttt{cotas.py} & Cotas inferiores de vehículos y de estaciones & Apartado~\ref{sec:metodo} \\
 \texttt{rutas\_exacto.py} & Enumeración de rutas y partición de conjuntos & Apartado~\ref{sec:metodo} \\
 \texttt{verificar.py} & Comprobación independiente de hora, batería y mercancía & Todos los casos \\
+\texttt{ejecutar\_todo.py} & Comprobación rápida de las cifras principales del informe & Este anexo \\
 \texttt{validacion\_schneider.py}, \texttt{validacion\_rutas.py} & Instancias originales de 5, 10 y 15 clientes & Apartado~\ref{sec:validacion} \\
 \texttt{comprobar\_rc102.py} & Solución de rc102-10 que elimina la reducción (29) & Apartado~\ref{sec:validacion} \\
 \texttt{caso\_madrid.py} & Caso de los doce municipios & Apartado~\ref{sec:madrid} \\
@@ -22,4 +31,4 @@ El código se entrega en un archivo aparte, \texttt{Codigo\_ELRP-TWPR.zip}. Est�
 \end{tabularx}
 \end{table}
 
-El zip solo contiene nuestro código, los datos de nuestros dos casos y la tabla~7 del artículo transcrita. Las instancias de la validación son las de \citet{SchneiderStengerGoeke2014} y no se incluyen: se descargan del repositorio de \citet{Goeke2019Instancias} y se copian en la carpeta \texttt{datos/evrptw\_instances}. Las coordenadas y el contorno de la Comunidad de Madrid proceden de OpenStreetMap (licencia ODbL).
+Las instancias de la validación son las de \citet{SchneiderStengerGoeke2014}, publicadas por \citet{Goeke2019Instancias} con licencia CC BY-NC 3.0. El repositorio las incluye; el zip no, y basta con copiarlas en la carpeta \path{codigo/datos/evrptw_instances}. Las coordenadas y el contorno de la Comunidad de Madrid proceden de OpenStreetMap (licencia ODbL).
