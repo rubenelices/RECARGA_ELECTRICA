@@ -1,0 +1,25 @@
+\chapter{Código y reproducción de los resultados}\label{sec:anexo}
+
+El código se entrega en un archivo aparte, \texttt{Codigo\_ELRP-TWPR.zip}. Está escrito en Python y usa el solucionador libre HiGHS. El archivo \texttt{LEEME.md} explica cómo instalarlo y qué programa genera cada cifra; la tabla~\ref{tab:codigo} resume los principales.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Programas principales del código adjunto. Elaborada por el autor.}\label{tab:codigo}
+\begin{tabularx}{\textwidth}{@{}L{0.3\textwidth} Y L{0.2\textwidth}@{}}
+\toprule
+\textbf{Archivo} & \textbf{Qué hace} & \textbf{Dónde se usa} \\
+\midrule
+\texttt{elrp\_twpr.py} & Modelo compacto (6)--(24), sus variantes y la formulación reforzada & Capítulo~\ref{sec:resultados} \\
+\texttt{cotas.py} & Cotas inferiores de vehículos y de estaciones & Apartado~\ref{sec:metodo} \\
+\texttt{rutas\_exacto.py} & Enumeración de rutas y partición de conjuntos & Apartado~\ref{sec:metodo} \\
+\texttt{verificar.py} & Comprobación independiente de hora, batería y mercancía & Todos los casos \\
+\texttt{validacion\_schneider.py}, \texttt{validacion\_rutas.py} & Instancias originales de 5, 10 y 15 clientes & Apartado~\ref{sec:validacion} \\
+\texttt{comprobar\_rc102.py} & Solución de rc102-10 que elimina la reducción (29) & Apartado~\ref{sec:validacion} \\
+\texttt{caso\_madrid.py} & Caso de los doce municipios & Apartado~\ref{sec:madrid} \\
+\texttt{sensibilidad\_madrid.py} & Cambios en el rodeo, la velocidad y el coste del cargador & Apartado~\ref{sec:sensibilidad} \\
+\texttt{dias\_validacion.py}, \texttt{resumen\_dias.py} & Selección y evaluación de las redes en días simulados & Apartado~\ref{sec:dias} \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+El zip solo contiene nuestro código, los datos de nuestros dos casos y la tabla~7 del artículo transcrita. Las instancias de la validación son las de \citet{SchneiderStengerGoeke2014} y no se incluyen: se descargan del repositorio de \citet{Goeke2019Instancias} y se copian en la carpeta \texttt{datos/evrptw\_instances}. Las coordenadas y el contorno de la Comunidad de Madrid proceden de OpenStreetMap (licencia ODbL).

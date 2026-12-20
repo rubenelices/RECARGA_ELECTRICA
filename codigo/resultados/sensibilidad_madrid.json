@@ -1,0 +1,777 @@
+{
+ "filas": [
+  {
+   "rodeo": 1.15,
+   "vel": 50,
+   "Q": 20,
+   "caso": "fijas",
+   "k": 3,
+   "estado": "optimo",
+   "dist": 306.06,
+   "cargadores": [
+    "E1",
+    "E2",
+    "E3"
+   ]
+  },
+  {
+   "rodeo": 1.15,
+   "vel": 50,
+   "Q": 20,
+   "caso": "est_k1",
+   "k": 1,
+   "estado": "optimo",
+   "dist": 343.23,
+   "cargadores": [
+    "E2"
+   ]
+  },
+  {
+   "rodeo": 1.15,
+   "vel": 50,
+   "Q": 20,
+   "caso": "est_k2",
+   "k": 2,
+   "estado": "optimo",
+   "dist": 311.99,
+   "cargadores": [
+    "E1",
+    "E2"
+   ]
+  },
+  {
+   "rodeo": 1.15,
+   "vel": 50,
+   "Q": 20,
+   "caso": "libre_k1",
+   "k": 1,
+   "estado": "optimo",
+   "dist": 341.13,
+   "cargadores": [
+    "M4"
+   ]
+  },
+  {
+   "rodeo": 1.15,
+   "vel": 50,
+   "Q": 20,
+   "caso": "libre_k2",
+   "k": 2,
+   "estado": "optimo",
+   "dist": 300.13,
+   "cargadores": [
+    "M4",
+    "M5"
+   ]
+  },
+  {
+   "rodeo": 1.15,
+   "vel": 50,
+   "Q": 20,
+   "caso": "libre_k3",
+   "k": 3,
+   "estado": "optimo",
+   "dist": 298.97,
+   "cargadores": [
+    "M1",
+    "M2",
+    "M8"
+   ]
+  },
+  {
+   "rodeo": 1.15,
+   "vel": 50,
+   "Q": 25,
+   "caso": "fijas",
+   "k": 3,
+   "estado": "optimo",
+   "dist": 299.09,
+   "cargadores": [
+    "E1"
+   ]
+  },
+  {
+   "rodeo": 1.15,
+   "vel": 50,
+   "Q": 25,
+   "caso": "est_k1",
+   "k": 1,
+   "estado": "optimo",
+   "dist": 299.09,
+   "cargadores": [
+    "E1"
+   ]
+  },
+  {
+   "rodeo": 1.15,
+   "vel": 50,
+   "Q": 25,
+   "caso": "est_k2",
+   "k": 2,
+   "estado": "optimo",
+   "dist": 299.09,
+   "cargadores": [
+    "E1"
+   ]
+  },
+  {
+   "rodeo": 1.15,
+   "vel": 50,
+   "Q": 25,
+   "caso": "libre_k1",
+   "k": 1,
+   "estado": "optimo",
+   "dist": 298.97,
+   "cargadores": [
+    "M5"
+   ]
+  },
+  {
+   "rodeo": 1.15,
+   "vel": 50,
+   "Q": 25,
+   "caso": "libre_k2",
+   "k": 2,
+   "estado": "optimo",
+   "dist": 298.97,
+   "cargadores": [
+    "M5"
+   ]
+  },
+  {
+   "rodeo": 1.15,
+   "vel": 50,
+   "Q": 25,
+   "caso": "libre_k3",
+   "k": 3,
+   "estado": "optimo",
+   "dist": 298.97,
+   "cargadores": [
+    "M5"
+   ]
+  },
+  {
+   "rodeo": 1.25,
+   "vel": 50,
+   "Q": 20,
+   "caso": "fijas",
+   "k": 3,
+   "estado": "optimo",
+   "dist": 346.64,
+   "cargadores": [
+    "E1",
+    "E2",
+    "E3"
+   ]
+  },
+  {
+   "rodeo": 1.25,
+   "vel": 50,
+   "Q": 20,
+   "caso": "est_k1",
+   "k": 1,
+   "estado": "optimo",
+   "dist": 441.93,
+   "cargadores": [
+    "E1"
+   ]
+  },
+  {
+   "rodeo": 1.25,
+   "vel": 50,
+   "Q": 20,
+   "caso": "est_k2",
+   "k": 2,
+   "estado": "optimo",
+   "dist": 353.09,
+   "cargadores": [
+    "E1",
+    "E2"
+   ]
+  },
+  {
+   "rodeo": 1.25,
+   "vel": 50,
+   "Q": 20,
+   "caso": "libre_k1",
+   "k": 1,
+   "estado": "optimo",
+   "dist": 432.57,
+   "cargadores": [
+    "M4"
+   ]
+  },
+  {
+   "rodeo": 1.25,
+   "vel": 50,
+   "Q": 20,
+   "caso": "libre_k2",
+   "k": 2,
+   "estado": "optimo",
+   "dist": 340.72,
+   "cargadores": [
+    "E2",
+    "M5"
+   ]
+  },
+  {
+   "rodeo": 1.25,
+   "vel": 50,
+   "Q": 20,
+   "caso": "libre_k3",
+   "k": 3,
+   "estado": "optimo",
+   "dist": 324.98,
+   "cargadores": [
+    "M1",
+    "M2",
+    "M8"
+   ]
+  },
+  {
+   "rodeo": 1.25,
+   "vel": 50,
+   "Q": 25,
+   "caso": "fijas",
+   "k": 3,
+   "estado": "optimo",
+   "dist": 325.18,
+   "cargadores": [
+    "E1",
+    "E2"
+   ]
+  },
+  {
+   "rodeo": 1.25,
+   "vel": 50,
+   "Q": 25,
+   "caso": "est_k1",
+   "k": 1,
+   "estado": "optimo",
+   "dist": 353.52,
+   "cargadores": [
+    "E1"
+   ]
+  },
+  {
+   "rodeo": 1.25,
+   "vel": 50,
+   "Q": 25,
+   "caso": "est_k2",
+   "k": 2,
+   "estado": "optimo",
+   "dist": 325.18,
+   "cargadores": [
+    "E1",
+    "E2"
+   ]
+  },
+  {
+   "rodeo": 1.25,
+   "vel": 50,
+   "Q": 25,
+   "caso": "libre_k1",
+   "k": 1,
+   "estado": "optimo",
+   "dist": 334.44,
+   "cargadores": [
+    "M7"
+   ]
+  },
+  {
+   "rodeo": 1.25,
+   "vel": 50,
+   "Q": 25,
+   "caso": "libre_k2",
+   "k": 2,
+   "estado": "optimo",
+   "dist": 324.98,
+   "cargadores": [
+    "M1",
+    "M5"
+   ]
+  },
+  {
+   "rodeo": 1.25,
+   "vel": 50,
+   "Q": 25,
+   "caso": "libre_k3",
+   "k": 3,
+   "estado": "optimo",
+   "dist": 324.98,
+   "cargadores": [
+    "M1",
+    "M5"
+   ]
+  },
+  {
+   "rodeo": 1.35,
+   "vel": 50,
+   "Q": 20,
+   "caso": "fijas",
+   "k": 3,
+   "estado": "optimo",
+   "dist": 377.12,
+   "cargadores": [
+    "E1",
+    "E2",
+    "E3"
+   ]
+  },
+  {
+   "rodeo": 1.35,
+   "vel": 50,
+   "Q": 20,
+   "caso": "est_k1",
+   "k": 1,
+   "estado": "infactible",
+   "dist": null,
+   "cargadores": null
+  },
+  {
+   "rodeo": 1.35,
+   "vel": 50,
+   "Q": 20,
+   "caso": "est_k2",
+   "k": 2,
+   "estado": "optimo",
+   "dist": 404.18,
+   "cargadores": [
+    "E1",
+    "E2"
+   ]
+  },
+  {
+   "rodeo": 1.35,
+   "vel": 50,
+   "Q": 20,
+   "caso": "libre_k1",
+   "k": 1,
+   "estado": "optimo",
+   "dist": 472.28,
+   "cargadores": [
+    "M5"
+   ]
+  },
+  {
+   "rodeo": 1.35,
+   "vel": 50,
+   "Q": 20,
+   "caso": "libre_k2",
+   "k": 2,
+   "estado": "optimo",
+   "dist": 382.85,
+   "cargadores": [
+    "M5",
+    "M7"
+   ]
+  },
+  {
+   "rodeo": 1.35,
+   "vel": 50,
+   "Q": 20,
+   "caso": "libre_k3",
+   "k": 3,
+   "estado": "optimo",
+   "dist": 350.97,
+   "cargadores": [
+    "M1",
+    "M2",
+    "M8"
+   ]
+  },
+  {
+   "rodeo": 1.35,
+   "vel": 50,
+   "Q": 25,
+   "caso": "fijas",
+   "k": 3,
+   "estado": "optimo",
+   "dist": 358.62,
+   "cargadores": [
+    "E1",
+    "E2",
+    "E3"
+   ]
+  },
+  {
+   "rodeo": 1.35,
+   "vel": 50,
+   "Q": 25,
+   "caso": "est_k1",
+   "k": 1,
+   "estado": "optimo",
+   "dist": 403.09,
+   "cargadores": [
+    "E2"
+   ]
+  },
+  {
+   "rodeo": 1.35,
+   "vel": 50,
+   "Q": 25,
+   "caso": "est_k2",
+   "k": 2,
+   "estado": "optimo",
+   "dist": 365.59,
+   "cargadores": [
+    "E1",
+    "E2"
+   ]
+  },
+  {
+   "rodeo": 1.35,
+   "vel": 50,
+   "Q": 25,
+   "caso": "libre_k1",
+   "k": 1,
+   "estado": "optimo",
+   "dist": 400.47,
+   "cargadores": [
+    "M4"
+   ]
+  },
+  {
+   "rodeo": 1.35,
+   "vel": 50,
+   "Q": 25,
+   "caso": "libre_k2",
+   "k": 2,
+   "estado": "optimo",
+   "dist": 352.34,
+   "cargadores": [
+    "M4",
+    "M5"
+   ]
+  },
+  {
+   "rodeo": 1.35,
+   "vel": 50,
+   "Q": 25,
+   "caso": "libre_k3",
+   "k": 3,
+   "estado": "optimo",
+   "dist": 350.97,
+   "cargadores": [
+    "M1",
+    "M2",
+    "M8"
+   ]
+  },
+  {
+   "rodeo": 1.25,
+   "vel": 40,
+   "Q": 20,
+   "caso": "fijas",
+   "k": 3,
+   "estado": "optimo",
+   "dist": 347.8,
+   "cargadores": [
+    "E1",
+    "E2",
+    "E3"
+   ]
+  },
+  {
+   "rodeo": 1.25,
+   "vel": 40,
+   "Q": 20,
+   "caso": "est_k1",
+   "k": 1,
+   "estado": "optimo",
+   "dist": 441.93,
+   "cargadores": [
+    "E1"
+   ]
+  },
+  {
+   "rodeo": 1.25,
+   "vel": 40,
+   "Q": 20,
+   "caso": "est_k2",
+   "k": 2,
+   "estado": "optimo",
+   "dist": 354.26,
+   "cargadores": [
+    "E1",
+    "E2"
+   ]
+  },
+  {
+   "rodeo": 1.25,
+   "vel": 40,
+   "Q": 20,
+   "caso": "libre_k1",
+   "k": 1,
+   "estado": "optimo",
+   "dist": 432.57,
+   "cargadores": [
+    "M4"
+   ]
+  },
+  {
+   "rodeo": 1.25,
+   "vel": 40,
+   "Q": 20,
+   "caso": "libre_k2",
+   "k": 2,
+   "estado": "optimo",
+   "dist": 341.36,
+   "cargadores": [
+    "M4",
+    "M5"
+   ]
+  },
+  {
+   "rodeo": 1.25,
+   "vel": 40,
+   "Q": 20,
+   "caso": "libre_k3",
+   "k": 3,
+   "estado": "optimo",
+   "dist": 324.98,
+   "cargadores": [
+    "M1",
+    "M2",
+    "M8"
+   ]
+  },
+  {
+   "rodeo": 1.25,
+   "vel": 40,
+   "Q": 25,
+   "caso": "fijas",
+   "k": 3,
+   "estado": "optimo",
+   "dist": 325.18,
+   "cargadores": [
+    "E1",
+    "E2"
+   ]
+  },
+  {
+   "rodeo": 1.25,
+   "vel": 40,
+   "Q": 25,
+   "caso": "est_k1",
+   "k": 1,
+   "estado": "optimo",
+   "dist": 353.52,
+   "cargadores": [
+    "E1"
+   ]
+  },
+  {
+   "rodeo": 1.25,
+   "vel": 40,
+   "Q": 25,
+   "caso": "est_k2",
+   "k": 2,
+   "estado": "optimo",
+   "dist": 325.18,
+   "cargadores": [
+    "E1",
+    "E2"
+   ]
+  },
+  {
+   "rodeo": 1.25,
+   "vel": 40,
+   "Q": 25,
+   "caso": "libre_k1",
+   "k": 1,
+   "estado": "optimo",
+   "dist": 334.44,
+   "cargadores": [
+    "M7"
+   ]
+  },
+  {
+   "rodeo": 1.25,
+   "vel": 40,
+   "Q": 25,
+   "caso": "libre_k2",
+   "k": 2,
+   "estado": "optimo",
+   "dist": 324.98,
+   "cargadores": [
+    "M1",
+    "M5"
+   ]
+  },
+  {
+   "rodeo": 1.25,
+   "vel": 40,
+   "Q": 25,
+   "caso": "libre_k3",
+   "k": 3,
+   "estado": "optimo",
+   "dist": 324.98,
+   "cargadores": [
+    "M1",
+    "M5"
+   ]
+  },
+  {
+   "rodeo": 1.25,
+   "vel": 60,
+   "Q": 20,
+   "caso": "fijas",
+   "k": 3,
+   "estado": "optimo",
+   "dist": 346.64,
+   "cargadores": [
+    "E1",
+    "E2",
+    "E3"
+   ]
+  },
+  {
+   "rodeo": 1.25,
+   "vel": 60,
+   "Q": 20,
+   "caso": "est_k1",
+   "k": 1,
+   "estado": "optimo",
+   "dist": 441.93,
+   "cargadores": [
+    "E1"
+   ]
+  },
+  {
+   "rodeo": 1.25,
+   "vel": 60,
+   "Q": 20,
+   "caso": "est_k2",
+   "k": 2,
+   "estado": "optimo",
+   "dist": 353.09,
+   "cargadores": [
+    "E1",
+    "E2"
+   ]
+  },
+  {
+   "rodeo": 1.25,
+   "vel": 60,
+   "Q": 20,
+   "caso": "libre_k1",
+   "k": 1,
+   "estado": "optimo",
+   "dist": 432.57,
+   "cargadores": [
+    "M4"
+   ]
+  },
+  {
+   "rodeo": 1.25,
+   "vel": 60,
+   "Q": 20,
+   "caso": "libre_k2",
+   "k": 2,
+   "estado": "optimo",
+   "dist": 340.72,
+   "cargadores": [
+    "E2",
+    "M5"
+   ]
+  },
+  {
+   "rodeo": 1.25,
+   "vel": 60,
+   "Q": 20,
+   "caso": "libre_k3",
+   "k": 3,
+   "estado": "optimo",
+   "dist": 324.98,
+   "cargadores": [
+    "M1",
+    "M2",
+    "M8"
+   ]
+  },
+  {
+   "rodeo": 1.25,
+   "vel": 60,
+   "Q": 25,
+   "caso": "fijas",
+   "k": 3,
+   "estado": "optimo",
+   "dist": 325.18,
+   "cargadores": [
+    "E1",
+    "E2"
+   ]
+  },
+  {
+   "rodeo": 1.25,
+   "vel": 60,
+   "Q": 25,
+   "caso": "est_k1",
+   "k": 1,
+   "estado": "optimo",
+   "dist": 353.52,
+   "cargadores": [
+    "E1"
+   ]
+  },
+  {
+   "rodeo": 1.25,
+   "vel": 60,
+   "Q": 25,
+   "caso": "est_k2",
+   "k": 2,
+   "estado": "optimo",
+   "dist": 325.18,
+   "cargadores": [
+    "E1",
+    "E2"
+   ]
+  },
+  {
+   "rodeo": 1.25,
+   "vel": 60,
+   "Q": 25,
+   "caso": "libre_k1",
+   "k": 1,
+   "estado": "optimo",
+   "dist": 334.44,
+   "cargadores": [
+    "M7"
+   ]
+  },
+  {
+   "rodeo": 1.25,
+   "vel": 60,
+   "Q": 25,
+   "caso": "libre_k2",
+   "k": 2,
+   "estado": "optimo",
+   "dist": 324.98,
+   "cargadores": [
+    "M1",
+    "M5"
+   ]
+  },
+  {
+   "rodeo": 1.25,
+   "vel": 60,
+   "Q": 25,
+   "caso": "libre_k3",
+   "k": 3,
+   "estado": "optimo",
+   "dist": 324.98,
+   "cargadores": [
+    "M1",
+    "M5"
+   ]
+  }
+ ],
+ "minimo_sin_bateria": {
+  "1.15|50": 298.97,
+  "1.25|50": 324.98,
+  "1.35|50": 350.97,
+  "1.25|40": 324.98,
+  "1.25|60": 324.98
+ }
+}

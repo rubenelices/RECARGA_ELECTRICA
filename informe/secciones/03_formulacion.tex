@@ -1,0 +1,365 @@
+% ======================================================================
+\chapter{Formulación matemática del modelo}\label{sec:formulacion}
+% ======================================================================
+
+Schiffer y Walther formulan el ELRP-TWPR como un problema de programación lineal entera mixta que decide a la vez en qué puntos se instala un cargador, qué ruta hace cada vehículo y cuánta energía carga en cada parada. Lo presentamos completo, con la notación del artículo y su numeración de ecuaciones entre paréntesis, para que cualquier fórmula se pueda localizar en el original \citep{SchifferWalther2017}.
+
+% ----------------------------------------------------------------------
+\section{Estructura de la red y supuestos}\label{sec:red}
+
+El modelo se define sobre un grafo dirigido y completo $G=(\Vc_{0,n+1},\Ac)$. Sus vértices son el depósito, los clientes y los puntos donde se podría instalar un cargador, y cada arco $(i,j)\in\Ac$ representa el trayecto de $i$ a $j$, con una distancia $d_{ij}$, un tiempo $t_{ij}$ y un consumo de energía $o\,d_{ij}$. Las restricciones se entienden mejor si antes se sabe cómo trata el modelo el depósito, las recargas repetidas y los vehículos (figura~\ref{fig:grafo}).
+
+El depósito aparece dos veces, como vértice $0$ (salida) y como vértice $n+1$ (llegada). Así cada ruta es un camino de $0$ a $n+1$ y no un ciclo, y las variables de hora, batería y mercancía pueden tomar un valor al salir del depósito y otro distinto al volver.
+
+Cada punto de recarga $\kappa$ tiene un conjunto de copias $\Sc_\kappa$ situadas en el mismo lugar. Hacen falta porque las restricciones de rutas solo permiten entrar y salir de cada vértice una vez. Si una estación tiene que usarse dos veces, por dos vehículos distintos o por el mismo en dos momentos de su ruta, la segunda visita se hace a una copia. El número de copias limita cuántas veces se puede cargar en un mismo sitio: cada copia añade vértices y arcos, así que el tamaño del modelo crece con él.
+
+Las variables, por último, no llevan índice de vehículo. Como cada vértice tiene a lo sumo un arco de entrada y uno de salida, los arcos elegidos forman caminos disjuntos, y cada camino de $0$ a $n+1$ es la ruta de un vehículo. Las rutas se reconstruyen después siguiendo los arcos desde el depósito, igual que en \citet{SchneiderStengerGoeke2014}. Con esto el número de variables binarias no depende del tamaño de la flota y desaparecen las soluciones repetidas que solo se diferencian en el nombre de los vehículos.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[>=Stealth, font=\small,
+  dep/.style={draw, fill=black!8, minimum size=6.5mm, inner sep=1pt},
+  cli/.style={draw, circle, minimum size=6.5mm, inner sep=1pt},
+  est/.style={draw, regular polygon, regular polygon sides=3, minimum size=9mm, inner sep=0pt},
+  cop/.style={est, dashed},
+  ruta/.style={->, thick}]
+  % (a) red física
+  \node[dep] (D) at (0,0) {D};
+  \node[cli] (A) at (1.5,1.3) {$C_1$};
+  \node[cli] (B) at (2.7,-0.1) {$C_2$};
+  \node[est] (E) at (1.0,-1.35) {$E$};
+  \draw[black!35] (D) -- (A) -- (B) -- (E) -- (D) (A) -- (E) (D) -- (B);
+  \node at (1.3,-2.45) {(a) Red física};
+  % (b) grafo del modelo
+  \begin{scope}[xshift=5.0cm]
+    \node[dep] (O) at (0,0) {$0$};
+    \node[cli] (A2) at (1.7,1.25) {$C_1$};
+    \node[est] (E2) at (3.2,1.25) {$E$};
+    \node[cli] (B2) at (4.6,0.35) {$C_2$};
+    \node[cop] (Ep) at (3.2,-1.1) {$E'$};
+    \node[dep] (N) at (6.3,0) {$n{+}1$};
+    \draw[ruta] (O) -- (A2);
+    \draw[ruta] (A2) -- (E2);
+    \draw[ruta] (E2) -- (B2);
+    \draw[ruta] (B2) -- (Ep);
+    \draw[ruta] (Ep) -- (N);
+    \draw[dotted] (E2) -- node[left, font=\scriptsize, align=right] {mismo\\lugar} (Ep);
+    \node at (3.15,-2.45) {(b) Grafo del modelo};
+  \end{scope}
+\end{tikzpicture}
+\caption[De la red física al grafo del modelo]{De la red física al grafo del modelo. (a) Un depósito, dos clientes y una estación candidata $E$. (b) Una ruta que carga dos veces en $E$: el depósito aparece como salida $0$ y llegada $n+1$, y la segunda carga se hace en la copia $E'$, porque cada vértice solo admite una visita. Figura elaborada por el autor.}
+\label{fig:grafo}
+\end{figure}
+
+El artículo hace además varios supuestos que influyen en los resultados. La velocidad es constante y el terreno llano, así que el consumo es proporcional a la distancia. El tiempo de carga es proporcional a la energía cargada, lo que equivale a suponer que la potencia del cargador no baja cuando la batería se llena. Los cargadores son rápidos (de nivel~3) y no hay colas: un cargador puede atender a varios vehículos y nadie espera. Se puede cargar en estaciones específicas y también en clientes, incluso con un vehículo que no reparte a ese cliente, y cargar en un cliente no interfiere con su actividad. Por último, todos los vehículos salen con la batería llena porque cargan de noche en el depósito, y la flota es homogénea.
+
+% ----------------------------------------------------------------------
+\section{Conjuntos, parámetros y variables}\label{sec:conjuntos}
+
+La tabla~\ref{tab:parametros} define los conjuntos y parámetros del modelo y explica qué representa cada uno en la operación real de una flota de reparto.
+
+{\small
+\begin{xltabular}{\textwidth}{@{}L{0.2\textwidth} L{0.3\textwidth} Y@{}}
+\caption[Conjuntos y parámetros del modelo]{Conjuntos y parámetros del modelo.}\label{tab:parametros}\\
+\toprule
+\textbf{Símbolo} & \textbf{Definición} & \textbf{Interpretación operativa} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Símbolo} & \textbf{Definición} & \textbf{Interpretación operativa} \\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot
+$\Cc$ & Clientes & Puntos de entrega. Todos son también candidatos a tener un cargador \\
+$\Rc$ & Estaciones candidatas que no son clientes & Solares, aparcamientos o electrolineras donde se podría instalar un cargador \\
+$\Sc_\kappa$, $\Sc$ & Copias del vértice $\kappa\in\Cc\cup\Rc$ y unión de todas ellas & Visitas adicionales de recarga a un mismo lugar \\
+$\Vc=\Cc\cup\Rc\cup\Sc$ & Vértices sin el depósito & $\Vc_0$, $\Vc_{n+1}$ y $\Vc_{0,n+1}$ añaden la salida, la llegada o ambas. $\Cc_0=\Cc\cup\{0\}$ \\
+$d_{ij}$ & Distancia del arco $(i,j)$ & Kilómetros de un punto a otro por la red de carreteras \\
+$t_{ij}=d_{ij}/v$ & Tiempo de viaje con velocidad media $v$ & Al ser $v$ constante, no se modelan atascos ni horas punta \\
+$e_i$, $l_i$ & Hora más temprana y más tardía de llegada a $i$ & Horario de recepción del cliente. En el depósito, $[e_0,l_0]$ es la jornada de trabajo \\
+$s_i$ & Tiempo de servicio ($0$ si $i\notin\Cc$) & Lo que se tarda en aparcar, descargar y entregar \\
+$p_i$ & Demanda ($0$ si $i\notin\Cc$) & Mercancía que hay que dejar al cliente \\
+$F$ & Capacidad de carga del vehículo & Volumen o peso máximo de la furgoneta \\
+$Q$ & Capacidad de la batería & Energía útil, en kWh \\
+$o$ & Tasa de consumo (energía por distancia) & Por ejemplo, $0{,}25$ kWh/km. El cociente $Q/o$ es la autonomía en kilómetros \\
+$r$ & Tasa de recarga (tiempo por unidad de energía) & Inversa de la potencia del cargador: un cargador de 40 kW da $r=1{,}5$ min/kWh \\
+$O^{UB}$ & Número máximo de estaciones & Presupuesto de infraestructura de carga \\
+$N^{UB}$ & Número máximo de vehículos & Tamaño de la flota disponible \\
+$\beta$; $c^v$, $c^d$, $c^s$ & Peso y costes de los objetivos (4) y (5) & Se explican en el apartado~\ref{sec:objetivo} \\
+\end{xltabular}
+}
+
+Dos detalles de esta tabla se prestan a confusión. El parámetro $r$ se llama tasa de recarga, pero el modelo lo usa como tiempo por unidad de energía (el tiempo de una carga es $r\,w_i$), así que un cargador más potente tiene un $r$ más pequeño. Y si medimos la energía en kilómetros de autonomía ($\tilde q_i=q_i/o$, $\tilde w_i=w_i/o$), las restricciones de energía (12) y (18)--(21) solo dependen de la autonomía $Q/o$, pero el tiempo de carga pasa a ser $(r\,o)\,\tilde w_i$ y la M de (10) pasa a ser $l_0+(r\,o)(Q/o)$. Lo que cuenta es, por tanto, el par formado por la autonomía $Q/o$ y los minutos de carga por kilómetro recuperado, $r\,o$: duplicar a la vez la batería y el consumo deja igual la autonomía, pero duplica el tiempo de cada carga con el mismo cargador. La única excepción es (13), que exige cargar al menos una unidad de energía y depende de $o$ por sí sola.
+
+Las variables de decisión se recogen en la tabla~\ref{tab:variables}. Las dos binarias son las decisiones propiamente dichas: $x_{ij}$ es la decisión operativa de rutas e $y_i$ la estratégica de localización. Las cuatro continuas son variables de estado, que siguen la hora, la energía y la mercancía a lo largo de cada ruta para comprobar que las decisiones son factibles. En el depósito de salida, $q_0$ y $f_0$ son la batería y la mercancía con las que arranca cada vehículo.
+
+{\small
+\begin{xltabular}{\textwidth}{@{}L{0.08\textwidth} L{0.13\textwidth} L{0.31\textwidth} Y@{}}
+\caption[Variables de decisión]{Variables de decisión.}\label{tab:variables}\\
+\toprule
+\textbf{Variable} & \textbf{Dominio} & \textbf{Definición} & \textbf{Interpretación operativa} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Variable} & \textbf{Dominio} & \textbf{Definición} & \textbf{Interpretación operativa} \\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot
+$x_{ij}$ & $\{0,1\}$, $i\in\Vc_0$, $j\in\Vc_{n+1}$ & $1$ si algún vehículo recorre el arco $(i,j)$ & Decisión de rutas: fija el orden de las visitas y las paradas de recarga \\
+$y_i$ & $\{0,1\}$, $i\in\Vc$ & $1$ si se instala un cargador en el vértice $i$ & Decisión de localización. Es lo que distingue este modelo de un problema de rutas con estaciones dadas \\
+$\tau_i$ & $\mathbb{R}_{\ge 0}$, $i\in\Vc_{0,n+1}$ & Hora de llegada a $i$ & Comprueba los horarios de los clientes y lleva la cuenta del tiempo de carga \\
+$w_i$ & $\mathbb{R}_{\ge 0}$, $i\in\Vc$ & Energía cargada en $i$ & Permite cargar solo lo necesario, es decir, la recarga parcial \\
+$q_i$ & $\mathbb{R}_{\ge 0}$, $i\in\Vc_{0,n+1}$ & Batería al llegar a $i$ & Garantiza que el vehículo nunca se quede sin energía \\
+$f_i$ & $\mathbb{R}_{\ge 0}$, $i\in\Vc_{0,n+1}$ & Mercancía a bordo al llegar a $i$ & Controla la capacidad y, además, impide los subciclos \\
+\end{xltabular}
+}
+
+Hay del orden de $|\Vc|^2$ variables $x_{ij}$, y $|\Vc|$ incluye las copias.
+
+% ----------------------------------------------------------------------
+\section{Función objetivo}\label{sec:objetivo}
+
+La función objetivo principal, la que los autores usan para comparar su modelo con los de rutas, minimiza la distancia total recorrida por la flota:
+\begin{equation*}
+\min\; Z_1 = \sum_{i\in\Vc_0}\;\sum_{j\in\Vc_{n+1},\, j\neq i} d_{ij}\,x_{ij}. \tag{1}
+\end{equation*}
+
+La expresión suma la longitud de los arcos recorridos, que son los kilómetros que hace la flota en un día. Se minimiza porque aproxima el coste operativo (energía, desgaste y buena parte del tiempo del conductor son proporcionales a ella) y porque es el objetivo habitual en las rutas con vehículos eléctricos \citep{SchneiderStengerGoeke2014,KeskinCatay2016}, lo que permite comparar con los modelos que no deciden dónde van los cargadores.
+
+El objetivo (1) no penaliza ni los cargadores ni los vehículos. Si no se limitan, al modelo le sale gratis instalar un cargador en cada punto candidato. Por eso (1) se usa siempre con un número máximo de estaciones $O^{UB}$ y de vehículos $N^{UB}$ fijado de antemano. Así indica dónde conviene poner los cargadores para recorrer lo menos posible sin pasarse de una infraestructura y una flota dadas.
+
+A lo largo del artículo aparecen otros cuatro objetivos, también de minimización, pensados para otras preguntas de planificación. Se usa uno cada vez, y la tabla~\ref{tab:objetivos} los resume.
+
+{\small
+\begin{xltabular}{\textwidth}{@{}L{0.05\textwidth} L{0.12\textwidth} L{0.39\textwidth} Y@{}}
+\caption[Objetivos alternativos del modelo]{Objetivos alternativos del modelo \citep{SchifferWalther2017}.}\label{tab:objetivos}\\
+\toprule
+\textbf{Nº} & \textbf{Minimiza} & \textbf{Expresión} & \textbf{Cuándo tiene sentido} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Nº} & \textbf{Minimiza} & \textbf{Expresión} & \textbf{Cuándo tiene sentido} \\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot
+(2) & Vehículos & $\sum_{j\in\Vc_{n+1}} x_{0j}$ & Si lo más caro es comprar furgonetas. Cada arco que sale del depósito es un vehículo \\
+(3) & Estaciones & $\sum_{i\in\Vc} y_i$ & Si lo más caro es la infraestructura de carga \\
+(4) & Combinación & $(1-\beta)\sum_{j\in\Vc} x_{0j} + \beta\sum_{i\in\Vc} y_i$ & Planificación a largo plazo. $\beta\in[0,1]$ refleja cuánto pesa una estación frente a un vehículo \\
+(5) & Coste total & $c^v\sum_{j\in\Vc} x_{0j} + c^d\sum_{i\in\Vc_0,\,j\in\Vc_{n+1}} d_{ij}x_{ij} + c^s\sum_{i\in\Vc} y_i$ & Caso concreto en el que se conocen los costes \\
+\end{xltabular}
+}
+
+En el objetivo (5) los tres costes se expresan por día, para poder sumar la inversión con la operación: $c^v=53{,}32$~€ por vehículo y día, $c^s=2{,}47$~€ por estación y día y $c^d=0{,}0508$~€ por unidad de distancia. Los autores los toman de un caso real de reparto de media distancia. Con estas cifras, un vehículo cuesta lo mismo que unos mil kilómetros o que unas veinte estaciones, así que el coste total está dominado por el tamaño de la flota. Los cinco objetivos entran en conflicto entre sí: tener menos estaciones obliga a desviarse más o a usar más vehículos, y tener menos vehículos alarga las rutas. El capítulo~\ref{sec:resultados} da cifras de este conflicto.
+
+% ----------------------------------------------------------------------
+\section{Restricciones}\label{sec:restricciones}
+
+El modelo tiene 19 grupos de restricciones, numerados del (6) al (24). Los agrupamos en cinco bloques según lo que controlan: rutas, tiempo, localización, mercancía y energía, más las que limitan la flota y fijan los dominios. Para cada restricción damos su forma matemática exacta, su función dentro del modelo y su interpretación en el problema real. En todas las sumas sobre arcos se sobrentiende $i\neq j$.
+
+\subsection{Rutas}
+
+Las tres primeras restricciones hacen que los arcos elegidos formen rutas: caminos que salen del depósito, visitan a los clientes y vuelven.
+
+{\small
+\begin{xltabular}{\textwidth}{@{}L{0.045\textwidth} L{0.33\textwidth} L{0.28\textwidth} Y@{}}
+\toprule
+\textbf{Nº} & \textbf{Restricción} & \textbf{Función en el modelo} & \textbf{Interpretación práctica} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Nº} & \textbf{Restricción} & \textbf{Función en el modelo} & \textbf{Interpretación práctica} \\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot
+(6) & $\displaystyle\sum_{j\in\Vc_{n+1}} x_{ij} = 1 \quad \forall i\in\Cc$ & Cada cliente tiene exactamente un arco de salida & Todo pedido se entrega, en una sola visita y por un solo vehículo: no hay entregas fraccionadas \\
+(7) & $\displaystyle\sum_{j\in\Vc_{n+1}} x_{ij} \le 1 \quad \forall i\in\Vc\setminus\Cc$ & Las estaciones y las copias tienen a lo sumo un arco de salida & Pasar por una estación es opcional. Si hace falta cargar dos veces en el mismo sitio, se usa una copia \\
+(8) & $\displaystyle\sum_{i\in\Vc_{n+1}} x_{ji} - \sum_{i\in\Vc_0} x_{ij} = 0 \quad \forall j\in\Vc$ & Conservación del flujo: en cada vértice entran tantos arcos como salen. Con (6) y (7), los arcos forman caminos disjuntos de $0$ a $n+1$ & El vehículo que llega a un punto se marcha de él. Cada camino es la ruta de una furgoneta \\
+\end{xltabular}
+}
+
+\subsection{Tiempo}
+
+Las restricciones de tiempo propagan la hora de llegada a lo largo de cada ruta. Las dos primeras son restricciones de tipo M grande: si el arco $(i,j)$ no se recorre ($x_{ij}=0$), el último término resta una cantidad suficientemente grande para que la desigualdad se cumpla siempre y quede desactivada.
+
+{\small
+\begin{xltabular}{\textwidth}{@{}L{0.045\textwidth} L{0.33\textwidth} L{0.28\textwidth} Y@{}}
+\toprule
+\textbf{Nº} & \textbf{Restricción} & \textbf{Función en el modelo} & \textbf{Interpretación práctica} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Nº} & \textbf{Restricción} & \textbf{Función en el modelo} & \textbf{Interpretación práctica} \\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot
+(9) & $\tau_j \ge \tau_i + (t_{ij}+s_i)x_{ij} - l_0(1-x_{ij})$ \newline $\forall i\in\Cc_0,\ j\in\Vc_{n+1}$ & Si se recorre $(i,j)$ saliendo de un cliente o del depósito, la hora en $j$ es al menos la hora en $i$ más el servicio y el viaje. Con $x_{ij}=0$, el término $-l_0$ la desactiva & No se puede llegar al siguiente punto antes de terminar la entrega y hacer el trayecto \\
+(10) & $\tau_j \ge \tau_i + t_{ij}x_{ij} + r\,w_i - (l_0+rQ)(1-x_{ij})$ \newline $\forall i\in\Vc,\ j\in\Vc_{n+1}$ & Lo mismo para cualquier vértice de $\Vc$, sumando el tiempo de recarga $r\,w_i$. La M grande pasa a ser $l_0+rQ$ porque puede haber una carga completa & Cargar cuesta tiempo, proporcional a la energía cargada \\
+(11) & $e_i \le \tau_i \le l_i \quad \forall i\in\Vc_{0,n+1}$ & Acota la hora de llegada por la ventana temporal & Horario de recepción de cada cliente y jornada laboral en el depósito. Si el vehículo llega antes de $e_i$, espera \\
+\end{xltabular}
+}
+
+\subsection{Localización}
+
+Este bloque es el que añade la decisión estratégica. Une la variable de instalación $y_i$ con la de recarga $w_i$ y controla cuántos cargadores se instalan.
+
+{\small
+\begin{xltabular}{\textwidth}{@{}L{0.045\textwidth} L{0.33\textwidth} L{0.28\textwidth} Y@{}}
+\toprule
+\textbf{Nº} & \textbf{Restricción} & \textbf{Función en el modelo} & \textbf{Interpretación práctica} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Nº} & \textbf{Restricción} & \textbf{Función en el modelo} & \textbf{Interpretación práctica} \\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot
+(12) & $w_i \le Q\,y_i \quad \forall i\in\Vc$ & La energía cargada en $i$ solo puede ser positiva si $y_i=1$. Es el vínculo entre la decisión estratégica y la operativa & No se puede cargar donde no hay cargador instalado \\
+(13) & $y_i \le w_i \quad \forall i\in\Sc$ & En una copia con cargador se carga al menos una unidad de energía & A una copia solo se va a cargar. No se exige en los clientes: el vehículo que reparte a un cliente con cargador no está obligado a usarlo \\
+(14) & $\displaystyle\sum_{i\in\Vc\setminus\Sc} y_i \le O^{UB}$ & Limita el número de cargadores. Las copias no cuentan, porque no son lugares nuevos & Presupuesto de infraestructura \\
+(15) & $y_i \ge y_j \quad \forall i\in\Vc\setminus\Sc,\ j\in\Sc_i$ & Una copia solo puede tener cargador si su vértice original lo tiene & La copia es el mismo lugar físico: no puede tener un cargador que el lugar no tiene \\
+\end{xltabular}
+}
+
+\needspace{11\baselineskip}
+\subsection{Mercancía}
+
+{\small
+\begin{xltabular}{\textwidth}{@{}L{0.045\textwidth} L{0.33\textwidth} L{0.28\textwidth} Y@{}}
+\toprule
+\textbf{Nº} & \textbf{Restricción} & \textbf{Función en el modelo} & \textbf{Interpretación práctica} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Nº} & \textbf{Restricción} & \textbf{Función en el modelo} & \textbf{Interpretación práctica} \\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot
+(16) & $0 \le f_j \le f_i - p_i x_{ij} + F(1-x_{ij})$ \newline $\forall i\in\Vc_0,\ j\in\Vc_{n+1}$ & La mercancía a bordo baja en $p_i$ cada vez que se sale de un cliente y nunca es negativa. También elimina los subciclos entre clientes & La furgoneta se va vaciando con cada entrega. Como empieza con como mucho $F$, lo que reparte una ruta cabe en ella \\
+(17) & $0 \le f_0 \le F$ & Acota la mercancía con la que sale cada vehículo & No se carga la furgoneta por encima de su capacidad \\
+\end{xltabular}
+}
+
+\needspace{11\baselineskip}
+\subsection{Energía}
+
+{\small
+\begin{xltabular}{\textwidth}{@{}L{0.045\textwidth} L{0.33\textwidth} L{0.28\textwidth} Y@{}}
+\toprule
+\textbf{Nº} & \textbf{Restricción} & \textbf{Función en el modelo} & \textbf{Interpretación práctica} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Nº} & \textbf{Restricción} & \textbf{Función en el modelo} & \textbf{Interpretación práctica} \\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot
+(18) & $q_j \le q_0 - o\,d_{0j}x_{0j} + Q(1-x_{0j})$ \newline $\forall j\in\Vc_{n+1}$ & Batería al llegar al primer punto de la ruta & El primer tramo se hace con la batería de salida \\
+(19) & $0 \le q_j \le q_i + w_i - o\,d_{ij}x_{ij} + Q(1-x_{ij})$ \newline $\forall i\in\Vc,\ j\in\Vc_{n+1}$ & Balance de energía: la batería al llegar a $j$ no supera la que había en $i$, más lo cargado, menos lo consumido. Con $q_j\ge0$, nunca se agota & Funciona como una cuenta corriente: lo que había, más lo que se ingresa, menos lo que se gasta, y nunca en números rojos. La furgoneta no se queda tirada \\
+(20) & $0 \le q_0 \le Q$ & Acota la batería de salida & Se sale como mucho con la batería llena, cargada durante la noche \\
+(21) & $0 \le q_i + w_i \le Q \quad \forall i\in\Vc$ & La batería al salir de $i$ no supera la capacidad & No se puede cargar más de lo que cabe en la batería \\
+\end{xltabular}
+}
+
+\needspace{13\baselineskip}
+\subsection{Flota y dominios}
+
+{\small
+\begin{xltabular}{\textwidth}{@{}L{0.045\textwidth} L{0.33\textwidth} L{0.28\textwidth} Y@{}}
+\toprule
+\textbf{Nº} & \textbf{Restricción} & \textbf{Función en el modelo} & \textbf{Interpretación práctica} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Nº} & \textbf{Restricción} & \textbf{Función en el modelo} & \textbf{Interpretación práctica} \\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot
+(22) & $\displaystyle\sum_{j\in\Vc_{n+1}} x_{0j} \le N^{UB}$ & Cada arco que sale del depósito es una ruta, y su número no supera $N^{UB}$ & No se usan más furgonetas de las que hay \\*
+(23) & $x_{ij}\in\{0,1\} \quad \forall i\in\Vc_0,\ j\in\Vc_{n+1}$ & Carácter binario de las rutas & Un trayecto se hace o no se hace \\*
+(24) & $y_i\in\{0,1\} \quad \forall i\in\Vc$ & Carácter binario de la localización & Un cargador se instala o no se instala \\
+\end{xltabular}
+}
+
+\subsection{Lo que sale de combinar las restricciones}
+
+\textit{Carga durante la entrega.} En un cliente se aplican a la vez (9) y (10), así que la hora de llegada al siguiente punto tiene que superar las dos cotas. La parada dura entonces $\max\{s_i,\, r\,w_i\}$: si la carga dura menos que la descarga, no alarga la ruta. Así modela el artículo que un vehículo cargue mientras reparte, que es lo que hace atractivo instalar cargadores en los clientes.
+
+\textit{Recarga parcial.} No hay ninguna variable que obligue a llenar la batería. De (19) y (21) sale que en cada parada se puede cargar cualquier cantidad $0\le w_i\le Q-q_i$. El modelo carga solo lo necesario, y eso ahorra tiempo cuando alguna ventana temporal va justa. Para obligar a cargar siempre hasta el máximo basta añadir $q_i+w_i\ge Q\,y_i$ para todo $i\in\Vc$, que es la restricción (54) del artículo. Como se aplica también a los clientes, en el ELRP-TW el vehículo que reparte a un cliente con cargador tiene que llenar la batería allí aunque no lo necesite, justo lo que (13) evitaba exigir.
+
+\textit{Número de cargas en un mismo lugar.} Por (7) cada copia se visita como mucho una vez, así que en un sitio $\kappa$ se puede cargar hasta $1+|\Sc_\kappa|$ veces en todo el día.
+
+\textit{Eliminación de subciclos.} El modelo no tiene restricciones específicas para eliminar subciclos. Entre clientes lo hace (16), que funciona como una restricción de Miller-Tucker-Zemlin \citep{MillerTuckerZemlin1960}: en un ciclo, la mercancía tendría que bajar en cada paso y volver a su valor inicial, lo cual es imposible si las demandas son positivas. Entre estaciones y copias, que tienen $p_i=0$, la mercancía no basta, y los subciclos los impiden (9) y (10) cuando $t_{ij}>0$, porque la hora tendría que crecer sin fin. La excepción son los arcos entre una estación y sus propias copias, o entre dos copias del mismo lugar, que tienen $d_{ij}=t_{ij}=0$: con ellos (6)--(24) admite un ciclo de longitud cero que no visita a nadie. No cambia la distancia, pero es una solución espuria; el artículo lo evita al eliminar con (29), en la formulación reforzada, todos los arcos entre un vértice y sus copias, y nuestro código hace lo mismo. Ahora bien, el arco de la copia de un cliente al propio cliente sí puede servir: permite cargar en la copia mientras se espera a que abra la ventana del cliente y seguir cargando durante el servicio. Por eso (29) puede excluir soluciones de (6)--(24), como comprobamos en el apartado~\ref{sec:validacion}.
+
+\textit{Valores de las M grandes.} Las M del artículo son válidas, pero no las más pequeñas posibles: $l_0$ en (9), $l_0+rQ$ en (10), $F$ en (16) y $Q$ en (18) y (19). Con $x_{ij}=0$, (9) queda $\tau_j\ge\tau_i-M$, así que basta con que $M$ cubra la mayor diferencia posible $\tau_i-\tau_j$, que por (11) es $l_i-e_j$. Se puede usar entonces una M por arco, $M_{ij}=\max\{0,\,l_i-e_j\}$, y en (10) $M_{ij}=\max\{0,\,l_i+rQ-e_j\}$. Con ventanas estrechas estas M son mucho menores que $l_0$ y la relajación lineal mejora; $F$ y $Q$ también admiten ajustes parecidos. Nuestra implementación usa las M del artículo, para reproducirlo tal cual.
+
+% ----------------------------------------------------------------------
+\section{Comentarios adicionales sobre el modelo}\label{sec:comentarios}
+
+\subsection{Tipo de problema}
+
+El ELRP-TWPR es un problema de programación lineal entera mixta: la función objetivo y todas las restricciones son lineales, $x_{ij}$ e $y_i$ son binarias y $\tau_i$, $w_i$, $q_i$ y $f_i$ son continuas. Es además determinista y estático, porque todos los datos (demandas, ventanas, distancias) se conocen de antemano y se planifica un único día. Desde el punto de vista de la optimización en redes, es un problema de localización y rutas \citep{DrexlSchneider2015} con una particularidad. En el problema clásico las instalaciones que se localizan son los depósitos de los que salen las rutas, y aquí son puntos intermedios por los que las rutas pasan para cargar.
+
+\subsection{Complejidad y dificultades}
+
+El problema es NP-difícil, porque contiene como caso particular el problema del viajante. Basta tomar una batería muy grande, una capacidad de carga muy grande, ventanas temporales que no limiten y un solo vehículo: solo queda decidir el orden de visita de los clientes. Como el problema del viajante es NP-difícil, el ELRP-TWPR también lo es. En la práctica, los autores resuelven de forma exacta instancias de hasta 15 clientes con un límite de dos horas, y no siempre llegan al óptimo.
+
+Además de la complejidad combinatoria, la formulación tiene varias dificultades propias:
+\begin{itemize}[leftmargin=1.4em,itemsep=0.15em,topsep=0.2em]
+\item \textit{Relajación lineal débil.} Las restricciones (9), (10), (16), (18) y (19) son de tipo M grande. Al relajar la integralidad, $x_{ij}$ puede tomar valores fraccionarios que desactivan casi del todo estas restricciones, así que la cota inferior que da la relajación lineal está lejos del óptimo y el árbol de ramificación crece mucho.
+\item \textit{Copias y simetría.} El número de copias $|\Sc_\kappa|$ hay que fijarlo antes de resolver y el artículo no dice cuántas usa. Con pocas copias se pueden perder soluciones. Con muchas, el modelo crece y aparecen soluciones equivalentes, porque las copias de un mismo lugar son intercambiables.
+\item \textit{La batería es una estimación pesimista.} Las restricciones (18) y (19) solo acotan $q_j$ por arriba, así que el solucionador puede suponer menos batería de la real y anotar una recarga $w_i$ mayor de la que cabe. La solución sigue siendo válida, porque cargar menos tarda menos, pero los valores de $w_i$ hay que leerlos con cuidado. Lo comprobamos con nuestro propio código en el capítulo~\ref{sec:resultados}.
+\item \textit{Conteo de estaciones.} En los objetivos (3), (4) y (5) la suma de $y_i$ recorre todo $\Vc$, copias incluidas, mientras que (14) solo cuenta los vértices reales. Una estación que se usa dos veces cuenta doble en el objetivo, aunque sea un solo cargador. En nuestro análisis contamos las estaciones físicas, como en (14).
+\end{itemize}
+
+\subsection{Formulación reforzada}
+
+Para resolver instancias algo mayores, los autores proponen una formulación reforzada. El problema es el mismo, pero descrito con más información para que el solucionador descarte antes las soluciones malas. Tiene cuatro piezas, resumidas en la tabla~\ref{tab:reforzada}. Tres de ellas consisten en resolver antes un problema clásico de optimización en redes para obtener una cota.
+
+{\small
+\begin{xltabular}{\textwidth}{@{}L{0.17\textwidth} L{0.09\textwidth} Y L{0.2\textwidth}@{}}
+\caption[Piezas de la formulación reforzada]{Piezas de la formulación reforzada \citep{SchifferWalther2017}.}\label{tab:reforzada}\\
+\toprule
+\textbf{Pieza} & \textbf{Ecs.} & \textbf{Idea} & \textbf{Problema clásico} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Pieza} & \textbf{Ecs.} & \textbf{Idea} & \textbf{Problema clásico} \\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot
+Arcos imposibles & (25)--(29) & Se eliminan del grafo los arcos que violan una ventana temporal o no permiten volver a tiempo al depósito, los que superan la capacidad de carga o de batería y los que unen un vértice con sus propias copias (esto último no siempre es válido) & Preprocesado de rutas con ventanas \\
+Restricciones modificadas & (30)--(32) & Solo se visita una estación si tiene cargador ($\sum_j x_{ij}\le y_i$), y el número de vehículos y de estaciones se acota también por debajo, con $N^{LB}$ y $O^{LB}$ & Ninguno \\
+Cota de vehículos & (33)--(43) & $N^{LB}$ es la mayor de tres cotas: por capacidad, por clientes incompatibles por sus ventanas y por la duración mínima de recorrer a todos los clientes & Empaquetamiento (\textit{bin packing}), clique máxima y árbol de expansión mínimo \\
+Cota de estaciones & (44)--(53) & Los clientes que no se alcanzan ida y vuelta desde el depósito con la batería llena tienen que quedar cubiertos por alguna estación & Problema de cubrimiento \\
+\end{xltabular}
+}
+
+
+\subsection{Variantes del modelo}
+
+Para medir lo que aportan sus dos novedades, el artículo compara el modelo completo con tres versiones recortadas, que reproducimos en la tabla~\ref{tab:variantes}. En las dos versiones sin localización (EVRP) las estaciones están fijadas de antemano y no se puede cargar en clientes. En las dos sin recarga parcial (sufijo -TW) se obliga a llenar la batería en cada carga.
+
+\begin{table}[!htb]
+\centering\small
+\caption[Variantes comparadas en el artículo]{Variantes comparadas en el artículo \citep[tabla 4]{SchifferWalther2017}.}\label{tab:variantes}
+\begin{tabularx}{\textwidth}{@{}L{0.16\textwidth} C{0.13\textwidth} C{0.13\textwidth} C{0.13\textwidth} Y@{}}
+\toprule
+\textbf{Modelo} & \textbf{Elige dónde cargar} & \textbf{Recarga parcial} & \textbf{Carga en clientes} & \textbf{Cómo se obtiene} \\
+\midrule
+EVRP-TW & No & No & No & (6), (8), (9), (11), (16), (17), (20), (22), (23) y (55)--(59), más la carga completa (60) \\
+EVRP-TWPR & No & Sí & No & Igual, sin (60) \\
+ELRP-TW & Sí & No & Sí & Modelo completo más (54): $q_i+w_i\ge Q\,y_i$ \\
+ELRP-TWPR & Sí & Sí & Sí & Modelo completo, (6)--(24) \\
+\bottomrule
+\end{tabularx}
+\end{table}

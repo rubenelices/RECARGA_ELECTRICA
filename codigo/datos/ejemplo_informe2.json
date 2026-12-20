@@ -1,0 +1,25 @@
+{
+  "nombre": "Ejemplo didáctico del informe 2 (instancia inventada, no procede del artículo)",
+  "unidades": "distancias en km, tiempos en minutos desde el inicio de la jornada, energía en kWh, demanda en cajas",
+  "deposito": [0, 0],
+  "horizonte": [0, 480],
+  "velocidad_kmh": 40,
+  "consumo_kWh_km": 0.25,
+  "potencia_cargador_kW": 40,
+  "Q": 20,
+  "F": 100,
+  "N_UB": 2,
+  "O_UB": 2,
+  "costes": {"vehiculo": 53.32, "distancia": 0.0508, "estacion": 2.47},
+  "clientes": [
+    {"id": "C1", "x": 22,  "y": 4,  "p": 30, "s": 10, "e": 0, "l": 480},
+    {"id": "C2", "x": 30,  "y": 20, "p": 25, "s": 10, "e": 0, "l": 480},
+    {"id": "C3", "x": 14,  "y": 30, "p": 30, "s": 10, "e": 0, "l": 100},
+    {"id": "C4", "x": -16, "y": 26, "p": 35, "s": 10, "e": 0, "l": 480},
+    {"id": "C5", "x": -28, "y": 6,  "p": 30, "s": 10, "e": 0, "l": 195}
+  ],
+  "estaciones": [
+    {"id": "E1", "x": 36,  "y": 34},
+    {"id": "E2", "x": -30, "y": 30}
+  ]
+}

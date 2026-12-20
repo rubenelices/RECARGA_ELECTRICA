@@ -1,0 +1,29 @@
+% ======================================================================
+\chapter{Introducción}\label{sec:introduccion}
+% ======================================================================
+
+\section{Contexto y problema}
+
+Según los datos de la Agencia Internacional de la Energía que recogen \citet{KinayGzaraAlumur2021}, el transporte genera alrededor del 24~\% de las emisiones directas de CO$_2$ del mundo, y el 77~\% de esa cifra procede de los vehículos de carretera. Las empresas de reparto están sustituyendo sus furgonetas de combustión por eléctricas, pero el cambio no es inmediato. Una furgoneta eléctrica tiene una autonomía limitada, tarda en cargar y depende de una red de carga que no está pensada para la logística. Quien planifica una flota así tiene que decidir dónde y cuándo cargar, algo que con vehículos de combustión no hacía falta.
+
+Dónde instalar los cargadores es una decisión estratégica, que se toma una vez y condiciona la operación durante años. Qué ruta hace cada vehículo es una decisión operativa, que se repite cada día. Las dos dependen una de la otra, porque los cargadores que haya determinan qué rutas son posibles y las rutas, dónde hace falta cargar. Si se decide primero una cosa y luego la otra, la solución puede quedar lejos de la mejor. \citet{SchifferWalther2017} proponen decidir las dos a la vez con un único modelo de optimización, el problema de localización y rutas eléctrico con ventanas temporales y recarga parcial (ELRP-TWPR). Su modelo respeta los horarios de los clientes y la capacidad de los vehículos. Los vehículos pueden cargar en estaciones o en los propios clientes, y solo la energía que necesiten.
+
+\section{Interés del tema}
+
+El problema junta dos clásicos de la investigación operativa, la localización de instalaciones y el diseño de rutas. Es NP-difícil, y formularlo obliga a usar varios recursos de modelización poco evidentes. También es una decisión que las empresas de reparto están tomando hoy: tienen que elegir cuántos cargadores instalan y dónde, y esa inversión se juzga por cómo funcionan después las rutas.
+
+Encaja además en la asignatura, porque se formula sobre un grafo dirigido en el que las rutas son caminos y se imponen restricciones de conservación del flujo. Los subciclos se eliminan con restricciones de tipo Miller-Tucker-Zemlin y la formulación reforzada se apoya en problemas clásicos de grafos: el árbol de expansión mínimo, el empaquetamiento, la clique máxima y el cubrimiento. El propio problema pertenece a la familia de los problemas de rutas y de localización con paradas intermedias \citep{SchifferEtAl2019}.
+
+\section{Objetivos}
+
+El artículo se plantea cuatro objetivos: formular el ELRP-TWPR, reforzar la formulación para resolverla más rápido, medir cuánto aportan la localización y la recarga parcial frente a los modelos con estaciones fijas, y analizar cómo cambia la red con distintas funciones objetivo. Los de nuestro proyecto son estos:
+\begin{itemize}[leftmargin=1.4em,itemsep=0.15em,topsep=0.2em]
+\item Entender el modelo y explicarlo con rigor, restricción a restricción.
+\item Situarlo en la literatura anterior y posterior.
+\item Programarlo, verificarlo con las instancias originales y aplicarlo a un ejemplo pequeño y a un caso con doce municipios de Madrid.
+\item Discutir de forma crítica sus resultados y sus limitaciones.
+\end{itemize}
+
+\section{Estructura del documento}
+
+Empezamos por la literatura y la aportación del artículo (capítulo~\ref{sec:literatura}) y por la formulación completa del modelo (capítulo~\ref{sec:formulacion}). En el capítulo~\ref{sec:resultados} explicamos los resultados del artículo, los contrastamos con nuestra implementación y los discutimos. Las conclusiones y las líneas futuras están en el capítulo~\ref{sec:conclusiones}, y el anexo~\ref{sec:anexo} describe el código que se entrega aparte.

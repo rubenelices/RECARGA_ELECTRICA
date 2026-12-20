@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+# LaTeX
+informe/*.aux
+informe/*.log
+informe/*.bbl
+informe/*.blg
+informe/*.out
+informe/*.toc
+informe/*.lof
+informe/*.lot
+informe/main.pdf

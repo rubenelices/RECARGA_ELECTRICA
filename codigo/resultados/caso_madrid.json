@@ -1,0 +1,9463 @@
+{
+ "minimo_sin_bateria": 324.98,
+ "casos": [
+  {
+   "Q": 17.5,
+   "variante": "EVRP-TW",
+   "o_ub": 3,
+   "sitios": [
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "estado": "optimo",
+   "tiempo_s": 0.22,
+   "etiquetas": 3380,
+   "distancia": 349.19,
+   "cargadores": [
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "rutas": [
+    {
+     "distancia": 119.83,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M1",
+       "llegada": 26.2,
+       "inicio": 26.2,
+       "bateria": 12.05,
+       "recarga": 0.0,
+       "salida": 41.2
+      },
+      {
+       "id": "M12",
+       "llegada": 66.6,
+       "inicio": 66.6,
+       "bateria": 6.75,
+       "recarga": 0.0,
+       "salida": 81.6
+      },
+      {
+       "id": "E2",
+       "llegada": 99.8,
+       "inicio": 99.8,
+       "bateria": 2.95,
+       "recarga": 14.55,
+       "salida": 121.7
+      },
+      {
+       "id": "M4",
+       "llegada": 123.4,
+       "inicio": 123.4,
+       "bateria": 17.14,
+       "recarga": 0.0,
+       "salida": 138.4
+      },
+      {
+       "id": "M6",
+       "llegada": 185.4,
+       "inicio": 185.4,
+       "bateria": 7.35,
+       "recarga": 0.0,
+       "salida": 200.4
+      },
+      {
+       "id": "D1",
+       "llegada": 225.6,
+       "inicio": 225.6,
+       "bateria": 2.09,
+       "recarga": 0.0,
+       "salida": 225.6
+      }
+     ]
+    },
+    {
+     "distancia": 103.08,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M2",
+       "llegada": 29.8,
+       "inicio": 29.8,
+       "bateria": 11.3,
+       "recarga": 0.0,
+       "salida": 44.8
+      },
+      {
+       "id": "E3",
+       "llegada": 56.5,
+       "inicio": 56.5,
+       "bateria": 8.86,
+       "recarga": 8.64,
+       "salida": 69.5
+      },
+      {
+       "id": "M9",
+       "llegada": 78.5,
+       "inicio": 78.5,
+       "bateria": 15.61,
+       "recarga": 0.0,
+       "salida": 93.5
+      },
+      {
+       "id": "M3",
+       "llegada": 112.1,
+       "inicio": 112.1,
+       "bateria": 11.73,
+       "recarga": 0.0,
+       "salida": 127.1
+      },
+      {
+       "id": "M11",
+       "llegada": 140.7,
+       "inicio": 180,
+       "bateria": 8.9,
+       "recarga": 0.0,
+       "salida": 195
+      },
+      {
+       "id": "D1",
+       "llegada": 235.9,
+       "inicio": 235.9,
+       "bateria": 0.37,
+       "recarga": 0.0,
+       "salida": 235.9
+      }
+     ]
+    },
+    {
+     "distancia": 126.28,
+     "carga": 85.0,
+     "paradas": [
+      {
+       "id": "M5",
+       "llegada": 33.0,
+       "inicio": 33.0,
+       "bateria": 10.62,
+       "recarga": 0.0,
+       "salida": 48.0
+      },
+      {
+       "id": "E1",
+       "llegada": 60.5,
+       "inicio": 60.5,
+       "bateria": 8.02,
+       "recarga": 9.48,
+       "salida": 74.7
+      },
+      {
+       "id": "M8",
+       "llegada": 103.7,
+       "inicio": 103.7,
+       "bateria": 11.45,
+       "recarga": 0.0,
+       "salida": 118.7
+      },
+      {
+       "id": "M10",
+       "llegada": 148.4,
+       "inicio": 148.4,
+       "bateria": 5.27,
+       "recarga": 0.0,
+       "salida": 163.4
+      },
+      {
+       "id": "M7",
+       "llegada": 175.0,
+       "inicio": 175.0,
+       "bateria": 2.85,
+       "recarga": 0.0,
+       "salida": 190.0
+      },
+      {
+       "id": "E2",
+       "llegada": 203.4,
+       "inicio": 203.4,
+       "bateria": 0.07,
+       "recarga": 17.43,
+       "salida": 229.5
+      },
+      {
+       "id": "D1",
+       "llegada": 251.9,
+       "inicio": 251.9,
+       "bateria": 12.84,
+       "recarga": 0.0,
+       "salida": 251.9
+      }
+     ]
+    }
+   ],
+   "coste": 185.11
+  },
+  {
+   "Q": 17.5,
+   "variante": "EVRP-TWPR",
+   "o_ub": 3,
+   "sitios": [
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "estado": "optimo",
+   "tiempo_s": 0.22,
+   "etiquetas": 3323,
+   "distancia": 349.19,
+   "cargadores": [
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "rutas": [
+    {
+     "distancia": 119.83,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M1",
+       "llegada": 26.2,
+       "inicio": 26.2,
+       "bateria": 12.05,
+       "recarga": 0.0,
+       "salida": 41.2
+      },
+      {
+       "id": "M12",
+       "llegada": 66.6,
+       "inicio": 66.6,
+       "bateria": 6.75,
+       "recarga": 0.0,
+       "salida": 81.6
+      },
+      {
+       "id": "E2",
+       "llegada": 99.8,
+       "inicio": 99.8,
+       "bateria": 2.95,
+       "recarga": 12.46,
+       "salida": 118.5
+      },
+      {
+       "id": "M4",
+       "llegada": 120.3,
+       "inicio": 120.3,
+       "bateria": 15.05,
+       "recarga": 0.0,
+       "salida": 135.3
+      },
+      {
+       "id": "M6",
+       "llegada": 182.2,
+       "inicio": 182.2,
+       "bateria": 5.26,
+       "recarga": 0.0,
+       "salida": 197.2
+      },
+      {
+       "id": "D1",
+       "llegada": 222.5,
+       "inicio": 222.5,
+       "bateria": 0.0,
+       "recarga": 0.0,
+       "salida": 222.5
+      }
+     ]
+    },
+    {
+     "distancia": 103.08,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M2",
+       "llegada": 29.8,
+       "inicio": 29.8,
+       "bateria": 11.3,
+       "recarga": 0.0,
+       "salida": 44.8
+      },
+      {
+       "id": "E3",
+       "llegada": 56.5,
+       "inicio": 56.5,
+       "bateria": 8.86,
+       "recarga": 8.27,
+       "salida": 68.9
+      },
+      {
+       "id": "M9",
+       "llegada": 78.0,
+       "inicio": 78.0,
+       "bateria": 15.23,
+       "recarga": 0.0,
+       "salida": 93.0
+      },
+      {
+       "id": "M3",
+       "llegada": 111.6,
+       "inicio": 111.6,
+       "bateria": 11.36,
+       "recarga": 0.0,
+       "salida": 126.6
+      },
+      {
+       "id": "M11",
+       "llegada": 140.2,
+       "inicio": 180,
+       "bateria": 8.53,
+       "recarga": 0.0,
+       "salida": 195
+      },
+      {
+       "id": "D1",
+       "llegada": 235.9,
+       "inicio": 235.9,
+       "bateria": -0.0,
+       "recarga": 0.0,
+       "salida": 235.9
+      }
+     ]
+    },
+    {
+     "distancia": 126.28,
+     "carga": 85.0,
+     "paradas": [
+      {
+       "id": "M5",
+       "llegada": 33.0,
+       "inicio": 33.0,
+       "bateria": 10.62,
+       "recarga": 0.0,
+       "salida": 48.0
+      },
+      {
+       "id": "E1",
+       "llegada": 60.5,
+       "inicio": 60.5,
+       "bateria": 8.02,
+       "recarga": 9.48,
+       "salida": 74.7
+      },
+      {
+       "id": "M8",
+       "llegada": 103.7,
+       "inicio": 103.7,
+       "bateria": 11.45,
+       "recarga": 0.0,
+       "salida": 118.7
+      },
+      {
+       "id": "M10",
+       "llegada": 148.4,
+       "inicio": 148.4,
+       "bateria": 5.27,
+       "recarga": 0.0,
+       "salida": 163.4
+      },
+      {
+       "id": "M7",
+       "llegada": 175.0,
+       "inicio": 175.0,
+       "bateria": 2.85,
+       "recarga": 0.0,
+       "salida": 190.0
+      },
+      {
+       "id": "E2",
+       "llegada": 203.4,
+       "inicio": 203.4,
+       "bateria": 0.07,
+       "recarga": 4.59,
+       "salida": 210.2
+      },
+      {
+       "id": "D1",
+       "llegada": 232.6,
+       "inicio": 232.6,
+       "bateria": 0.0,
+       "recarga": 0.0,
+       "salida": 232.6
+      }
+     ]
+    }
+   ],
+   "coste": 185.11
+  },
+  {
+   "Q": 17.5,
+   "variante": "ELRP-TWPR",
+   "o_ub": 1,
+   "sitios": [
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "estado": "infactible",
+   "tiempo_s": 0.47,
+   "etiquetas": 24198
+  },
+  {
+   "Q": 17.5,
+   "variante": "ELRP-TWPR",
+   "o_ub": 2,
+   "sitios": [
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "estado": "infactible",
+   "tiempo_s": 0.97,
+   "etiquetas": 61077
+  },
+  {
+   "Q": 17.5,
+   "variante": "ELRP-TWPR",
+   "o_ub": 3,
+   "sitios": [
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "estado": "optimo",
+   "tiempo_s": 0.18,
+   "etiquetas": 3323,
+   "distancia": 349.19,
+   "cargadores": [
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "rutas": [
+    {
+     "distancia": 119.83,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M1",
+       "llegada": 26.2,
+       "inicio": 26.2,
+       "bateria": 12.05,
+       "recarga": 0.0,
+       "salida": 41.2
+      },
+      {
+       "id": "M12",
+       "llegada": 66.6,
+       "inicio": 66.6,
+       "bateria": 6.75,
+       "recarga": 0.0,
+       "salida": 81.6
+      },
+      {
+       "id": "E2",
+       "llegada": 99.8,
+       "inicio": 99.8,
+       "bateria": 2.95,
+       "recarga": 12.46,
+       "salida": 118.5
+      },
+      {
+       "id": "M4",
+       "llegada": 120.3,
+       "inicio": 120.3,
+       "bateria": 15.05,
+       "recarga": 0.0,
+       "salida": 135.3
+      },
+      {
+       "id": "M6",
+       "llegada": 182.2,
+       "inicio": 182.2,
+       "bateria": 5.26,
+       "recarga": 0.0,
+       "salida": 197.2
+      },
+      {
+       "id": "D1",
+       "llegada": 222.5,
+       "inicio": 222.5,
+       "bateria": 0.0,
+       "recarga": 0.0,
+       "salida": 222.5
+      }
+     ]
+    },
+    {
+     "distancia": 103.08,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M2",
+       "llegada": 29.8,
+       "inicio": 29.8,
+       "bateria": 11.3,
+       "recarga": 0.0,
+       "salida": 44.8
+      },
+      {
+       "id": "E3",
+       "llegada": 56.5,
+       "inicio": 56.5,
+       "bateria": 8.86,
+       "recarga": 8.27,
+       "salida": 68.9
+      },
+      {
+       "id": "M9",
+       "llegada": 78.0,
+       "inicio": 78.0,
+       "bateria": 15.23,
+       "recarga": 0.0,
+       "salida": 93.0
+      },
+      {
+       "id": "M3",
+       "llegada": 111.6,
+       "inicio": 111.6,
+       "bateria": 11.36,
+       "recarga": 0.0,
+       "salida": 126.6
+      },
+      {
+       "id": "M11",
+       "llegada": 140.2,
+       "inicio": 180,
+       "bateria": 8.53,
+       "recarga": 0.0,
+       "salida": 195
+      },
+      {
+       "id": "D1",
+       "llegada": 235.9,
+       "inicio": 235.9,
+       "bateria": -0.0,
+       "recarga": 0.0,
+       "salida": 235.9
+      }
+     ]
+    },
+    {
+     "distancia": 126.28,
+     "carga": 85.0,
+     "paradas": [
+      {
+       "id": "M5",
+       "llegada": 33.0,
+       "inicio": 33.0,
+       "bateria": 10.62,
+       "recarga": 0.0,
+       "salida": 48.0
+      },
+      {
+       "id": "E1",
+       "llegada": 60.5,
+       "inicio": 60.5,
+       "bateria": 8.02,
+       "recarga": 9.48,
+       "salida": 74.7
+      },
+      {
+       "id": "M8",
+       "llegada": 103.7,
+       "inicio": 103.7,
+       "bateria": 11.45,
+       "recarga": 0.0,
+       "salida": 118.7
+      },
+      {
+       "id": "M10",
+       "llegada": 148.4,
+       "inicio": 148.4,
+       "bateria": 5.27,
+       "recarga": 0.0,
+       "salida": 163.4
+      },
+      {
+       "id": "M7",
+       "llegada": 175.0,
+       "inicio": 175.0,
+       "bateria": 2.85,
+       "recarga": 0.0,
+       "salida": 190.0
+      },
+      {
+       "id": "E2",
+       "llegada": 203.4,
+       "inicio": 203.4,
+       "bateria": 0.07,
+       "recarga": 4.59,
+       "salida": 210.2
+      },
+      {
+       "id": "D1",
+       "llegada": 232.6,
+       "inicio": 232.6,
+       "bateria": 0.0,
+       "recarga": 0.0,
+       "salida": 232.6
+      }
+     ]
+    }
+   ],
+   "coste": 185.11
+  },
+  {
+   "Q": 17.5,
+   "variante": "ELRP-TW",
+   "o_ub": 1,
+   "sitios": null,
+   "estado": "infactible",
+   "tiempo_s": 1.37,
+   "etiquetas": 83036
+  },
+  {
+   "Q": 17.5,
+   "variante": "ELRP-TW",
+   "o_ub": 2,
+   "sitios": null,
+   "estado": "optimo",
+   "tiempo_s": 0.63,
+   "etiquetas": 34282,
+   "distancia": 354.5,
+   "cargadores": [
+    "M5",
+    "M7"
+   ],
+   "rutas": [
+    {
+     "distancia": 94.18,
+     "carga": 90.0,
+     "paradas": [
+      {
+       "id": "M1",
+       "llegada": 26.2,
+       "inicio": 26.2,
+       "bateria": 12.05,
+       "recarga": 0.0,
+       "salida": 41.2
+      },
+      {
+       "id": "M12",
+       "llegada": 66.6,
+       "inicio": 66.6,
+       "bateria": 6.75,
+       "recarga": 0.0,
+       "salida": 81.6
+      },
+      {
+       "id": "M7",
+       "llegada": 107.9,
+       "inicio": 107.9,
+       "bateria": 1.28,
+       "recarga": 16.22,
+       "salida": 132.2
+      },
+      {
+       "id": "M4",
+       "llegada": 145.5,
+       "inicio": 145.5,
+       "bateria": 14.72,
+       "recarga": 0.0,
+       "salida": 160.5
+      },
+      {
+       "id": "D1",
+       "llegada": 182.3,
+       "inicio": 182.3,
+       "bateria": 10.17,
+       "recarga": 0.0,
+       "salida": 182.3
+      }
+     ]
+    },
+    {
+     "distancia": 97.3,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M2",
+       "llegada": 29.8,
+       "inicio": 29.8,
+       "bateria": 11.3,
+       "recarga": 0.0,
+       "salida": 44.8
+      },
+      {
+       "id": "M9",
+       "llegada": 57.3,
+       "inicio": 57.3,
+       "bateria": 8.68,
+       "recarga": 0.0,
+       "salida": 72.3
+      },
+      {
+       "id": "M3",
+       "llegada": 90.9,
+       "inicio": 90.9,
+       "bateria": 4.81,
+       "recarga": 0.0,
+       "salida": 105.9
+      },
+      {
+       "id": "M11",
+       "llegada": 119.5,
+       "inicio": 180,
+       "bateria": 1.98,
+       "recarga": 0.0,
+       "salida": 195
+      },
+      {
+       "id": "M5",
+       "llegada": 204.2,
+       "inicio": 204.2,
+       "bateria": 0.06,
+       "recarga": 17.44,
+       "salida": 230.4
+      },
+      {
+       "id": "D1",
+       "llegada": 263.4,
+       "inicio": 263.4,
+       "bateria": 10.62,
+       "recarga": 0.0,
+       "salida": 263.4
+      }
+     ]
+    },
+    {
+     "distancia": 163.02,
+     "carga": 95.0,
+     "paradas": [
+      {
+       "id": "M6",
+       "llegada": 25.3,
+       "inicio": 120,
+       "bateria": 12.24,
+       "recarga": 0.0,
+       "salida": 135
+      },
+      {
+       "id": "M5",
+       "llegada": 187.8,
+       "inicio": 187.8,
+       "bateria": 1.24,
+       "recarga": 16.26,
+       "salida": 212.2
+      },
+      {
+       "id": "M8",
+       "llegada": 253.5,
+       "inicio": 253.5,
+       "bateria": 8.89,
+       "recarga": 0.0,
+       "salida": 268.5
+      },
+      {
+       "id": "M10",
+       "llegada": 298.2,
+       "inicio": 298.2,
+       "bateria": 2.71,
+       "recarga": 0.0,
+       "salida": 313.2
+      },
+      {
+       "id": "M7",
+       "llegada": 324.8,
+       "inicio": 324.8,
+       "bateria": 0.29,
+       "recarga": 17.21,
+       "salida": 350.6
+      },
+      {
+       "id": "D1",
+       "llegada": 385.6,
+       "inicio": 385.6,
+       "bateria": 10.22,
+       "recarga": 0.0,
+       "salida": 385.6
+      }
+     ]
+    }
+   ],
+   "coste": 182.91
+  },
+  {
+   "Q": 17.5,
+   "variante": "ELRP-TW",
+   "o_ub": 3,
+   "sitios": null,
+   "estado": "optimo",
+   "tiempo_s": 0.15,
+   "etiquetas": 4325,
+   "distancia": 324.98,
+   "cargadores": [
+    "M1",
+    "M3",
+    "M8"
+   ],
+   "rutas": [
+    {
+     "distancia": 96.2,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M2",
+       "llegada": 29.8,
+       "inicio": 29.8,
+       "bateria": 11.3,
+       "recarga": 0.0,
+       "salida": 44.8
+      },
+      {
+       "id": "M9",
+       "llegada": 57.3,
+       "inicio": 57.3,
+       "bateria": 8.68,
+       "recarga": 0.0,
+       "salida": 72.3
+      },
+      {
+       "id": "M3",
+       "llegada": 90.9,
+       "inicio": 90.9,
+       "bateria": 4.81,
+       "recarga": 12.69,
+       "salida": 109.9
+      },
+      {
+       "id": "M11",
+       "llegada": 123.5,
+       "inicio": 180,
+       "bateria": 14.67,
+       "recarga": 0.0,
+       "salida": 195
+      },
+      {
+       "id": "D1",
+       "llegada": 235.9,
+       "inicio": 235.9,
+       "bateria": 6.14,
+       "recarga": 0.0,
+       "salida": 235.9
+      }
+     ]
+    },
+    {
+     "distancia": 103.25,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M4",
+       "llegada": 21.8,
+       "inicio": 21.8,
+       "bateria": 12.95,
+       "recarga": 0.0,
+       "salida": 36.8
+      },
+      {
+       "id": "M12",
+       "llegada": 56.7,
+       "inicio": 56.7,
+       "bateria": 8.81,
+       "recarga": 0.0,
+       "salida": 71.7
+      },
+      {
+       "id": "M1",
+       "llegada": 97.2,
+       "inicio": 97.2,
+       "bateria": 3.51,
+       "recarga": 13.99,
+       "salida": 118.1
+      },
+      {
+       "id": "M6",
+       "llegada": 149.6,
+       "inicio": 149.6,
+       "bateria": 10.94,
+       "recarga": 0.0,
+       "salida": 164.6
+      },
+      {
+       "id": "D1",
+       "llegada": 189.9,
+       "inicio": 189.9,
+       "bateria": 5.68,
+       "recarga": 0.0,
+       "salida": 189.9
+      }
+     ]
+    },
+    {
+     "distancia": 125.53,
+     "carga": 85.0,
+     "paradas": [
+      {
+       "id": "M5",
+       "llegada": 33.0,
+       "inicio": 33.0,
+       "bateria": 10.62,
+       "recarga": 0.0,
+       "salida": 48.0
+      },
+      {
+       "id": "M8",
+       "llegada": 89.4,
+       "inicio": 89.4,
+       "bateria": 2.01,
+       "recarga": 15.49,
+       "salida": 112.6
+      },
+      {
+       "id": "M10",
+       "llegada": 142.3,
+       "inicio": 142.3,
+       "bateria": 11.32,
+       "recarga": 0.0,
+       "salida": 157.3
+      },
+      {
+       "id": "M7",
+       "llegada": 168.9,
+       "inicio": 168.9,
+       "bateria": 8.9,
+       "recarga": 0.0,
+       "salida": 183.9
+      },
+      {
+       "id": "D1",
+       "llegada": 218.9,
+       "inicio": 218.9,
+       "bateria": 1.61,
+       "recarga": 0.0,
+       "salida": 218.9
+      }
+     ]
+    }
+   ],
+   "coste": 183.88
+  },
+  {
+   "Q": 17.5,
+   "variante": "ELRP-TWPR",
+   "o_ub": 0,
+   "sitios": null,
+   "estado": "infactible",
+   "tiempo_s": 0.29,
+   "etiquetas": 881
+  },
+  {
+   "Q": 17.5,
+   "variante": "ELRP-TWPR",
+   "o_ub": 1,
+   "sitios": null,
+   "estado": "infactible",
+   "tiempo_s": 1.58,
+   "etiquetas": 86383
+  },
+  {
+   "Q": 17.5,
+   "variante": "ELRP-TWPR",
+   "o_ub": 2,
+   "sitios": null,
+   "estado": "optimo",
+   "tiempo_s": 0.66,
+   "etiquetas": 35796,
+   "distancia": 354.5,
+   "cargadores": [
+    "M5",
+    "M7"
+   ],
+   "rutas": [
+    {
+     "distancia": 94.18,
+     "carga": 90.0,
+     "paradas": [
+      {
+       "id": "M1",
+       "llegada": 26.2,
+       "inicio": 26.2,
+       "bateria": 12.05,
+       "recarga": 0.0,
+       "salida": 41.2
+      },
+      {
+       "id": "M12",
+       "llegada": 66.6,
+       "inicio": 66.6,
+       "bateria": 6.75,
+       "recarga": 0.0,
+       "salida": 81.6
+      },
+      {
+       "id": "M7",
+       "llegada": 107.9,
+       "inicio": 107.9,
+       "bateria": 1.28,
+       "recarga": 6.04,
+       "salida": 122.9
+      },
+      {
+       "id": "M4",
+       "llegada": 136.2,
+       "inicio": 136.2,
+       "bateria": 4.55,
+       "recarga": 0.0,
+       "salida": 151.2
+      },
+      {
+       "id": "D1",
+       "llegada": 173.0,
+       "inicio": 173.0,
+       "bateria": 0.0,
+       "recarga": 0.0,
+       "salida": 173.0
+      }
+     ]
+    },
+    {
+     "distancia": 97.3,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M2",
+       "llegada": 29.8,
+       "inicio": 29.8,
+       "bateria": 11.3,
+       "recarga": 0.0,
+       "salida": 44.8
+      },
+      {
+       "id": "M9",
+       "llegada": 57.3,
+       "inicio": 57.3,
+       "bateria": 8.68,
+       "recarga": 0.0,
+       "salida": 72.3
+      },
+      {
+       "id": "M3",
+       "llegada": 90.9,
+       "inicio": 90.9,
+       "bateria": 4.81,
+       "recarga": 0.0,
+       "salida": 105.9
+      },
+      {
+       "id": "M11",
+       "llegada": 119.5,
+       "inicio": 180,
+       "bateria": 1.98,
+       "recarga": 0.0,
+       "salida": 195
+      },
+      {
+       "id": "M5",
+       "llegada": 204.2,
+       "inicio": 204.2,
+       "bateria": 0.06,
+       "recarga": 6.83,
+       "salida": 214.5
+      },
+      {
+       "id": "D1",
+       "llegada": 247.5,
+       "inicio": 247.5,
+       "bateria": -0.0,
+       "recarga": 0.0,
+       "salida": 247.5
+      }
+     ]
+    },
+    {
+     "distancia": 163.02,
+     "carga": 95.0,
+     "paradas": [
+      {
+       "id": "M6",
+       "llegada": 25.3,
+       "inicio": 120,
+       "bateria": 12.24,
+       "recarga": 0.0,
+       "salida": 135
+      },
+      {
+       "id": "M5",
+       "llegada": 187.8,
+       "inicio": 187.8,
+       "bateria": 1.24,
+       "recarga": 16.26,
+       "salida": 212.2
+      },
+      {
+       "id": "M8",
+       "llegada": 253.5,
+       "inicio": 253.5,
+       "bateria": 8.89,
+       "recarga": 0.0,
+       "salida": 268.5
+      },
+      {
+       "id": "M10",
+       "llegada": 298.2,
+       "inicio": 298.2,
+       "bateria": 2.71,
+       "recarga": 0.0,
+       "salida": 313.2
+      },
+      {
+       "id": "M7",
+       "llegada": 324.8,
+       "inicio": 324.8,
+       "bateria": 0.29,
+       "recarga": 7.0,
+       "salida": 335.3
+      },
+      {
+       "id": "D1",
+       "llegada": 370.3,
+       "inicio": 370.3,
+       "bateria": -0.0,
+       "recarga": 0.0,
+       "salida": 370.3
+      }
+     ]
+    }
+   ],
+   "coste": 182.91
+  },
+  {
+   "Q": 17.5,
+   "variante": "ELRP-TWPR",
+   "o_ub": 3,
+   "sitios": null,
+   "estado": "optimo",
+   "tiempo_s": 0.15,
+   "etiquetas": 4457,
+   "distancia": 324.98,
+   "cargadores": [
+    "M1",
+    "M3",
+    "M8"
+   ],
+   "rutas": [
+    {
+     "distancia": 96.2,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M2",
+       "llegada": 29.8,
+       "inicio": 29.8,
+       "bateria": 11.3,
+       "recarga": 0.0,
+       "salida": 44.8
+      },
+      {
+       "id": "M9",
+       "llegada": 57.3,
+       "inicio": 57.3,
+       "bateria": 8.68,
+       "recarga": 0.0,
+       "salida": 72.3
+      },
+      {
+       "id": "M3",
+       "llegada": 90.9,
+       "inicio": 90.9,
+       "bateria": 4.81,
+       "recarga": 6.55,
+       "salida": 105.9
+      },
+      {
+       "id": "M11",
+       "llegada": 119.5,
+       "inicio": 180,
+       "bateria": 8.53,
+       "recarga": 0.0,
+       "salida": 195
+      },
+      {
+       "id": "D1",
+       "llegada": 235.9,
+       "inicio": 235.9,
+       "bateria": -0.0,
+       "recarga": 0.0,
+       "salida": 235.9
+      }
+     ]
+    },
+    {
+     "distancia": 103.25,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M4",
+       "llegada": 21.8,
+       "inicio": 21.8,
+       "bateria": 12.95,
+       "recarga": 0.0,
+       "salida": 36.8
+      },
+      {
+       "id": "M12",
+       "llegada": 56.7,
+       "inicio": 56.7,
+       "bateria": 8.81,
+       "recarga": 0.0,
+       "salida": 71.7
+      },
+      {
+       "id": "M1",
+       "llegada": 97.2,
+       "inicio": 97.2,
+       "bateria": 3.51,
+       "recarga": 8.31,
+       "salida": 112.2
+      },
+      {
+       "id": "M6",
+       "llegada": 143.6,
+       "inicio": 143.6,
+       "bateria": 5.26,
+       "recarga": 0.0,
+       "salida": 158.6
+      },
+      {
+       "id": "D1",
+       "llegada": 183.9,
+       "inicio": 183.9,
+       "bateria": 0.0,
+       "recarga": 0.0,
+       "salida": 183.9
+      }
+     ]
+    },
+    {
+     "distancia": 125.53,
+     "carga": 85.0,
+     "paradas": [
+      {
+       "id": "M5",
+       "llegada": 33.0,
+       "inicio": 33.0,
+       "bateria": 10.62,
+       "recarga": 0.0,
+       "salida": 48.0
+      },
+      {
+       "id": "M8",
+       "llegada": 89.4,
+       "inicio": 89.4,
+       "bateria": 2.01,
+       "recarga": 13.88,
+       "salida": 110.2
+      },
+      {
+       "id": "M10",
+       "llegada": 139.9,
+       "inicio": 139.9,
+       "bateria": 9.71,
+       "recarga": 0.0,
+       "salida": 154.9
+      },
+      {
+       "id": "M7",
+       "llegada": 166.5,
+       "inicio": 166.5,
+       "bateria": 7.28,
+       "recarga": 0.0,
+       "salida": 181.5
+      },
+      {
+       "id": "D1",
+       "llegada": 216.5,
+       "inicio": 216.5,
+       "bateria": -0.0,
+       "recarga": 0.0,
+       "salida": 216.5
+      }
+     ]
+    }
+   ],
+   "coste": 183.88
+  },
+  {
+   "Q": 17.5,
+   "variante": "ELRP-TWPR",
+   "o_ub": 4,
+   "sitios": null,
+   "estado": "optimo",
+   "tiempo_s": 0.16,
+   "etiquetas": 4534,
+   "distancia": 324.98,
+   "cargadores": [
+    "M1",
+    "M3",
+    "M8"
+   ],
+   "rutas": [
+    {
+     "distancia": 96.2,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M2",
+       "llegada": 29.8,
+       "inicio": 29.8,
+       "bateria": 11.3,
+       "recarga": 0.0,
+       "salida": 44.8
+      },
+      {
+       "id": "M9",
+       "llegada": 57.3,
+       "inicio": 57.3,
+       "bateria": 8.68,
+       "recarga": 0.0,
+       "salida": 72.3
+      },
+      {
+       "id": "M3",
+       "llegada": 90.9,
+       "inicio": 90.9,
+       "bateria": 4.81,
+       "recarga": 6.55,
+       "salida": 105.9
+      },
+      {
+       "id": "M11",
+       "llegada": 119.5,
+       "inicio": 180,
+       "bateria": 8.53,
+       "recarga": 0.0,
+       "salida": 195
+      },
+      {
+       "id": "D1",
+       "llegada": 235.9,
+       "inicio": 235.9,
+       "bateria": -0.0,
+       "recarga": 0.0,
+       "salida": 235.9
+      }
+     ]
+    },
+    {
+     "distancia": 103.25,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M4",
+       "llegada": 21.8,
+       "inicio": 21.8,
+       "bateria": 12.95,
+       "recarga": 0.0,
+       "salida": 36.8
+      },
+      {
+       "id": "M12",
+       "llegada": 56.7,
+       "inicio": 56.7,
+       "bateria": 8.81,
+       "recarga": 0.0,
+       "salida": 71.7
+      },
+      {
+       "id": "M1",
+       "llegada": 97.2,
+       "inicio": 97.2,
+       "bateria": 3.51,
+       "recarga": 8.31,
+       "salida": 112.2
+      },
+      {
+       "id": "M6",
+       "llegada": 143.6,
+       "inicio": 143.6,
+       "bateria": 5.26,
+       "recarga": 0.0,
+       "salida": 158.6
+      },
+      {
+       "id": "D1",
+       "llegada": 183.9,
+       "inicio": 183.9,
+       "bateria": 0.0,
+       "recarga": 0.0,
+       "salida": 183.9
+      }
+     ]
+    },
+    {
+     "distancia": 125.53,
+     "carga": 85.0,
+     "paradas": [
+      {
+       "id": "M5",
+       "llegada": 33.0,
+       "inicio": 33.0,
+       "bateria": 10.62,
+       "recarga": 0.0,
+       "salida": 48.0
+      },
+      {
+       "id": "M8",
+       "llegada": 89.4,
+       "inicio": 89.4,
+       "bateria": 2.01,
+       "recarga": 13.88,
+       "salida": 110.2
+      },
+      {
+       "id": "M10",
+       "llegada": 139.9,
+       "inicio": 139.9,
+       "bateria": 9.71,
+       "recarga": 0.0,
+       "salida": 154.9
+      },
+      {
+       "id": "M7",
+       "llegada": 166.5,
+       "inicio": 166.5,
+       "bateria": 7.28,
+       "recarga": 0.0,
+       "salida": 181.5
+      },
+      {
+       "id": "D1",
+       "llegada": 216.5,
+       "inicio": 216.5,
+       "bateria": -0.0,
+       "recarga": 0.0,
+       "salida": 216.5
+      }
+     ]
+    }
+   ],
+   "coste": 183.88
+  },
+  {
+   "Q": 20,
+   "variante": "EVRP-TW",
+   "o_ub": 3,
+   "sitios": [
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "estado": "optimo",
+   "tiempo_s": 0.19,
+   "etiquetas": 3729,
+   "distancia": 347.8,
+   "cargadores": [
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "rutas": [
+    {
+     "distancia": 103.08,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M2",
+       "llegada": 29.8,
+       "inicio": 29.8,
+       "bateria": 13.8,
+       "recarga": 0.0,
+       "salida": 44.8
+      },
+      {
+       "id": "E3",
+       "llegada": 56.5,
+       "inicio": 56.5,
+       "bateria": 11.36,
+       "recarga": 8.64,
+       "salida": 69.5
+      },
+      {
+       "id": "M9",
+       "llegada": 78.5,
+       "inicio": 78.5,
+       "bateria": 18.11,
+       "recarga": 0.0,
+       "salida": 93.5
+      },
+      {
+       "id": "M3",
+       "llegada": 112.1,
+       "inicio": 112.1,
+       "bateria": 14.23,
+       "recarga": 0.0,
+       "salida": 127.1
+      },
+      {
+       "id": "M11",
+       "llegada": 140.7,
+       "inicio": 180,
+       "bateria": 11.4,
+       "recarga": 0.0,
+       "salida": 195
+      },
+      {
+       "id": "D1",
+       "llegada": 235.9,
+       "inicio": 235.9,
+       "bateria": 2.87,
+       "recarga": 0.0,
+       "salida": 235.9
+      }
+     ]
+    },
+    {
+     "distancia": 126.28,
+     "carga": 85.0,
+     "paradas": [
+      {
+       "id": "M5",
+       "llegada": 33.0,
+       "inicio": 33.0,
+       "bateria": 13.12,
+       "recarga": 0.0,
+       "salida": 48.0
+      },
+      {
+       "id": "E1",
+       "llegada": 60.5,
+       "inicio": 60.5,
+       "bateria": 10.52,
+       "recarga": 9.48,
+       "salida": 74.7
+      },
+      {
+       "id": "M8",
+       "llegada": 103.7,
+       "inicio": 103.7,
+       "bateria": 13.95,
+       "recarga": 0.0,
+       "salida": 118.7
+      },
+      {
+       "id": "M10",
+       "llegada": 148.4,
+       "inicio": 148.4,
+       "bateria": 7.77,
+       "recarga": 0.0,
+       "salida": 163.4
+      },
+      {
+       "id": "M7",
+       "llegada": 175.0,
+       "inicio": 175.0,
+       "bateria": 5.35,
+       "recarga": 0.0,
+       "salida": 190.0
+      },
+      {
+       "id": "E2",
+       "llegada": 203.4,
+       "inicio": 203.4,
+       "bateria": 2.57,
+       "recarga": 17.43,
+       "salida": 229.5
+      },
+      {
+       "id": "D1",
+       "llegada": 251.9,
+       "inicio": 251.9,
+       "bateria": 15.34,
+       "recarga": 0.0,
+       "salida": 251.9
+      }
+     ]
+    },
+    {
+     "distancia": 118.44,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M12",
+       "llegada": 29.5,
+       "inicio": 29.5,
+       "bateria": 13.85,
+       "recarga": 0.0,
+       "salida": 44.5
+      },
+      {
+       "id": "E2",
+       "llegada": 62.8,
+       "inicio": 62.8,
+       "bateria": 10.05,
+       "recarga": 9.95,
+       "salida": 77.7
+      },
+      {
+       "id": "M4",
+       "llegada": 79.4,
+       "inicio": 79.4,
+       "bateria": 19.64,
+       "recarga": 0.0,
+       "salida": 94.4
+      },
+      {
+       "id": "M1",
+       "llegada": 130.3,
+       "inicio": 130.3,
+       "bateria": 12.16,
+       "recarga": 0.0,
+       "salida": 145.3
+      },
+      {
+       "id": "M6",
+       "llegada": 176.8,
+       "inicio": 176.8,
+       "bateria": 5.6,
+       "recarga": 0.0,
+       "salida": 191.8
+      },
+      {
+       "id": "D1",
+       "llegada": 217.1,
+       "inicio": 217.1,
+       "bateria": 0.34,
+       "recarga": 0.0,
+       "salida": 217.1
+      }
+     ]
+    }
+   ],
+   "coste": 185.04
+  },
+  {
+   "Q": 20,
+   "variante": "EVRP-TWPR",
+   "o_ub": 3,
+   "sitios": [
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "estado": "optimo",
+   "tiempo_s": 0.2,
+   "etiquetas": 3677,
+   "distancia": 346.64,
+   "cargadores": [
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "rutas": [
+    {
+     "distancia": 103.08,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M2",
+       "llegada": 29.8,
+       "inicio": 29.8,
+       "bateria": 13.8,
+       "recarga": 0.0,
+       "salida": 44.8
+      },
+      {
+       "id": "E3",
+       "llegada": 56.5,
+       "inicio": 56.5,
+       "bateria": 11.36,
+       "recarga": 5.77,
+       "salida": 65.1
+      },
+      {
+       "id": "M9",
+       "llegada": 74.2,
+       "inicio": 74.2,
+       "bateria": 15.23,
+       "recarga": 0.0,
+       "salida": 89.2
+      },
+      {
+       "id": "M3",
+       "llegada": 107.8,
+       "inicio": 107.8,
+       "bateria": 11.36,
+       "recarga": 0.0,
+       "salida": 122.8
+      },
+      {
+       "id": "M11",
+       "llegada": 136.4,
+       "inicio": 180,
+       "bateria": 8.53,
+       "recarga": 0.0,
+       "salida": 195
+      },
+      {
+       "id": "D1",
+       "llegada": 235.9,
+       "inicio": 235.9,
+       "bateria": -0.0,
+       "recarga": 0.0,
+       "salida": 235.9
+      }
+     ]
+    },
+    {
+     "distancia": 96.13,
+     "carga": 85.0,
+     "paradas": [
+      {
+       "id": "M4",
+       "llegada": 21.8,
+       "inicio": 21.8,
+       "bateria": 15.45,
+       "recarga": 0.0,
+       "salida": 36.8
+      },
+      {
+       "id": "E2",
+       "llegada": 38.6,
+       "inicio": 38.6,
+       "bateria": 15.09,
+       "recarga": 4.03,
+       "salida": 44.6
+      },
+      {
+       "id": "M1",
+       "llegada": 79.7,
+       "inicio": 79.7,
+       "bateria": 11.82,
+       "recarga": 0.0,
+       "salida": 94.7
+      },
+      {
+       "id": "M6",
+       "llegada": 126.1,
+       "inicio": 126.1,
+       "bateria": 5.26,
+       "recarga": 0.0,
+       "salida": 141.1
+      },
+      {
+       "id": "D1",
+       "llegada": 166.4,
+       "inicio": 166.4,
+       "bateria": 0.0,
+       "recarga": 0.0,
+       "salida": 166.4
+      }
+     ]
+    },
+    {
+     "distancia": 147.42,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M12",
+       "llegada": 29.5,
+       "inicio": 29.5,
+       "bateria": 13.85,
+       "recarga": 0.0,
+       "salida": 44.5
+      },
+      {
+       "id": "E2",
+       "llegada": 62.8,
+       "inicio": 62.8,
+       "bateria": 10.05,
+       "recarga": 7.38,
+       "salida": 73.8
+      },
+      {
+       "id": "M7",
+       "llegada": 87.2,
+       "inicio": 87.2,
+       "bateria": 14.65,
+       "recarga": 0.0,
+       "salida": 102.2
+      },
+      {
+       "id": "M10",
+       "llegada": 113.8,
+       "inicio": 113.8,
+       "bateria": 12.23,
+       "recarga": 0.0,
+       "salida": 128.8
+      },
+      {
+       "id": "M8",
+       "llegada": 158.5,
+       "inicio": 158.5,
+       "bateria": 6.05,
+       "recarga": 0.0,
+       "salida": 173.5
+      },
+      {
+       "id": "E1",
+       "llegada": 202.5,
+       "inicio": 202.5,
+       "bateria": 0.0,
+       "recarga": 9.48,
+       "salida": 216.7
+      },
+      {
+       "id": "M5",
+       "llegada": 229.2,
+       "inicio": 229.2,
+       "bateria": 6.88,
+       "recarga": 0.0,
+       "salida": 244.2
+      },
+      {
+       "id": "D1",
+       "llegada": 277.2,
+       "inicio": 277.2,
+       "bateria": 0.0,
+       "recarga": 0.0,
+       "salida": 277.2
+      }
+     ]
+    }
+   ],
+   "coste": 184.98
+  },
+  {
+   "Q": 20,
+   "variante": "ELRP-TWPR",
+   "o_ub": 1,
+   "sitios": [
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "estado": "optimo",
+   "tiempo_s": 0.48,
+   "etiquetas": 23283,
+   "distancia": 441.93,
+   "cargadores": [
+    "E1"
+   ],
+   "rutas": [
+    {
+     "distancia": 177.3,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M1",
+       "llegada": 26.2,
+       "inicio": 26.2,
+       "bateria": 14.55,
+       "recarga": 0.0,
+       "salida": 41.2
+      },
+      {
+       "id": "E1",
+       "llegada": 106.3,
+       "inicio": 106.3,
+       "bateria": 0.99,
+       "recarga": 11.11,
+       "salida": 122.9
+      },
+      {
+       "id": "M8",
+       "llegada": 152.0,
+       "inicio": 152.0,
+       "bateria": 6.05,
+       "recarga": 0.0,
+       "salida": 167.0
+      },
+      {
+       "id": "E1",
+       "llegada": 196.0,
+       "inicio": 196.0,
+       "bateria": 0.0,
+       "recarga": 13.21,
+       "salida": 215.8
+      },
+      {
+       "id": "M7",
+       "llegada": 244.1,
+       "inicio": 244.1,
+       "bateria": 7.33,
+       "recarga": 0.0,
+       "salida": 259.1
+      },
+      {
+       "id": "M4",
+       "llegada": 272.4,
+       "inicio": 272.4,
+       "bateria": 4.55,
+       "recarga": 0.0,
+       "salida": 287.4
+      },
+      {
+       "id": "D1",
+       "llegada": 309.2,
+       "inicio": 309.2,
+       "bateria": 0.0,
+       "recarga": 0.0,
+       "salida": 309.2
+      }
+     ]
+    },
+    {
+     "distancia": 109.54,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M2",
+       "llegada": 29.8,
+       "inicio": 29.8,
+       "bateria": 13.8,
+       "recarga": 0.0,
+       "salida": 44.8
+      },
+      {
+       "id": "M9",
+       "llegada": 57.3,
+       "inicio": 57.3,
+       "bateria": 11.18,
+       "recarga": 0.0,
+       "salida": 72.3
+      },
+      {
+       "id": "M3",
+       "llegada": 90.9,
+       "inicio": 90.9,
+       "bateria": 7.31,
+       "recarga": 0.0,
+       "salida": 105.9
+      },
+      {
+       "id": "M11",
+       "llegada": 119.5,
+       "inicio": 180,
+       "bateria": 4.48,
+       "recarga": 0.0,
+       "salida": 195
+      },
+      {
+       "id": "E1",
+       "llegada": 209.6,
+       "inicio": 209.6,
+       "bateria": 1.44,
+       "recarga": 7.39,
+       "salida": 220.7
+      },
+      {
+       "id": "D1",
+       "llegada": 263.0,
+       "inicio": 263.0,
+       "bateria": -0.0,
+       "recarga": 0.0,
+       "salida": 263.0
+      }
+     ]
+    },
+    {
+     "distancia": 155.09,
+     "carga": 85.0,
+     "paradas": [
+      {
+       "id": "M12",
+       "llegada": 29.5,
+       "inicio": 29.5,
+       "bateria": 13.85,
+       "recarga": 0.0,
+       "salida": 44.5
+      },
+      {
+       "id": "M10",
+       "llegada": 78.3,
+       "inicio": 78.3,
+       "bateria": 6.81,
+       "recarga": 0.0,
+       "salida": 93.3
+      },
+      {
+       "id": "E1",
+       "llegada": 125.6,
+       "inicio": 125.6,
+       "bateria": 0.08,
+       "recarga": 18.77,
+       "salida": 153.8
+      },
+      {
+       "id": "M5",
+       "llegada": 166.2,
+       "inicio": 166.2,
+       "bateria": 16.26,
+       "recarga": 0.0,
+       "salida": 181.2
+      },
+      {
+       "id": "M6",
+       "llegada": 234.0,
+       "inicio": 234.0,
+       "bateria": 5.26,
+       "recarga": 0.0,
+       "salida": 249.0
+      },
+      {
+       "id": "D1",
+       "llegada": 274.3,
+       "inicio": 274.3,
+       "bateria": -0.0,
+       "recarga": 0.0,
+       "salida": 274.3
+      }
+     ]
+    }
+   ],
+   "coste": 184.88
+  },
+  {
+   "Q": 20,
+   "variante": "ELRP-TWPR",
+   "o_ub": 2,
+   "sitios": [
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "estado": "optimo",
+   "tiempo_s": 0.2,
+   "etiquetas": 3655,
+   "distancia": 353.09,
+   "cargadores": [
+    "E1",
+    "E2"
+   ],
+   "rutas": [
+    {
+     "distancia": 109.54,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M2",
+       "llegada": 29.8,
+       "inicio": 29.8,
+       "bateria": 13.8,
+       "recarga": 0.0,
+       "salida": 44.8
+      },
+      {
+       "id": "M9",
+       "llegada": 57.3,
+       "inicio": 57.3,
+       "bateria": 11.18,
+       "recarga": 0.0,
+       "salida": 72.3
+      },
+      {
+       "id": "M3",
+       "llegada": 90.9,
+       "inicio": 90.9,
+       "bateria": 7.31,
+       "recarga": 0.0,
+       "salida": 105.9
+      },
+      {
+       "id": "M11",
+       "llegada": 119.5,
+       "inicio": 180,
+       "bateria": 4.48,
+       "recarga": 0.0,
+       "salida": 195
+      },
+      {
+       "id": "E1",
+       "llegada": 209.6,
+       "inicio": 209.6,
+       "bateria": 1.44,
+       "recarga": 7.39,
+       "salida": 220.7
+      },
+      {
+       "id": "D1",
+       "llegada": 263.0,
+       "inicio": 263.0,
+       "bateria": -0.0,
+       "recarga": 0.0,
+       "salida": 263.0
+      }
+     ]
+    },
+    {
+     "distancia": 96.13,
+     "carga": 85.0,
+     "paradas": [
+      {
+       "id": "M4",
+       "llegada": 21.8,
+       "inicio": 21.8,
+       "bateria": 15.45,
+       "recarga": 0.0,
+       "salida": 36.8
+      },
+      {
+       "id": "E2",
+       "llegada": 38.6,
+       "inicio": 38.6,
+       "bateria": 15.09,
+       "recarga": 4.03,
+       "salida": 44.6
+      },
+      {
+       "id": "M1",
+       "llegada": 79.7,
+       "inicio": 79.7,
+       "bateria": 11.82,
+       "recarga": 0.0,
+       "salida": 94.7
+      },
+      {
+       "id": "M6",
+       "llegada": 126.1,
+       "inicio": 126.1,
+       "bateria": 5.26,
+       "recarga": 0.0,
+       "salida": 141.1
+      },
+      {
+       "id": "D1",
+       "llegada": 166.4,
+       "inicio": 166.4,
+       "bateria": 0.0,
+       "recarga": 0.0,
+       "salida": 166.4
+      }
+     ]
+    },
+    {
+     "distancia": 147.42,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M12",
+       "llegada": 29.5,
+       "inicio": 29.5,
+       "bateria": 13.85,
+       "recarga": 0.0,
+       "salida": 44.5
+      },
+      {
+       "id": "E2",
+       "llegada": 62.8,
+       "inicio": 62.8,
+       "bateria": 10.05,
+       "recarga": 7.38,
+       "salida": 73.8
+      },
+      {
+       "id": "M7",
+       "llegada": 87.2,
+       "inicio": 87.2,
+       "bateria": 14.65,
+       "recarga": 0.0,
+       "salida": 102.2
+      },
+      {
+       "id": "M10",
+       "llegada": 113.8,
+       "inicio": 113.8,
+       "bateria": 12.23,
+       "recarga": 0.0,
+       "salida": 128.8
+      },
+      {
+       "id": "M8",
+       "llegada": 158.5,
+       "inicio": 158.5,
+       "bateria": 6.05,
+       "recarga": 0.0,
+       "salida": 173.5
+      },
+      {
+       "id": "E1",
+       "llegada": 202.5,
+       "inicio": 202.5,
+       "bateria": 0.0,
+       "recarga": 9.48,
+       "salida": 216.7
+      },
+      {
+       "id": "M5",
+       "llegada": 229.2,
+       "inicio": 229.2,
+       "bateria": 6.88,
+       "recarga": 0.0,
+       "salida": 244.2
+      },
+      {
+       "id": "D1",
+       "llegada": 277.2,
+       "inicio": 277.2,
+       "bateria": 0.0,
+       "recarga": 0.0,
+       "salida": 277.2
+      }
+     ]
+    }
+   ],
+   "coste": 182.84
+  },
+  {
+   "Q": 20,
+   "variante": "ELRP-TWPR",
+   "o_ub": 3,
+   "sitios": [
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "estado": "optimo",
+   "tiempo_s": 0.21,
+   "etiquetas": 3677,
+   "distancia": 346.64,
+   "cargadores": [
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "rutas": [
+    {
+     "distancia": 103.08,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M2",
+       "llegada": 29.8,
+       "inicio": 29.8,
+       "bateria": 13.8,
+       "recarga": 0.0,
+       "salida": 44.8
+      },
+      {
+       "id": "E3",
+       "llegada": 56.5,
+       "inicio": 56.5,
+       "bateria": 11.36,
+       "recarga": 5.77,
+       "salida": 65.1
+      },
+      {
+       "id": "M9",
+       "llegada": 74.2,
+       "inicio": 74.2,
+       "bateria": 15.23,
+       "recarga": 0.0,
+       "salida": 89.2
+      },
+      {
+       "id": "M3",
+       "llegada": 107.8,
+       "inicio": 107.8,
+       "bateria": 11.36,
+       "recarga": 0.0,
+       "salida": 122.8
+      },
+      {
+       "id": "M11",
+       "llegada": 136.4,
+       "inicio": 180,
+       "bateria": 8.53,
+       "recarga": 0.0,
+       "salida": 195
+      },
+      {
+       "id": "D1",
+       "llegada": 235.9,
+       "inicio": 235.9,
+       "bateria": -0.0,
+       "recarga": 0.0,
+       "salida": 235.9
+      }
+     ]
+    },
+    {
+     "distancia": 96.13,
+     "carga": 85.0,
+     "paradas": [
+      {
+       "id": "M4",
+       "llegada": 21.8,
+       "inicio": 21.8,
+       "bateria": 15.45,
+       "recarga": 0.0,
+       "salida": 36.8
+      },
+      {
+       "id": "E2",
+       "llegada": 38.6,
+       "inicio": 38.6,
+       "bateria": 15.09,
+       "recarga": 4.03,
+       "salida": 44.6
+      },
+      {
+       "id": "M1",
+       "llegada": 79.7,
+       "inicio": 79.7,
+       "bateria": 11.82,
+       "recarga": 0.0,
+       "salida": 94.7
+      },
+      {
+       "id": "M6",
+       "llegada": 126.1,
+       "inicio": 126.1,
+       "bateria": 5.26,
+       "recarga": 0.0,
+       "salida": 141.1
+      },
+      {
+       "id": "D1",
+       "llegada": 166.4,
+       "inicio": 166.4,
+       "bateria": 0.0,
+       "recarga": 0.0,
+       "salida": 166.4
+      }
+     ]
+    },
+    {
+     "distancia": 147.42,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M12",
+       "llegada": 29.5,
+       "inicio": 29.5,
+       "bateria": 13.85,
+       "recarga": 0.0,
+       "salida": 44.5
+      },
+      {
+       "id": "E2",
+       "llegada": 62.8,
+       "inicio": 62.8,
+       "bateria": 10.05,
+       "recarga": 7.38,
+       "salida": 73.8
+      },
+      {
+       "id": "M7",
+       "llegada": 87.2,
+       "inicio": 87.2,
+       "bateria": 14.65,
+       "recarga": 0.0,
+       "salida": 102.2
+      },
+      {
+       "id": "M10",
+       "llegada": 113.8,
+       "inicio": 113.8,
+       "bateria": 12.23,
+       "recarga": 0.0,
+       "salida": 128.8
+      },
+      {
+       "id": "M8",
+       "llegada": 158.5,
+       "inicio": 158.5,
+       "bateria": 6.05,
+       "recarga": 0.0,
+       "salida": 173.5
+      },
+      {
+       "id": "E1",
+       "llegada": 202.5,
+       "inicio": 202.5,
+       "bateria": 0.0,
+       "recarga": 9.48,
+       "salida": 216.7
+      },
+      {
+       "id": "M5",
+       "llegada": 229.2,
+       "inicio": 229.2,
+       "bateria": 6.88,
+       "recarga": 0.0,
+       "salida": 244.2
+      },
+      {
+       "id": "D1",
+       "llegada": 277.2,
+       "inicio": 277.2,
+       "bateria": 0.0,
+       "recarga": 0.0,
+       "salida": 277.2
+      }
+     ]
+    }
+   ],
+   "coste": 184.98
+  },
+  {
+   "Q": 20,
+   "variante": "ELRP-TW",
+   "o_ub": 1,
+   "sitios": null,
+   "estado": "optimo",
+   "tiempo_s": 4.75,
+   "etiquetas": 80355,
+   "distancia": 432.57,
+   "cargadores": [
+    "M4"
+   ],
+   "rutas": [
+    {
+     "distancia": 176.17,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M4",
+       "llegada": 21.8,
+       "inicio": 21.8,
+       "bateria": 15.45,
+       "recarga": 4.55,
+       "salida": 36.8
+      },
+      {
+       "id": "M8",
+       "llegada": 84.4,
+       "inicio": 84.4,
+       "bateria": 10.1,
+       "recarga": 0.0,
+       "salida": 99.4
+      },
+      {
+       "id": "M4",
+       "llegada": 146.9,
+       "inicio": 146.9,
+       "bateria": 0.19,
+       "recarga": 19.81,
+       "salida": 176.6
+      },
+      {
+       "id": "M2",
+       "llegada": 217.2,
+       "inicio": 217.2,
+       "bateria": 11.55,
+       "recarga": 0.0,
+       "salida": 232.2
+      },
+      {
+       "id": "M9",
+       "llegada": 244.7,
+       "inicio": 244.7,
+       "bateria": 8.93,
+       "recarga": 0.0,
+       "salida": 259.7
+      },
+      {
+       "id": "D1",
+       "llegada": 301.1,
+       "inicio": 301.1,
+       "bateria": 0.31,
+       "recarga": 0.0,
+       "salida": 301.1
+      }
+     ]
+    },
+    {
+     "distancia": 136.72,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M6",
+       "llegada": 25.3,
+       "inicio": 120,
+       "bateria": 14.74,
+       "recarga": 0.0,
+       "salida": 135
+      },
+      {
+       "id": "M1",
+       "llegada": 166.5,
+       "inicio": 166.5,
+       "bateria": 8.18,
+       "recarga": 0.0,
+       "salida": 181.5
+      },
+      {
+       "id": "M4",
+       "llegada": 217.4,
+       "inicio": 217.4,
+       "bateria": 0.7,
+       "recarga": 19.3,
+       "salida": 246.3
+      },
+      {
+       "id": "M10",
+       "llegada": 271.2,
+       "inicio": 271.2,
+       "bateria": 14.82,
+       "recarga": 0.0,
+       "salida": 286.2
+      },
+      {
+       "id": "M7",
+       "llegada": 297.8,
+       "inicio": 297.8,
+       "bateria": 12.4,
+       "recarga": 0.0,
+       "salida": 312.8
+      },
+      {
+       "id": "D1",
+       "llegada": 347.7,
+       "inicio": 347.7,
+       "bateria": 5.12,
+       "recarga": 0.0,
+       "salida": 347.7
+      }
+     ]
+    },
+    {
+     "distancia": 119.69,
+     "carga": 85.0,
+     "paradas": [
+      {
+       "id": "M12",
+       "llegada": 29.5,
+       "inicio": 29.5,
+       "bateria": 13.85,
+       "recarga": 0.0,
+       "salida": 44.5
+      },
+      {
+       "id": "M4",
+       "llegada": 64.4,
+       "inicio": 64.4,
+       "bateria": 9.7,
+       "recarga": 10.3,
+       "salida": 79.9
+      },
+      {
+       "id": "M5",
+       "llegada": 108.6,
+       "inicio": 108.6,
+       "bateria": 14.02,
+       "recarga": 0.0,
+       "salida": 123.6
+      },
+      {
+       "id": "M11",
+       "llegada": 132.8,
+       "inicio": 180,
+       "bateria": 12.1,
+       "recarga": 0.0,
+       "salida": 195
+      },
+      {
+       "id": "M3",
+       "llegada": 208.6,
+       "inicio": 208.6,
+       "bateria": 9.27,
+       "recarga": 0.0,
+       "salida": 223.6
+      },
+      {
+       "id": "D1",
+       "llegada": 266.3,
+       "inicio": 266.3,
+       "bateria": 0.37,
+       "recarga": 0.0,
+       "salida": 266.3
+      }
+     ]
+    }
+   ],
+   "coste": 184.4
+  },
+  {
+   "Q": 20,
+   "variante": "ELRP-TW",
+   "o_ub": 2,
+   "sitios": null,
+   "estado": "optimo",
+   "tiempo_s": 0.29,
+   "etiquetas": 11659,
+   "distancia": 340.72,
+   "cargadores": [
+    "E2",
+    "M5"
+   ],
+   "rutas": [
+    {
+     "distancia": 97.3,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M2",
+       "llegada": 29.8,
+       "inicio": 29.8,
+       "bateria": 13.8,
+       "recarga": 0.0,
+       "salida": 44.8
+      },
+      {
+       "id": "M9",
+       "llegada": 57.3,
+       "inicio": 57.3,
+       "bateria": 11.18,
+       "recarga": 0.0,
+       "salida": 72.3
+      },
+      {
+       "id": "M3",
+       "llegada": 90.9,
+       "inicio": 90.9,
+       "bateria": 7.31,
+       "recarga": 0.0,
+       "salida": 105.9
+      },
+      {
+       "id": "M11",
+       "llegada": 119.5,
+       "inicio": 180,
+       "bateria": 4.48,
+       "recarga": 0.0,
+       "salida": 195
+      },
+      {
+       "id": "M5",
+       "llegada": 204.2,
+       "inicio": 204.2,
+       "bateria": 2.56,
+       "recarga": 17.44,
+       "salida": 230.4
+      },
+      {
+       "id": "D1",
+       "llegada": 263.4,
+       "inicio": 263.4,
+       "bateria": 13.12,
+       "recarga": 0.0,
+       "salida": 263.4
+      }
+     ]
+    },
+    {
+     "distancia": 96.13,
+     "carga": 85.0,
+     "paradas": [
+      {
+       "id": "M4",
+       "llegada": 21.8,
+       "inicio": 21.8,
+       "bateria": 15.45,
+       "recarga": 0.0,
+       "salida": 36.8
+      },
+      {
+       "id": "E2",
+       "llegada": 38.6,
+       "inicio": 38.6,
+       "bateria": 15.09,
+       "recarga": 4.91,
+       "salida": 45.9
+      },
+      {
+       "id": "M1",
+       "llegada": 81.0,
+       "inicio": 81.0,
+       "bateria": 12.7,
+       "recarga": 0.0,
+       "salida": 96.0
+      },
+      {
+       "id": "M6",
+       "llegada": 127.5,
+       "inicio": 127.5,
+       "bateria": 6.14,
+       "recarga": 0.0,
+       "salida": 142.5
+      },
+      {
+       "id": "D1",
+       "llegada": 167.7,
+       "inicio": 167.7,
+       "bateria": 0.88,
+       "recarga": 0.0,
+       "salida": 167.7
+      }
+     ]
+    },
+    {
+     "distancia": 147.29,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M12",
+       "llegada": 29.5,
+       "inicio": 29.5,
+       "bateria": 13.85,
+       "recarga": 0.0,
+       "salida": 44.5
+      },
+      {
+       "id": "E2",
+       "llegada": 62.8,
+       "inicio": 62.8,
+       "bateria": 10.05,
+       "recarga": 9.95,
+       "salida": 77.7
+      },
+      {
+       "id": "M7",
+       "llegada": 91.0,
+       "inicio": 91.0,
+       "bateria": 17.22,
+       "recarga": 0.0,
+       "salida": 106.0
+      },
+      {
+       "id": "M10",
+       "llegada": 117.6,
+       "inicio": 117.6,
+       "bateria": 14.8,
+       "recarga": 0.0,
+       "salida": 132.6
+      },
+      {
+       "id": "M8",
+       "llegada": 162.3,
+       "inicio": 162.3,
+       "bateria": 8.62,
+       "recarga": 0.0,
+       "salida": 177.3
+      },
+      {
+       "id": "M5",
+       "llegada": 218.6,
+       "inicio": 218.6,
+       "bateria": 0.01,
+       "recarga": 19.99,
+       "salida": 248.6
+      },
+      {
+       "id": "D1",
+       "llegada": 281.7,
+       "inicio": 281.7,
+       "bateria": 13.12,
+       "recarga": 0.0,
+       "salida": 281.7
+      }
+     ]
+    }
+   ],
+   "coste": 182.21
+  },
+  {
+   "Q": 20,
+   "variante": "ELRP-TW",
+   "o_ub": 3,
+   "sitios": null,
+   "estado": "optimo",
+   "tiempo_s": 0.16,
+   "etiquetas": 3931,
+   "distancia": 324.98,
+   "cargadores": [
+    "M1",
+    "M2",
+    "M8"
+   ],
+   "rutas": [
+    {
+     "distancia": 96.2,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M2",
+       "llegada": 29.8,
+       "inicio": 29.8,
+       "bateria": 13.8,
+       "recarga": 6.2,
+       "salida": 44.8
+      },
+      {
+       "id": "M9",
+       "llegada": 57.3,
+       "inicio": 57.3,
+       "bateria": 17.38,
+       "recarga": 0.0,
+       "salida": 72.3
+      },
+      {
+       "id": "M3",
+       "llegada": 90.9,
+       "inicio": 90.9,
+       "bateria": 13.51,
+       "recarga": 0.0,
+       "salida": 105.9
+      },
+      {
+       "id": "M11",
+       "llegada": 119.5,
+       "inicio": 180,
+       "bateria": 10.68,
+       "recarga": 0.0,
+       "salida": 195
+      },
+      {
+       "id": "D1",
+       "llegada": 235.9,
+       "inicio": 235.9,
+       "bateria": 2.15,
+       "recarga": 0.0,
+       "salida": 235.9
+      }
+     ]
+    },
+    {
+     "distancia": 103.25,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M4",
+       "llegada": 21.8,
+       "inicio": 21.8,
+       "bateria": 15.45,
+       "recarga": 0.0,
+       "salida": 36.8
+      },
+      {
+       "id": "M12",
+       "llegada": 56.7,
+       "inicio": 56.7,
+       "bateria": 11.31,
+       "recarga": 0.0,
+       "salida": 71.7
+      },
+      {
+       "id": "M1",
+       "llegada": 97.2,
+       "inicio": 97.2,
+       "bateria": 6.01,
+       "recarga": 13.99,
+       "salida": 118.1
+      },
+      {
+       "id": "M6",
+       "llegada": 149.6,
+       "inicio": 149.6,
+       "bateria": 13.44,
+       "recarga": 0.0,
+       "salida": 164.6
+      },
+      {
+       "id": "D1",
+       "llegada": 189.9,
+       "inicio": 189.9,
+       "bateria": 8.18,
+       "recarga": 0.0,
+       "salida": 189.9
+      }
+     ]
+    },
+    {
+     "distancia": 125.53,
+     "carga": 85.0,
+     "paradas": [
+      {
+       "id": "M5",
+       "llegada": 33.0,
+       "inicio": 33.0,
+       "bateria": 13.12,
+       "recarga": 0.0,
+       "salida": 48.0
+      },
+      {
+       "id": "M8",
+       "llegada": 89.4,
+       "inicio": 89.4,
+       "bateria": 4.51,
+       "recarga": 15.49,
+       "salida": 112.6
+      },
+      {
+       "id": "M10",
+       "llegada": 142.3,
+       "inicio": 142.3,
+       "bateria": 13.82,
+       "recarga": 0.0,
+       "salida": 157.3
+      },
+      {
+       "id": "M7",
+       "llegada": 168.9,
+       "inicio": 168.9,
+       "bateria": 11.4,
+       "recarga": 0.0,
+       "salida": 183.9
+      },
+      {
+       "id": "D1",
+       "llegada": 218.9,
+       "inicio": 218.9,
+       "bateria": 4.11,
+       "recarga": 0.0,
+       "salida": 218.9
+      }
+     ]
+    }
+   ],
+   "coste": 183.88
+  },
+  {
+   "Q": 20,
+   "variante": "ELRP-TWPR",
+   "o_ub": 0,
+   "sitios": null,
+   "estado": "infactible",
+   "tiempo_s": 0.29,
+   "etiquetas": 1515
+  },
+  {
+   "Q": 20,
+   "variante": "ELRP-TWPR",
+   "o_ub": 1,
+   "sitios": null,
+   "estado": "optimo",
+   "tiempo_s": 5.42,
+   "etiquetas": 83863,
+   "distancia": 432.57,
+   "cargadores": [
+    "M4"
+   ],
+   "rutas": [
+    {
+     "distancia": 96.69,
+     "carga": 95.0,
+     "paradas": [
+      {
+       "id": "M3",
+       "llegada": 42.7,
+       "inicio": 42.7,
+       "bateria": 11.1,
+       "recarga": 0.0,
+       "salida": 57.7
+      },
+      {
+       "id": "M11",
+       "llegada": 71.3,
+       "inicio": 180,
+       "bateria": 8.27,
+       "recarga": 0.0,
+       "salida": 195
+      },
+      {
+       "id": "M5",
+       "llegada": 204.2,
+       "inicio": 204.2,
+       "bateria": 6.35,
+       "recarga": 0.0,
+       "salida": 219.2
+      },
+      {
+       "id": "M4",
+       "llegada": 247.9,
+       "inicio": 247.9,
+       "bateria": 0.37,
+       "recarga": 4.17,
+       "salida": 262.9
+      },
+      {
+       "id": "D1",
+       "llegada": 284.7,
+       "inicio": 284.7,
+       "bateria": 0.0,
+       "recarga": 0.0,
+       "salida": 284.7
+      }
+     ]
+    },
+    {
+     "distancia": 138.29,
+     "carga": 90.0,
+     "paradas": [
+      {
+       "id": "M7",
+       "llegada": 35.0,
+       "inicio": 35.0,
+       "bateria": 12.72,
+       "recarga": 0.0,
+       "salida": 50.0
+      },
+      {
+       "id": "M10",
+       "llegada": 61.6,
+       "inicio": 61.6,
+       "bateria": 10.29,
+       "recarga": 0.0,
+       "salida": 76.6
+      },
+      {
+       "id": "M4",
+       "llegada": 101.4,
+       "inicio": 101.4,
+       "bateria": 5.12,
+       "recarga": 14.57,
+       "salida": 123.3
+      },
+      {
+       "id": "M2",
+       "llegada": 163.9,
+       "inicio": 163.9,
+       "bateria": 11.24,
+       "recarga": 0.0,
+       "salida": 178.9
+      },
+      {
+       "id": "M9",
+       "llegada": 191.4,
+       "inicio": 191.4,
+       "bateria": 8.62,
+       "recarga": 0.0,
+       "salida": 206.4
+      },
+      {
+       "id": "D1",
+       "llegada": 247.8,
+       "inicio": 247.8,
+       "bateria": 0.0,
+       "recarga": 0.0,
+       "salida": 247.8
+      }
+     ]
+    },
+    {
+     "distancia": 197.59,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M12",
+       "llegada": 29.5,
+       "inicio": 29.5,
+       "bateria": 13.85,
+       "recarga": 0.0,
+       "salida": 44.5
+      },
+      {
+       "id": "M4",
+       "llegada": 64.4,
+       "inicio": 64.4,
+       "bateria": 9.7,
+       "recarga": 10.3,
+       "salida": 79.9
+      },
+      {
+       "id": "M8",
+       "llegada": 127.4,
+       "inicio": 127.4,
+       "bateria": 10.1,
+       "recarga": 0.0,
+       "salida": 142.4
+      },
+      {
+       "id": "M4",
+       "llegada": 189.9,
+       "inicio": 189.9,
+       "bateria": 0.19,
+       "recarga": 19.1,
+       "salida": 218.6
+      },
+      {
+       "id": "M1",
+       "llegada": 254.5,
+       "inicio": 254.5,
+       "bateria": 11.82,
+       "recarga": 0.0,
+       "salida": 269.5
+      },
+      {
+       "id": "M6",
+       "llegada": 301.0,
+       "inicio": 301.0,
+       "bateria": 5.26,
+       "recarga": 0.0,
+       "salida": 316.0
+      },
+      {
+       "id": "D1",
+       "llegada": 341.2,
+       "inicio": 341.2,
+       "bateria": 0.0,
+       "recarga": 0.0,
+       "salida": 341.2
+      }
+     ]
+    }
+   ],
+   "coste": 184.4
+  },
+  {
+   "Q": 20,
+   "variante": "ELRP-TWPR",
+   "o_ub": 2,
+   "sitios": null,
+   "estado": "optimo",
+   "tiempo_s": 0.28,
+   "etiquetas": 12009,
+   "distancia": 340.72,
+   "cargadores": [
+    "E2",
+    "M5"
+   ],
+   "rutas": [
+    {
+     "distancia": 97.3,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M2",
+       "llegada": 29.8,
+       "inicio": 29.8,
+       "bateria": 13.8,
+       "recarga": 0.0,
+       "salida": 44.8
+      },
+      {
+       "id": "M9",
+       "llegada": 57.3,
+       "inicio": 57.3,
+       "bateria": 11.18,
+       "recarga": 0.0,
+       "salida": 72.3
+      },
+      {
+       "id": "M3",
+       "llegada": 90.9,
+       "inicio": 90.9,
+       "bateria": 7.31,
+       "recarga": 0.0,
+       "salida": 105.9
+      },
+      {
+       "id": "M11",
+       "llegada": 119.5,
+       "inicio": 180,
+       "bateria": 4.48,
+       "recarga": 0.0,
+       "salida": 195
+      },
+      {
+       "id": "M5",
+       "llegada": 204.2,
+       "inicio": 204.2,
+       "bateria": 2.56,
+       "recarga": 4.33,
+       "salida": 210.7
+      },
+      {
+       "id": "D1",
+       "llegada": 243.7,
+       "inicio": 243.7,
+       "bateria": -0.0,
+       "recarga": 0.0,
+       "salida": 243.7
+      }
+     ]
+    },
+    {
+     "distancia": 96.13,
+     "carga": 85.0,
+     "paradas": [
+      {
+       "id": "M4",
+       "llegada": 21.8,
+       "inicio": 21.8,
+       "bateria": 15.45,
+       "recarga": 0.0,
+       "salida": 36.8
+      },
+      {
+       "id": "E2",
+       "llegada": 38.6,
+       "inicio": 38.6,
+       "bateria": 15.09,
+       "recarga": 4.03,
+       "salida": 44.6
+      },
+      {
+       "id": "M1",
+       "llegada": 79.7,
+       "inicio": 79.7,
+       "bateria": 11.82,
+       "recarga": 0.0,
+       "salida": 94.7
+      },
+      {
+       "id": "M6",
+       "llegada": 126.1,
+       "inicio": 126.1,
+       "bateria": 5.26,
+       "recarga": 0.0,
+       "salida": 141.1
+      },
+      {
+       "id": "D1",
+       "llegada": 166.4,
+       "inicio": 166.4,
+       "bateria": 0.0,
+       "recarga": 0.0,
+       "salida": 166.4
+      }
+     ]
+    },
+    {
+     "distancia": 147.29,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M12",
+       "llegada": 29.5,
+       "inicio": 29.5,
+       "bateria": 13.85,
+       "recarga": 0.0,
+       "salida": 44.5
+      },
+      {
+       "id": "E2",
+       "llegada": 62.8,
+       "inicio": 62.8,
+       "bateria": 10.05,
+       "recarga": 9.95,
+       "salida": 77.7
+      },
+      {
+       "id": "M7",
+       "llegada": 91.0,
+       "inicio": 91.0,
+       "bateria": 17.22,
+       "recarga": 0.0,
+       "salida": 106.0
+      },
+      {
+       "id": "M10",
+       "llegada": 117.6,
+       "inicio": 117.6,
+       "bateria": 14.8,
+       "recarga": 0.0,
+       "salida": 132.6
+      },
+      {
+       "id": "M8",
+       "llegada": 162.3,
+       "inicio": 162.3,
+       "bateria": 8.62,
+       "recarga": 0.0,
+       "salida": 177.3
+      },
+      {
+       "id": "M5",
+       "llegada": 218.6,
+       "inicio": 218.6,
+       "bateria": 0.01,
+       "recarga": 6.87,
+       "salida": 233.6
+      },
+      {
+       "id": "D1",
+       "llegada": 266.7,
+       "inicio": 266.7,
+       "bateria": 0.0,
+       "recarga": 0.0,
+       "salida": 266.7
+      }
+     ]
+    }
+   ],
+   "coste": 182.21
+  },
+  {
+   "Q": 20,
+   "variante": "ELRP-TWPR",
+   "o_ub": 3,
+   "sitios": null,
+   "estado": "optimo",
+   "tiempo_s": 0.15,
+   "etiquetas": 4021,
+   "distancia": 324.98,
+   "cargadores": [
+    "M1",
+    "M2",
+    "M8"
+   ],
+   "rutas": [
+    {
+     "distancia": 96.2,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M2",
+       "llegada": 29.8,
+       "inicio": 29.8,
+       "bateria": 13.8,
+       "recarga": 4.05,
+       "salida": 44.8
+      },
+      {
+       "id": "M9",
+       "llegada": 57.3,
+       "inicio": 57.3,
+       "bateria": 15.23,
+       "recarga": 0.0,
+       "salida": 72.3
+      },
+      {
+       "id": "M3",
+       "llegada": 90.9,
+       "inicio": 90.9,
+       "bateria": 11.36,
+       "recarga": 0.0,
+       "salida": 105.9
+      },
+      {
+       "id": "M11",
+       "llegada": 119.5,
+       "inicio": 180,
+       "bateria": 8.53,
+       "recarga": 0.0,
+       "salida": 195
+      },
+      {
+       "id": "D1",
+       "llegada": 235.9,
+       "inicio": 235.9,
+       "bateria": -0.0,
+       "recarga": 0.0,
+       "salida": 235.9
+      }
+     ]
+    },
+    {
+     "distancia": 103.25,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M4",
+       "llegada": 21.8,
+       "inicio": 21.8,
+       "bateria": 15.45,
+       "recarga": 0.0,
+       "salida": 36.8
+      },
+      {
+       "id": "M12",
+       "llegada": 56.7,
+       "inicio": 56.7,
+       "bateria": 11.31,
+       "recarga": 0.0,
+       "salida": 71.7
+      },
+      {
+       "id": "M1",
+       "llegada": 97.2,
+       "inicio": 97.2,
+       "bateria": 6.01,
+       "recarga": 5.81,
+       "salida": 112.2
+      },
+      {
+       "id": "M6",
+       "llegada": 143.6,
+       "inicio": 143.6,
+       "bateria": 5.26,
+       "recarga": 0.0,
+       "salida": 158.6
+      },
+      {
+       "id": "D1",
+       "llegada": 183.9,
+       "inicio": 183.9,
+       "bateria": 0.0,
+       "recarga": 0.0,
+       "salida": 183.9
+      }
+     ]
+    },
+    {
+     "distancia": 125.53,
+     "carga": 85.0,
+     "paradas": [
+      {
+       "id": "M5",
+       "llegada": 33.0,
+       "inicio": 33.0,
+       "bateria": 13.12,
+       "recarga": 0.0,
+       "salida": 48.0
+      },
+      {
+       "id": "M8",
+       "llegada": 89.4,
+       "inicio": 89.4,
+       "bateria": 4.51,
+       "recarga": 11.38,
+       "salida": 106.4
+      },
+      {
+       "id": "M10",
+       "llegada": 136.1,
+       "inicio": 136.1,
+       "bateria": 9.71,
+       "recarga": 0.0,
+       "salida": 151.1
+      },
+      {
+       "id": "M7",
+       "llegada": 162.7,
+       "inicio": 162.7,
+       "bateria": 7.28,
+       "recarga": 0.0,
+       "salida": 177.7
+      },
+      {
+       "id": "D1",
+       "llegada": 212.7,
+       "inicio": 212.7,
+       "bateria": -0.0,
+       "recarga": 0.0,
+       "salida": 212.7
+      }
+     ]
+    }
+   ],
+   "coste": 183.88
+  },
+  {
+   "Q": 20,
+   "variante": "ELRP-TWPR",
+   "o_ub": 4,
+   "sitios": null,
+   "estado": "optimo",
+   "tiempo_s": 0.15,
+   "etiquetas": 4069,
+   "distancia": 324.98,
+   "cargadores": [
+    "M1",
+    "M2",
+    "M8"
+   ],
+   "rutas": [
+    {
+     "distancia": 96.2,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M2",
+       "llegada": 29.8,
+       "inicio": 29.8,
+       "bateria": 13.8,
+       "recarga": 4.05,
+       "salida": 44.8
+      },
+      {
+       "id": "M9",
+       "llegada": 57.3,
+       "inicio": 57.3,
+       "bateria": 15.23,
+       "recarga": 0.0,
+       "salida": 72.3
+      },
+      {
+       "id": "M3",
+       "llegada": 90.9,
+       "inicio": 90.9,
+       "bateria": 11.36,
+       "recarga": 0.0,
+       "salida": 105.9
+      },
+      {
+       "id": "M11",
+       "llegada": 119.5,
+       "inicio": 180,
+       "bateria": 8.53,
+       "recarga": 0.0,
+       "salida": 195
+      },
+      {
+       "id": "D1",
+       "llegada": 235.9,
+       "inicio": 235.9,
+       "bateria": -0.0,
+       "recarga": 0.0,
+       "salida": 235.9
+      }
+     ]
+    },
+    {
+     "distancia": 103.25,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M4",
+       "llegada": 21.8,
+       "inicio": 21.8,
+       "bateria": 15.45,
+       "recarga": 0.0,
+       "salida": 36.8
+      },
+      {
+       "id": "M12",
+       "llegada": 56.7,
+       "inicio": 56.7,
+       "bateria": 11.31,
+       "recarga": 0.0,
+       "salida": 71.7
+      },
+      {
+       "id": "M1",
+       "llegada": 97.2,
+       "inicio": 97.2,
+       "bateria": 6.01,
+       "recarga": 5.81,
+       "salida": 112.2
+      },
+      {
+       "id": "M6",
+       "llegada": 143.6,
+       "inicio": 143.6,
+       "bateria": 5.26,
+       "recarga": 0.0,
+       "salida": 158.6
+      },
+      {
+       "id": "D1",
+       "llegada": 183.9,
+       "inicio": 183.9,
+       "bateria": 0.0,
+       "recarga": 0.0,
+       "salida": 183.9
+      }
+     ]
+    },
+    {
+     "distancia": 125.53,
+     "carga": 85.0,
+     "paradas": [
+      {
+       "id": "M5",
+       "llegada": 33.0,
+       "inicio": 33.0,
+       "bateria": 13.12,
+       "recarga": 0.0,
+       "salida": 48.0
+      },
+      {
+       "id": "M8",
+       "llegada": 89.4,
+       "inicio": 89.4,
+       "bateria": 4.51,
+       "recarga": 11.38,
+       "salida": 106.4
+      },
+      {
+       "id": "M10",
+       "llegada": 136.1,
+       "inicio": 136.1,
+       "bateria": 9.71,
+       "recarga": 0.0,
+       "salida": 151.1
+      },
+      {
+       "id": "M7",
+       "llegada": 162.7,
+       "inicio": 162.7,
+       "bateria": 7.28,
+       "recarga": 0.0,
+       "salida": 177.7
+      },
+      {
+       "id": "D1",
+       "llegada": 212.7,
+       "inicio": 212.7,
+       "bateria": -0.0,
+       "recarga": 0.0,
+       "salida": 212.7
+      }
+     ]
+    }
+   ],
+   "coste": 183.88
+  },
+  {
+   "Q": 25,
+   "variante": "EVRP-TW",
+   "o_ub": 3,
+   "sitios": [
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "estado": "optimo",
+   "tiempo_s": 0.08,
+   "etiquetas": 449,
+   "distancia": 325.18,
+   "cargadores": [
+    "E1",
+    "E2"
+   ],
+   "rutas": [
+    {
+     "distancia": 96.2,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M2",
+       "llegada": 29.8,
+       "inicio": 29.8,
+       "bateria": 18.8,
+       "recarga": 0.0,
+       "salida": 44.8
+      },
+      {
+       "id": "M9",
+       "llegada": 57.3,
+       "inicio": 57.3,
+       "bateria": 16.18,
+       "recarga": 0.0,
+       "salida": 72.3
+      },
+      {
+       "id": "M3",
+       "llegada": 90.9,
+       "inicio": 90.9,
+       "bateria": 12.31,
+       "recarga": 0.0,
+       "salida": 105.9
+      },
+      {
+       "id": "M11",
+       "llegada": 119.5,
+       "inicio": 180,
+       "bateria": 9.48,
+       "recarga": 0.0,
+       "salida": 195
+      },
+      {
+       "id": "D1",
+       "llegada": 235.9,
+       "inicio": 235.9,
+       "bateria": 0.95,
+       "recarga": 0.0,
+       "salida": 235.9
+      }
+     ]
+    },
+    {
+     "distancia": 103.32,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M4",
+       "llegada": 21.8,
+       "inicio": 21.8,
+       "bateria": 20.45,
+       "recarga": 0.0,
+       "salida": 36.8
+      },
+      {
+       "id": "E2",
+       "llegada": 38.6,
+       "inicio": 38.6,
+       "bateria": 20.09,
+       "recarga": 4.91,
+       "salida": 45.9
+      },
+      {
+       "id": "M12",
+       "llegada": 64.2,
+       "inicio": 64.2,
+       "bateria": 21.2,
+       "recarga": 0.0,
+       "salida": 79.2
+      },
+      {
+       "id": "M1",
+       "llegada": 104.6,
+       "inicio": 104.6,
+       "bateria": 15.9,
+       "recarga": 0.0,
+       "salida": 119.6
+      },
+      {
+       "id": "M6",
+       "llegada": 151.1,
+       "inicio": 151.1,
+       "bateria": 9.34,
+       "recarga": 0.0,
+       "salida": 166.1
+      },
+      {
+       "id": "D1",
+       "llegada": 191.3,
+       "inicio": 191.3,
+       "bateria": 4.08,
+       "recarga": 0.0,
+       "salida": 191.3
+      }
+     ]
+    },
+    {
+     "distancia": 125.66,
+     "carga": 85.0,
+     "paradas": [
+      {
+       "id": "M5",
+       "llegada": 33.0,
+       "inicio": 33.0,
+       "bateria": 18.12,
+       "recarga": 0.0,
+       "salida": 48.0
+      },
+      {
+       "id": "E1",
+       "llegada": 60.5,
+       "inicio": 60.5,
+       "bateria": 15.52,
+       "recarga": 9.48,
+       "salida": 74.7
+      },
+      {
+       "id": "M8",
+       "llegada": 103.7,
+       "inicio": 103.7,
+       "bateria": 18.95,
+       "recarga": 0.0,
+       "salida": 118.7
+      },
+      {
+       "id": "M10",
+       "llegada": 148.4,
+       "inicio": 148.4,
+       "bateria": 12.77,
+       "recarga": 0.0,
+       "salida": 163.4
+      },
+      {
+       "id": "M7",
+       "llegada": 175.0,
+       "inicio": 175.0,
+       "bateria": 10.35,
+       "recarga": 0.0,
+       "salida": 190.0
+      },
+      {
+       "id": "D1",
+       "llegada": 225.0,
+       "inicio": 225.0,
+       "bateria": 3.06,
+       "recarga": 0.0,
+       "salida": 225.0
+      }
+     ]
+    }
+   ],
+   "coste": 181.42
+  },
+  {
+   "Q": 25,
+   "variante": "EVRP-TWPR",
+   "o_ub": 3,
+   "sitios": [
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "estado": "optimo",
+   "tiempo_s": 0.08,
+   "etiquetas": 442,
+   "distancia": 325.18,
+   "cargadores": [
+    "E1",
+    "E2"
+   ],
+   "rutas": [
+    {
+     "distancia": 96.2,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M2",
+       "llegada": 29.8,
+       "inicio": 29.8,
+       "bateria": 18.8,
+       "recarga": 0.0,
+       "salida": 44.8
+      },
+      {
+       "id": "M9",
+       "llegada": 57.3,
+       "inicio": 57.3,
+       "bateria": 16.18,
+       "recarga": 0.0,
+       "salida": 72.3
+      },
+      {
+       "id": "M3",
+       "llegada": 90.9,
+       "inicio": 90.9,
+       "bateria": 12.31,
+       "recarga": 0.0,
+       "salida": 105.9
+      },
+      {
+       "id": "M11",
+       "llegada": 119.5,
+       "inicio": 180,
+       "bateria": 9.48,
+       "recarga": 0.0,
+       "salida": 195
+      },
+      {
+       "id": "D1",
+       "llegada": 235.9,
+       "inicio": 235.9,
+       "bateria": 0.95,
+       "recarga": 0.0,
+       "salida": 235.9
+      }
+     ]
+    },
+    {
+     "distancia": 103.32,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M4",
+       "llegada": 21.8,
+       "inicio": 21.8,
+       "bateria": 20.45,
+       "recarga": 0.0,
+       "salida": 36.8
+      },
+      {
+       "id": "E2",
+       "llegada": 38.6,
+       "inicio": 38.6,
+       "bateria": 20.09,
+       "recarga": 0.83,
+       "salida": 39.8
+      },
+      {
+       "id": "M12",
+       "llegada": 58.1,
+       "inicio": 58.1,
+       "bateria": 17.12,
+       "recarga": 0.0,
+       "salida": 73.1
+      },
+      {
+       "id": "M1",
+       "llegada": 98.5,
+       "inicio": 98.5,
+       "bateria": 11.82,
+       "recarga": 0.0,
+       "salida": 113.5
+      },
+      {
+       "id": "M6",
+       "llegada": 145.0,
+       "inicio": 145.0,
+       "bateria": 5.26,
+       "recarga": 0.0,
+       "salida": 160.0
+      },
+      {
+       "id": "D1",
+       "llegada": 185.2,
+       "inicio": 185.2,
+       "bateria": 0.0,
+       "recarga": 0.0,
+       "salida": 185.2
+      }
+     ]
+    },
+    {
+     "distancia": 125.66,
+     "carga": 85.0,
+     "paradas": [
+      {
+       "id": "M5",
+       "llegada": 33.0,
+       "inicio": 33.0,
+       "bateria": 18.12,
+       "recarga": 0.0,
+       "salida": 48.0
+      },
+      {
+       "id": "E1",
+       "llegada": 60.5,
+       "inicio": 60.5,
+       "bateria": 15.52,
+       "recarga": 6.41,
+       "salida": 70.1
+      },
+      {
+       "id": "M8",
+       "llegada": 99.1,
+       "inicio": 99.1,
+       "bateria": 15.89,
+       "recarga": 0.0,
+       "salida": 114.1
+      },
+      {
+       "id": "M10",
+       "llegada": 143.8,
+       "inicio": 143.8,
+       "bateria": 9.71,
+       "recarga": 0.0,
+       "salida": 158.8
+      },
+      {
+       "id": "M7",
+       "llegada": 170.4,
+       "inicio": 170.4,
+       "bateria": 7.28,
+       "recarga": 0.0,
+       "salida": 185.4
+      },
+      {
+       "id": "D1",
+       "llegada": 220.4,
+       "inicio": 220.4,
+       "bateria": 0.0,
+       "recarga": 0.0,
+       "salida": 220.4
+      }
+     ]
+    }
+   ],
+   "coste": 181.42
+  },
+  {
+   "Q": 25,
+   "variante": "ELRP-TWPR",
+   "o_ub": 1,
+   "sitios": [
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "estado": "optimo",
+   "tiempo_s": 0.18,
+   "etiquetas": 3363,
+   "distancia": 353.52,
+   "cargadores": [
+    "E1"
+   ],
+   "rutas": [
+    {
+     "distancia": 94.18,
+     "carga": 90.0,
+     "paradas": [
+      {
+       "id": "M1",
+       "llegada": 26.2,
+       "inicio": 26.2,
+       "bateria": 19.55,
+       "recarga": 0.0,
+       "salida": 41.2
+      },
+      {
+       "id": "M12",
+       "llegada": 66.6,
+       "inicio": 66.6,
+       "bateria": 14.25,
+       "recarga": 0.0,
+       "salida": 81.6
+      },
+      {
+       "id": "M7",
+       "llegada": 107.9,
+       "inicio": 107.9,
+       "bateria": 8.78,
+       "recarga": 0.0,
+       "salida": 122.9
+      },
+      {
+       "id": "M4",
+       "llegada": 136.2,
+       "inicio": 136.2,
+       "bateria": 6.0,
+       "recarga": 0.0,
+       "salida": 151.2
+      },
+      {
+       "id": "D1",
+       "llegada": 173.0,
+       "inicio": 173.0,
+       "bateria": 1.46,
+       "recarga": 0.0,
+       "salida": 173.0
+      }
+     ]
+    },
+    {
+     "distancia": 96.2,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M2",
+       "llegada": 29.8,
+       "inicio": 29.8,
+       "bateria": 18.8,
+       "recarga": 0.0,
+       "salida": 44.8
+      },
+      {
+       "id": "M9",
+       "llegada": 57.3,
+       "inicio": 57.3,
+       "bateria": 16.18,
+       "recarga": 0.0,
+       "salida": 72.3
+      },
+      {
+       "id": "M3",
+       "llegada": 90.9,
+       "inicio": 90.9,
+       "bateria": 12.31,
+       "recarga": 0.0,
+       "salida": 105.9
+      },
+      {
+       "id": "M11",
+       "llegada": 119.5,
+       "inicio": 180,
+       "bateria": 9.48,
+       "recarga": 0.0,
+       "salida": 195
+      },
+      {
+       "id": "D1",
+       "llegada": 235.9,
+       "inicio": 235.9,
+       "bateria": 0.95,
+       "recarga": 0.0,
+       "salida": 235.9
+      }
+     ]
+    },
+    {
+     "distancia": 163.14,
+     "carga": 95.0,
+     "paradas": [
+      {
+       "id": "M6",
+       "llegada": 25.3,
+       "inicio": 120,
+       "bateria": 19.74,
+       "recarga": 0.0,
+       "salida": 135
+      },
+      {
+       "id": "M5",
+       "llegada": 187.8,
+       "inicio": 187.8,
+       "bateria": 8.74,
+       "recarga": 0.0,
+       "salida": 202.8
+      },
+      {
+       "id": "E1",
+       "llegada": 215.2,
+       "inicio": 215.2,
+       "bateria": 6.15,
+       "recarga": 15.79,
+       "salida": 238.9
+      },
+      {
+       "id": "M8",
+       "llegada": 267.9,
+       "inicio": 267.9,
+       "bateria": 15.89,
+       "recarga": 0.0,
+       "salida": 282.9
+      },
+      {
+       "id": "M10",
+       "llegada": 312.6,
+       "inicio": 312.6,
+       "bateria": 9.7,
+       "recarga": 0.0,
+       "salida": 327.6
+      },
+      {
+       "id": "D1",
+       "llegada": 374.2,
+       "inicio": 374.2,
+       "bateria": 0.0,
+       "recarga": 0.0,
+       "salida": 374.2
+      }
+     ]
+    }
+   ],
+   "coste": 180.39
+  },
+  {
+   "Q": 25,
+   "variante": "ELRP-TWPR",
+   "o_ub": 2,
+   "sitios": [
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "estado": "optimo",
+   "tiempo_s": 0.09,
+   "etiquetas": 442,
+   "distancia": 325.18,
+   "cargadores": [
+    "E1",
+    "E2"
+   ],
+   "rutas": [
+    {
+     "distancia": 96.2,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M2",
+       "llegada": 29.8,
+       "inicio": 29.8,
+       "bateria": 18.8,
+       "recarga": 0.0,
+       "salida": 44.8
+      },
+      {
+       "id": "M9",
+       "llegada": 57.3,
+       "inicio": 57.3,
+       "bateria": 16.18,
+       "recarga": 0.0,
+       "salida": 72.3
+      },
+      {
+       "id": "M3",
+       "llegada": 90.9,
+       "inicio": 90.9,
+       "bateria": 12.31,
+       "recarga": 0.0,
+       "salida": 105.9
+      },
+      {
+       "id": "M11",
+       "llegada": 119.5,
+       "inicio": 180,
+       "bateria": 9.48,
+       "recarga": 0.0,
+       "salida": 195
+      },
+      {
+       "id": "D1",
+       "llegada": 235.9,
+       "inicio": 235.9,
+       "bateria": 0.95,
+       "recarga": 0.0,
+       "salida": 235.9
+      }
+     ]
+    },
+    {
+     "distancia": 103.32,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M4",
+       "llegada": 21.8,
+       "inicio": 21.8,
+       "bateria": 20.45,
+       "recarga": 0.0,
+       "salida": 36.8
+      },
+      {
+       "id": "E2",
+       "llegada": 38.6,
+       "inicio": 38.6,
+       "bateria": 20.09,
+       "recarga": 0.83,
+       "salida": 39.8
+      },
+      {
+       "id": "M12",
+       "llegada": 58.1,
+       "inicio": 58.1,
+       "bateria": 17.12,
+       "recarga": 0.0,
+       "salida": 73.1
+      },
+      {
+       "id": "M1",
+       "llegada": 98.5,
+       "inicio": 98.5,
+       "bateria": 11.82,
+       "recarga": 0.0,
+       "salida": 113.5
+      },
+      {
+       "id": "M6",
+       "llegada": 145.0,
+       "inicio": 145.0,
+       "bateria": 5.26,
+       "recarga": 0.0,
+       "salida": 160.0
+      },
+      {
+       "id": "D1",
+       "llegada": 185.2,
+       "inicio": 185.2,
+       "bateria": 0.0,
+       "recarga": 0.0,
+       "salida": 185.2
+      }
+     ]
+    },
+    {
+     "distancia": 125.66,
+     "carga": 85.0,
+     "paradas": [
+      {
+       "id": "M5",
+       "llegada": 33.0,
+       "inicio": 33.0,
+       "bateria": 18.12,
+       "recarga": 0.0,
+       "salida": 48.0
+      },
+      {
+       "id": "E1",
+       "llegada": 60.5,
+       "inicio": 60.5,
+       "bateria": 15.52,
+       "recarga": 6.41,
+       "salida": 70.1
+      },
+      {
+       "id": "M8",
+       "llegada": 99.1,
+       "inicio": 99.1,
+       "bateria": 15.89,
+       "recarga": 0.0,
+       "salida": 114.1
+      },
+      {
+       "id": "M10",
+       "llegada": 143.8,
+       "inicio": 143.8,
+       "bateria": 9.71,
+       "recarga": 0.0,
+       "salida": 158.8
+      },
+      {
+       "id": "M7",
+       "llegada": 170.4,
+       "inicio": 170.4,
+       "bateria": 7.28,
+       "recarga": 0.0,
+       "salida": 185.4
+      },
+      {
+       "id": "D1",
+       "llegada": 220.4,
+       "inicio": 220.4,
+       "bateria": 0.0,
+       "recarga": 0.0,
+       "salida": 220.4
+      }
+     ]
+    }
+   ],
+   "coste": 181.42
+  },
+  {
+   "Q": 25,
+   "variante": "ELRP-TWPR",
+   "o_ub": 3,
+   "sitios": [
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "estado": "optimo",
+   "tiempo_s": 0.09,
+   "etiquetas": 442,
+   "distancia": 325.18,
+   "cargadores": [
+    "E1",
+    "E2"
+   ],
+   "rutas": [
+    {
+     "distancia": 96.2,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M2",
+       "llegada": 29.8,
+       "inicio": 29.8,
+       "bateria": 18.8,
+       "recarga": 0.0,
+       "salida": 44.8
+      },
+      {
+       "id": "M9",
+       "llegada": 57.3,
+       "inicio": 57.3,
+       "bateria": 16.18,
+       "recarga": 0.0,
+       "salida": 72.3
+      },
+      {
+       "id": "M3",
+       "llegada": 90.9,
+       "inicio": 90.9,
+       "bateria": 12.31,
+       "recarga": 0.0,
+       "salida": 105.9
+      },
+      {
+       "id": "M11",
+       "llegada": 119.5,
+       "inicio": 180,
+       "bateria": 9.48,
+       "recarga": 0.0,
+       "salida": 195
+      },
+      {
+       "id": "D1",
+       "llegada": 235.9,
+       "inicio": 235.9,
+       "bateria": 0.95,
+       "recarga": 0.0,
+       "salida": 235.9
+      }
+     ]
+    },
+    {
+     "distancia": 103.32,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M4",
+       "llegada": 21.8,
+       "inicio": 21.8,
+       "bateria": 20.45,
+       "recarga": 0.0,
+       "salida": 36.8
+      },
+      {
+       "id": "E2",
+       "llegada": 38.6,
+       "inicio": 38.6,
+       "bateria": 20.09,
+       "recarga": 0.83,
+       "salida": 39.8
+      },
+      {
+       "id": "M12",
+       "llegada": 58.1,
+       "inicio": 58.1,
+       "bateria": 17.12,
+       "recarga": 0.0,
+       "salida": 73.1
+      },
+      {
+       "id": "M1",
+       "llegada": 98.5,
+       "inicio": 98.5,
+       "bateria": 11.82,
+       "recarga": 0.0,
+       "salida": 113.5
+      },
+      {
+       "id": "M6",
+       "llegada": 145.0,
+       "inicio": 145.0,
+       "bateria": 5.26,
+       "recarga": 0.0,
+       "salida": 160.0
+      },
+      {
+       "id": "D1",
+       "llegada": 185.2,
+       "inicio": 185.2,
+       "bateria": 0.0,
+       "recarga": 0.0,
+       "salida": 185.2
+      }
+     ]
+    },
+    {
+     "distancia": 125.66,
+     "carga": 85.0,
+     "paradas": [
+      {
+       "id": "M5",
+       "llegada": 33.0,
+       "inicio": 33.0,
+       "bateria": 18.12,
+       "recarga": 0.0,
+       "salida": 48.0
+      },
+      {
+       "id": "E1",
+       "llegada": 60.5,
+       "inicio": 60.5,
+       "bateria": 15.52,
+       "recarga": 6.41,
+       "salida": 70.1
+      },
+      {
+       "id": "M8",
+       "llegada": 99.1,
+       "inicio": 99.1,
+       "bateria": 15.89,
+       "recarga": 0.0,
+       "salida": 114.1
+      },
+      {
+       "id": "M10",
+       "llegada": 143.8,
+       "inicio": 143.8,
+       "bateria": 9.71,
+       "recarga": 0.0,
+       "salida": 158.8
+      },
+      {
+       "id": "M7",
+       "llegada": 170.4,
+       "inicio": 170.4,
+       "bateria": 7.28,
+       "recarga": 0.0,
+       "salida": 185.4
+      },
+      {
+       "id": "D1",
+       "llegada": 220.4,
+       "inicio": 220.4,
+       "bateria": 0.0,
+       "recarga": 0.0,
+       "salida": 220.4
+      }
+     ]
+    }
+   ],
+   "coste": 181.42
+  },
+  {
+   "Q": 25,
+   "variante": "ELRP-TW",
+   "o_ub": 1,
+   "sitios": null,
+   "estado": "optimo",
+   "tiempo_s": 0.17,
+   "etiquetas": 4241,
+   "distancia": 334.44,
+   "cargadores": [
+    "M7"
+   ],
+   "rutas": [
+    {
+     "distancia": 96.2,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M2",
+       "llegada": 29.8,
+       "inicio": 29.8,
+       "bateria": 18.8,
+       "recarga": 0.0,
+       "salida": 44.8
+      },
+      {
+       "id": "M9",
+       "llegada": 57.3,
+       "inicio": 57.3,
+       "bateria": 16.18,
+       "recarga": 0.0,
+       "salida": 72.3
+      },
+      {
+       "id": "M3",
+       "llegada": 90.9,
+       "inicio": 90.9,
+       "bateria": 12.31,
+       "recarga": 0.0,
+       "salida": 105.9
+      },
+      {
+       "id": "M11",
+       "llegada": 119.5,
+       "inicio": 180,
+       "bateria": 9.48,
+       "recarga": 0.0,
+       "salida": 195
+      },
+      {
+       "id": "D1",
+       "llegada": 235.9,
+       "inicio": 235.9,
+       "bateria": 0.95,
+       "recarga": 0.0,
+       "salida": 235.9
+      }
+     ]
+    },
+    {
+     "distancia": 95.37,
+     "carga": 85.0,
+     "paradas": [
+      {
+       "id": "M4",
+       "llegada": 21.8,
+       "inicio": 21.8,
+       "bateria": 20.45,
+       "recarga": 0.0,
+       "salida": 36.8
+      },
+      {
+       "id": "M1",
+       "llegada": 72.7,
+       "inicio": 72.7,
+       "bateria": 12.98,
+       "recarga": 0.0,
+       "salida": 87.7
+      },
+      {
+       "id": "M6",
+       "llegada": 119.2,
+       "inicio": 120,
+       "bateria": 6.42,
+       "recarga": 0.0,
+       "salida": 135
+      },
+      {
+       "id": "D1",
+       "llegada": 160.3,
+       "inicio": 160.3,
+       "bateria": 1.16,
+       "recarga": 0.0,
+       "salida": 160.3
+      }
+     ]
+    },
+    {
+     "distancia": 142.87,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M12",
+       "llegada": 29.5,
+       "inicio": 29.5,
+       "bateria": 18.85,
+       "recarga": 0.0,
+       "salida": 44.5
+      },
+      {
+       "id": "M7",
+       "llegada": 70.8,
+       "inicio": 70.8,
+       "bateria": 13.38,
+       "recarga": 11.62,
+       "salida": 88.2
+      },
+      {
+       "id": "M10",
+       "llegada": 99.8,
+       "inicio": 99.8,
+       "bateria": 22.58,
+       "recarga": 0.0,
+       "salida": 114.8
+      },
+      {
+       "id": "M8",
+       "llegada": 144.5,
+       "inicio": 144.5,
+       "bateria": 16.4,
+       "recarga": 0.0,
+       "salida": 159.5
+      },
+      {
+       "id": "M5",
+       "llegada": 200.8,
+       "inicio": 200.8,
+       "bateria": 7.79,
+       "recarga": 0.0,
+       "salida": 215.8
+      },
+      {
+       "id": "D1",
+       "llegada": 248.9,
+       "inicio": 248.9,
+       "bateria": 0.9,
+       "recarga": 0.0,
+       "salida": 248.9
+      }
+     ]
+    }
+   ],
+   "coste": 179.42
+  },
+  {
+   "Q": 25,
+   "variante": "ELRP-TW",
+   "o_ub": 2,
+   "sitios": null,
+   "estado": "optimo",
+   "tiempo_s": 0.12,
+   "etiquetas": 3157,
+   "distancia": 324.98,
+   "cargadores": [
+    "M1",
+    "M5"
+   ],
+   "rutas": [
+    {
+     "distancia": 96.2,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M2",
+       "llegada": 29.8,
+       "inicio": 29.8,
+       "bateria": 18.8,
+       "recarga": 0.0,
+       "salida": 44.8
+      },
+      {
+       "id": "M9",
+       "llegada": 57.3,
+       "inicio": 57.3,
+       "bateria": 16.18,
+       "recarga": 0.0,
+       "salida": 72.3
+      },
+      {
+       "id": "M3",
+       "llegada": 90.9,
+       "inicio": 90.9,
+       "bateria": 12.31,
+       "recarga": 0.0,
+       "salida": 105.9
+      },
+      {
+       "id": "M11",
+       "llegada": 119.5,
+       "inicio": 180,
+       "bateria": 9.48,
+       "recarga": 0.0,
+       "salida": 195
+      },
+      {
+       "id": "D1",
+       "llegada": 235.9,
+       "inicio": 235.9,
+       "bateria": 0.95,
+       "recarga": 0.0,
+       "salida": 235.9
+      }
+     ]
+    },
+    {
+     "distancia": 103.25,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M4",
+       "llegada": 21.8,
+       "inicio": 21.8,
+       "bateria": 20.45,
+       "recarga": 0.0,
+       "salida": 36.8
+      },
+      {
+       "id": "M12",
+       "llegada": 56.7,
+       "inicio": 56.7,
+       "bateria": 16.31,
+       "recarga": 0.0,
+       "salida": 71.7
+      },
+      {
+       "id": "M1",
+       "llegada": 97.2,
+       "inicio": 97.2,
+       "bateria": 11.01,
+       "recarga": 13.99,
+       "salida": 118.1
+      },
+      {
+       "id": "M6",
+       "llegada": 149.6,
+       "inicio": 149.6,
+       "bateria": 18.44,
+       "recarga": 0.0,
+       "salida": 164.6
+      },
+      {
+       "id": "D1",
+       "llegada": 189.9,
+       "inicio": 189.9,
+       "bateria": 13.18,
+       "recarga": 0.0,
+       "salida": 189.9
+      }
+     ]
+    },
+    {
+     "distancia": 125.53,
+     "carga": 85.0,
+     "paradas": [
+      {
+       "id": "M5",
+       "llegada": 33.0,
+       "inicio": 33.0,
+       "bateria": 18.12,
+       "recarga": 6.88,
+       "salida": 48.0
+      },
+      {
+       "id": "M8",
+       "llegada": 89.4,
+       "inicio": 89.4,
+       "bateria": 16.39,
+       "recarga": 0.0,
+       "salida": 104.4
+      },
+      {
+       "id": "M10",
+       "llegada": 134.0,
+       "inicio": 134.0,
+       "bateria": 10.21,
+       "recarga": 0.0,
+       "salida": 149.0
+      },
+      {
+       "id": "M7",
+       "llegada": 160.7,
+       "inicio": 160.7,
+       "bateria": 7.79,
+       "recarga": 0.0,
+       "salida": 175.7
+      },
+      {
+       "id": "D1",
+       "llegada": 210.6,
+       "inicio": 210.6,
+       "bateria": 0.5,
+       "recarga": 0.0,
+       "salida": 210.6
+      }
+     ]
+    }
+   ],
+   "coste": 181.41
+  },
+  {
+   "Q": 25,
+   "variante": "ELRP-TW",
+   "o_ub": 3,
+   "sitios": null,
+   "estado": "optimo",
+   "tiempo_s": 0.13,
+   "etiquetas": 3721,
+   "distancia": 324.98,
+   "cargadores": [
+    "M1",
+    "M5"
+   ],
+   "rutas": [
+    {
+     "distancia": 96.2,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M2",
+       "llegada": 29.8,
+       "inicio": 29.8,
+       "bateria": 18.8,
+       "recarga": 0.0,
+       "salida": 44.8
+      },
+      {
+       "id": "M9",
+       "llegada": 57.3,
+       "inicio": 57.3,
+       "bateria": 16.18,
+       "recarga": 0.0,
+       "salida": 72.3
+      },
+      {
+       "id": "M3",
+       "llegada": 90.9,
+       "inicio": 90.9,
+       "bateria": 12.31,
+       "recarga": 0.0,
+       "salida": 105.9
+      },
+      {
+       "id": "M11",
+       "llegada": 119.5,
+       "inicio": 180,
+       "bateria": 9.48,
+       "recarga": 0.0,
+       "salida": 195
+      },
+      {
+       "id": "D1",
+       "llegada": 235.9,
+       "inicio": 235.9,
+       "bateria": 0.95,
+       "recarga": 0.0,
+       "salida": 235.9
+      }
+     ]
+    },
+    {
+     "distancia": 103.25,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M4",
+       "llegada": 21.8,
+       "inicio": 21.8,
+       "bateria": 20.45,
+       "recarga": 0.0,
+       "salida": 36.8
+      },
+      {
+       "id": "M12",
+       "llegada": 56.7,
+       "inicio": 56.7,
+       "bateria": 16.31,
+       "recarga": 0.0,
+       "salida": 71.7
+      },
+      {
+       "id": "M1",
+       "llegada": 97.2,
+       "inicio": 97.2,
+       "bateria": 11.01,
+       "recarga": 13.99,
+       "salida": 118.1
+      },
+      {
+       "id": "M6",
+       "llegada": 149.6,
+       "inicio": 149.6,
+       "bateria": 18.44,
+       "recarga": 0.0,
+       "salida": 164.6
+      },
+      {
+       "id": "D1",
+       "llegada": 189.9,
+       "inicio": 189.9,
+       "bateria": 13.18,
+       "recarga": 0.0,
+       "salida": 189.9
+      }
+     ]
+    },
+    {
+     "distancia": 125.53,
+     "carga": 85.0,
+     "paradas": [
+      {
+       "id": "M5",
+       "llegada": 33.0,
+       "inicio": 33.0,
+       "bateria": 18.12,
+       "recarga": 6.88,
+       "salida": 48.0
+      },
+      {
+       "id": "M8",
+       "llegada": 89.4,
+       "inicio": 89.4,
+       "bateria": 16.39,
+       "recarga": 0.0,
+       "salida": 104.4
+      },
+      {
+       "id": "M10",
+       "llegada": 134.0,
+       "inicio": 134.0,
+       "bateria": 10.21,
+       "recarga": 0.0,
+       "salida": 149.0
+      },
+      {
+       "id": "M7",
+       "llegada": 160.7,
+       "inicio": 160.7,
+       "bateria": 7.79,
+       "recarga": 0.0,
+       "salida": 175.7
+      },
+      {
+       "id": "D1",
+       "llegada": 210.6,
+       "inicio": 210.6,
+       "bateria": 0.5,
+       "recarga": 0.0,
+       "salida": 210.6
+      }
+     ]
+    }
+   ],
+   "coste": 181.41
+  },
+  {
+   "Q": 25,
+   "variante": "ELRP-TWPR",
+   "o_ub": 0,
+   "sitios": null,
+   "estado": "infactible",
+   "tiempo_s": 0.32,
+   "etiquetas": 3744
+  },
+  {
+   "Q": 25,
+   "variante": "ELRP-TWPR",
+   "o_ub": 1,
+   "sitios": null,
+   "estado": "optimo",
+   "tiempo_s": 0.17,
+   "etiquetas": 4211,
+   "distancia": 334.44,
+   "cargadores": [
+    "M7"
+   ],
+   "rutas": [
+    {
+     "distancia": 96.2,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M2",
+       "llegada": 29.8,
+       "inicio": 29.8,
+       "bateria": 18.8,
+       "recarga": 0.0,
+       "salida": 44.8
+      },
+      {
+       "id": "M9",
+       "llegada": 57.3,
+       "inicio": 57.3,
+       "bateria": 16.18,
+       "recarga": 0.0,
+       "salida": 72.3
+      },
+      {
+       "id": "M3",
+       "llegada": 90.9,
+       "inicio": 90.9,
+       "bateria": 12.31,
+       "recarga": 0.0,
+       "salida": 105.9
+      },
+      {
+       "id": "M11",
+       "llegada": 119.5,
+       "inicio": 180,
+       "bateria": 9.48,
+       "recarga": 0.0,
+       "salida": 195
+      },
+      {
+       "id": "D1",
+       "llegada": 235.9,
+       "inicio": 235.9,
+       "bateria": 0.95,
+       "recarga": 0.0,
+       "salida": 235.9
+      }
+     ]
+    },
+    {
+     "distancia": 95.37,
+     "carga": 85.0,
+     "paradas": [
+      {
+       "id": "M4",
+       "llegada": 21.8,
+       "inicio": 21.8,
+       "bateria": 20.45,
+       "recarga": 0.0,
+       "salida": 36.8
+      },
+      {
+       "id": "M1",
+       "llegada": 72.7,
+       "inicio": 72.7,
+       "bateria": 12.98,
+       "recarga": 0.0,
+       "salida": 87.7
+      },
+      {
+       "id": "M6",
+       "llegada": 119.2,
+       "inicio": 120,
+       "bateria": 6.42,
+       "recarga": 0.0,
+       "salida": 135
+      },
+      {
+       "id": "D1",
+       "llegada": 160.3,
+       "inicio": 160.3,
+       "bateria": 1.16,
+       "recarga": 0.0,
+       "salida": 160.3
+      }
+     ]
+    },
+    {
+     "distancia": 142.87,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M12",
+       "llegada": 29.5,
+       "inicio": 29.5,
+       "bateria": 18.85,
+       "recarga": 0.0,
+       "salida": 44.5
+      },
+      {
+       "id": "M7",
+       "llegada": 70.8,
+       "inicio": 70.8,
+       "bateria": 13.38,
+       "recarga": 10.72,
+       "salida": 86.8
+      },
+      {
+       "id": "M10",
+       "llegada": 98.5,
+       "inicio": 98.5,
+       "bateria": 21.68,
+       "recarga": 0.0,
+       "salida": 113.5
+      },
+      {
+       "id": "M8",
+       "llegada": 143.1,
+       "inicio": 143.1,
+       "bateria": 15.49,
+       "recarga": 0.0,
+       "salida": 158.1
+      },
+      {
+       "id": "M5",
+       "llegada": 199.5,
+       "inicio": 199.5,
+       "bateria": 6.88,
+       "recarga": 0.0,
+       "salida": 214.5
+      },
+      {
+       "id": "D1",
+       "llegada": 247.5,
+       "inicio": 247.5,
+       "bateria": -0.0,
+       "recarga": 0.0,
+       "salida": 247.5
+      }
+     ]
+    }
+   ],
+   "coste": 179.42
+  },
+  {
+   "Q": 25,
+   "variante": "ELRP-TWPR",
+   "o_ub": 2,
+   "sitios": null,
+   "estado": "optimo",
+   "tiempo_s": 0.12,
+   "etiquetas": 3208,
+   "distancia": 324.98,
+   "cargadores": [
+    "M1",
+    "M5"
+   ],
+   "rutas": [
+    {
+     "distancia": 96.2,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M2",
+       "llegada": 29.8,
+       "inicio": 29.8,
+       "bateria": 18.8,
+       "recarga": 0.0,
+       "salida": 44.8
+      },
+      {
+       "id": "M9",
+       "llegada": 57.3,
+       "inicio": 57.3,
+       "bateria": 16.18,
+       "recarga": 0.0,
+       "salida": 72.3
+      },
+      {
+       "id": "M3",
+       "llegada": 90.9,
+       "inicio": 90.9,
+       "bateria": 12.31,
+       "recarga": 0.0,
+       "salida": 105.9
+      },
+      {
+       "id": "M11",
+       "llegada": 119.5,
+       "inicio": 180,
+       "bateria": 9.48,
+       "recarga": 0.0,
+       "salida": 195
+      },
+      {
+       "id": "D1",
+       "llegada": 235.9,
+       "inicio": 235.9,
+       "bateria": 0.95,
+       "recarga": 0.0,
+       "salida": 235.9
+      }
+     ]
+    },
+    {
+     "distancia": 103.25,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M4",
+       "llegada": 21.8,
+       "inicio": 21.8,
+       "bateria": 20.45,
+       "recarga": 0.0,
+       "salida": 36.8
+      },
+      {
+       "id": "M12",
+       "llegada": 56.7,
+       "inicio": 56.7,
+       "bateria": 16.31,
+       "recarga": 0.0,
+       "salida": 71.7
+      },
+      {
+       "id": "M1",
+       "llegada": 97.2,
+       "inicio": 97.2,
+       "bateria": 11.01,
+       "recarga": 0.81,
+       "salida": 112.2
+      },
+      {
+       "id": "M6",
+       "llegada": 143.6,
+       "inicio": 143.6,
+       "bateria": 5.26,
+       "recarga": 0.0,
+       "salida": 158.6
+      },
+      {
+       "id": "D1",
+       "llegada": 183.9,
+       "inicio": 183.9,
+       "bateria": 0.0,
+       "recarga": 0.0,
+       "salida": 183.9
+      }
+     ]
+    },
+    {
+     "distancia": 125.53,
+     "carga": 85.0,
+     "paradas": [
+      {
+       "id": "M5",
+       "llegada": 33.0,
+       "inicio": 33.0,
+       "bateria": 18.12,
+       "recarga": 6.38,
+       "salida": 48.0
+      },
+      {
+       "id": "M8",
+       "llegada": 89.4,
+       "inicio": 89.4,
+       "bateria": 15.89,
+       "recarga": 0.0,
+       "salida": 104.4
+      },
+      {
+       "id": "M10",
+       "llegada": 134.0,
+       "inicio": 134.0,
+       "bateria": 9.71,
+       "recarga": 0.0,
+       "salida": 149.0
+      },
+      {
+       "id": "M7",
+       "llegada": 160.7,
+       "inicio": 160.7,
+       "bateria": 7.28,
+       "recarga": 0.0,
+       "salida": 175.7
+      },
+      {
+       "id": "D1",
+       "llegada": 210.6,
+       "inicio": 210.6,
+       "bateria": -0.0,
+       "recarga": 0.0,
+       "salida": 210.6
+      }
+     ]
+    }
+   ],
+   "coste": 181.41
+  },
+  {
+   "Q": 25,
+   "variante": "ELRP-TWPR",
+   "o_ub": 3,
+   "sitios": null,
+   "estado": "optimo",
+   "tiempo_s": 0.14,
+   "etiquetas": 3803,
+   "distancia": 324.98,
+   "cargadores": [
+    "M1",
+    "M5"
+   ],
+   "rutas": [
+    {
+     "distancia": 96.2,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M2",
+       "llegada": 29.8,
+       "inicio": 29.8,
+       "bateria": 18.8,
+       "recarga": 0.0,
+       "salida": 44.8
+      },
+      {
+       "id": "M9",
+       "llegada": 57.3,
+       "inicio": 57.3,
+       "bateria": 16.18,
+       "recarga": 0.0,
+       "salida": 72.3
+      },
+      {
+       "id": "M3",
+       "llegada": 90.9,
+       "inicio": 90.9,
+       "bateria": 12.31,
+       "recarga": 0.0,
+       "salida": 105.9
+      },
+      {
+       "id": "M11",
+       "llegada": 119.5,
+       "inicio": 180,
+       "bateria": 9.48,
+       "recarga": 0.0,
+       "salida": 195
+      },
+      {
+       "id": "D1",
+       "llegada": 235.9,
+       "inicio": 235.9,
+       "bateria": 0.95,
+       "recarga": 0.0,
+       "salida": 235.9
+      }
+     ]
+    },
+    {
+     "distancia": 103.25,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M4",
+       "llegada": 21.8,
+       "inicio": 21.8,
+       "bateria": 20.45,
+       "recarga": 0.0,
+       "salida": 36.8
+      },
+      {
+       "id": "M12",
+       "llegada": 56.7,
+       "inicio": 56.7,
+       "bateria": 16.31,
+       "recarga": 0.0,
+       "salida": 71.7
+      },
+      {
+       "id": "M1",
+       "llegada": 97.2,
+       "inicio": 97.2,
+       "bateria": 11.01,
+       "recarga": 0.81,
+       "salida": 112.2
+      },
+      {
+       "id": "M6",
+       "llegada": 143.6,
+       "inicio": 143.6,
+       "bateria": 5.26,
+       "recarga": 0.0,
+       "salida": 158.6
+      },
+      {
+       "id": "D1",
+       "llegada": 183.9,
+       "inicio": 183.9,
+       "bateria": 0.0,
+       "recarga": 0.0,
+       "salida": 183.9
+      }
+     ]
+    },
+    {
+     "distancia": 125.53,
+     "carga": 85.0,
+     "paradas": [
+      {
+       "id": "M5",
+       "llegada": 33.0,
+       "inicio": 33.0,
+       "bateria": 18.12,
+       "recarga": 6.38,
+       "salida": 48.0
+      },
+      {
+       "id": "M8",
+       "llegada": 89.4,
+       "inicio": 89.4,
+       "bateria": 15.89,
+       "recarga": 0.0,
+       "salida": 104.4
+      },
+      {
+       "id": "M10",
+       "llegada": 134.0,
+       "inicio": 134.0,
+       "bateria": 9.71,
+       "recarga": 0.0,
+       "salida": 149.0
+      },
+      {
+       "id": "M7",
+       "llegada": 160.7,
+       "inicio": 160.7,
+       "bateria": 7.28,
+       "recarga": 0.0,
+       "salida": 175.7
+      },
+      {
+       "id": "D1",
+       "llegada": 210.6,
+       "inicio": 210.6,
+       "bateria": -0.0,
+       "recarga": 0.0,
+       "salida": 210.6
+      }
+     ]
+    }
+   ],
+   "coste": 181.41
+  },
+  {
+   "Q": 25,
+   "variante": "ELRP-TWPR",
+   "o_ub": 4,
+   "sitios": null,
+   "estado": "optimo",
+   "tiempo_s": 0.15,
+   "etiquetas": 3849,
+   "distancia": 324.98,
+   "cargadores": [
+    "M1",
+    "M5"
+   ],
+   "rutas": [
+    {
+     "distancia": 96.2,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M2",
+       "llegada": 29.8,
+       "inicio": 29.8,
+       "bateria": 18.8,
+       "recarga": 0.0,
+       "salida": 44.8
+      },
+      {
+       "id": "M9",
+       "llegada": 57.3,
+       "inicio": 57.3,
+       "bateria": 16.18,
+       "recarga": 0.0,
+       "salida": 72.3
+      },
+      {
+       "id": "M3",
+       "llegada": 90.9,
+       "inicio": 90.9,
+       "bateria": 12.31,
+       "recarga": 0.0,
+       "salida": 105.9
+      },
+      {
+       "id": "M11",
+       "llegada": 119.5,
+       "inicio": 180,
+       "bateria": 9.48,
+       "recarga": 0.0,
+       "salida": 195
+      },
+      {
+       "id": "D1",
+       "llegada": 235.9,
+       "inicio": 235.9,
+       "bateria": 0.95,
+       "recarga": 0.0,
+       "salida": 235.9
+      }
+     ]
+    },
+    {
+     "distancia": 103.25,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M4",
+       "llegada": 21.8,
+       "inicio": 21.8,
+       "bateria": 20.45,
+       "recarga": 0.0,
+       "salida": 36.8
+      },
+      {
+       "id": "M12",
+       "llegada": 56.7,
+       "inicio": 56.7,
+       "bateria": 16.31,
+       "recarga": 0.0,
+       "salida": 71.7
+      },
+      {
+       "id": "M1",
+       "llegada": 97.2,
+       "inicio": 97.2,
+       "bateria": 11.01,
+       "recarga": 0.81,
+       "salida": 112.2
+      },
+      {
+       "id": "M6",
+       "llegada": 143.6,
+       "inicio": 143.6,
+       "bateria": 5.26,
+       "recarga": 0.0,
+       "salida": 158.6
+      },
+      {
+       "id": "D1",
+       "llegada": 183.9,
+       "inicio": 183.9,
+       "bateria": 0.0,
+       "recarga": 0.0,
+       "salida": 183.9
+      }
+     ]
+    },
+    {
+     "distancia": 125.53,
+     "carga": 85.0,
+     "paradas": [
+      {
+       "id": "M5",
+       "llegada": 33.0,
+       "inicio": 33.0,
+       "bateria": 18.12,
+       "recarga": 6.38,
+       "salida": 48.0
+      },
+      {
+       "id": "M8",
+       "llegada": 89.4,
+       "inicio": 89.4,
+       "bateria": 15.89,
+       "recarga": 0.0,
+       "salida": 104.4
+      },
+      {
+       "id": "M10",
+       "llegada": 134.0,
+       "inicio": 134.0,
+       "bateria": 9.71,
+       "recarga": 0.0,
+       "salida": 149.0
+      },
+      {
+       "id": "M7",
+       "llegada": 160.7,
+       "inicio": 160.7,
+       "bateria": 7.28,
+       "recarga": 0.0,
+       "salida": 175.7
+      },
+      {
+       "id": "D1",
+       "llegada": 210.6,
+       "inicio": 210.6,
+       "bateria": -0.0,
+       "recarga": 0.0,
+       "salida": 210.6
+      }
+     ]
+    }
+   ],
+   "coste": 181.41
+  },
+  {
+   "Q": 30,
+   "variante": "EVRP-TW",
+   "o_ub": 3,
+   "sitios": [
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "estado": "optimo",
+   "tiempo_s": 0.08,
+   "etiquetas": 454,
+   "distancia": 325.11,
+   "cargadores": [
+    "E1"
+   ],
+   "rutas": [
+    {
+     "distancia": 96.2,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M2",
+       "llegada": 29.8,
+       "inicio": 29.8,
+       "bateria": 23.8,
+       "recarga": 0.0,
+       "salida": 44.8
+      },
+      {
+       "id": "M9",
+       "llegada": 57.3,
+       "inicio": 57.3,
+       "bateria": 21.18,
+       "recarga": 0.0,
+       "salida": 72.3
+      },
+      {
+       "id": "M3",
+       "llegada": 90.9,
+       "inicio": 90.9,
+       "bateria": 17.31,
+       "recarga": 0.0,
+       "salida": 105.9
+      },
+      {
+       "id": "M11",
+       "llegada": 119.5,
+       "inicio": 180,
+       "bateria": 14.48,
+       "recarga": 0.0,
+       "salida": 195
+      },
+      {
+       "id": "D1",
+       "llegada": 235.9,
+       "inicio": 235.9,
+       "bateria": 5.95,
+       "recarga": 0.0,
+       "salida": 235.9
+      }
+     ]
+    },
+    {
+     "distancia": 103.25,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M4",
+       "llegada": 21.8,
+       "inicio": 21.8,
+       "bateria": 25.45,
+       "recarga": 0.0,
+       "salida": 36.8
+      },
+      {
+       "id": "M12",
+       "llegada": 56.7,
+       "inicio": 56.7,
+       "bateria": 21.31,
+       "recarga": 0.0,
+       "salida": 71.7
+      },
+      {
+       "id": "M1",
+       "llegada": 97.2,
+       "inicio": 97.2,
+       "bateria": 16.01,
+       "recarga": 0.0,
+       "salida": 112.2
+      },
+      {
+       "id": "M6",
+       "llegada": 143.6,
+       "inicio": 143.6,
+       "bateria": 9.45,
+       "recarga": 0.0,
+       "salida": 158.6
+      },
+      {
+       "id": "D1",
+       "llegada": 183.9,
+       "inicio": 183.9,
+       "bateria": 4.19,
+       "recarga": 0.0,
+       "salida": 183.9
+      }
+     ]
+    },
+    {
+     "distancia": 125.66,
+     "carga": 85.0,
+     "paradas": [
+      {
+       "id": "M5",
+       "llegada": 33.0,
+       "inicio": 33.0,
+       "bateria": 23.12,
+       "recarga": 0.0,
+       "salida": 48.0
+      },
+      {
+       "id": "E1",
+       "llegada": 60.5,
+       "inicio": 60.5,
+       "bateria": 20.52,
+       "recarga": 9.48,
+       "salida": 74.7
+      },
+      {
+       "id": "M8",
+       "llegada": 103.7,
+       "inicio": 103.7,
+       "bateria": 23.95,
+       "recarga": 0.0,
+       "salida": 118.7
+      },
+      {
+       "id": "M10",
+       "llegada": 148.4,
+       "inicio": 148.4,
+       "bateria": 17.77,
+       "recarga": 0.0,
+       "salida": 163.4
+      },
+      {
+       "id": "M7",
+       "llegada": 175.0,
+       "inicio": 175.0,
+       "bateria": 15.35,
+       "recarga": 0.0,
+       "salida": 190.0
+      },
+      {
+       "id": "D1",
+       "llegada": 225.0,
+       "inicio": 225.0,
+       "bateria": 8.06,
+       "recarga": 0.0,
+       "salida": 225.0
+      }
+     ]
+    }
+   ],
+   "coste": 178.95
+  },
+  {
+   "Q": 30,
+   "variante": "EVRP-TWPR",
+   "o_ub": 3,
+   "sitios": [
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "estado": "optimo",
+   "tiempo_s": 0.08,
+   "etiquetas": 448,
+   "distancia": 325.11,
+   "cargadores": [
+    "E1"
+   ],
+   "rutas": [
+    {
+     "distancia": 96.2,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M2",
+       "llegada": 29.8,
+       "inicio": 29.8,
+       "bateria": 23.8,
+       "recarga": 0.0,
+       "salida": 44.8
+      },
+      {
+       "id": "M9",
+       "llegada": 57.3,
+       "inicio": 57.3,
+       "bateria": 21.18,
+       "recarga": 0.0,
+       "salida": 72.3
+      },
+      {
+       "id": "M3",
+       "llegada": 90.9,
+       "inicio": 90.9,
+       "bateria": 17.31,
+       "recarga": 0.0,
+       "salida": 105.9
+      },
+      {
+       "id": "M11",
+       "llegada": 119.5,
+       "inicio": 180,
+       "bateria": 14.48,
+       "recarga": 0.0,
+       "salida": 195
+      },
+      {
+       "id": "D1",
+       "llegada": 235.9,
+       "inicio": 235.9,
+       "bateria": 5.95,
+       "recarga": 0.0,
+       "salida": 235.9
+      }
+     ]
+    },
+    {
+     "distancia": 103.25,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M4",
+       "llegada": 21.8,
+       "inicio": 21.8,
+       "bateria": 25.45,
+       "recarga": 0.0,
+       "salida": 36.8
+      },
+      {
+       "id": "M12",
+       "llegada": 56.7,
+       "inicio": 56.7,
+       "bateria": 21.31,
+       "recarga": 0.0,
+       "salida": 71.7
+      },
+      {
+       "id": "M1",
+       "llegada": 97.2,
+       "inicio": 97.2,
+       "bateria": 16.01,
+       "recarga": 0.0,
+       "salida": 112.2
+      },
+      {
+       "id": "M6",
+       "llegada": 143.6,
+       "inicio": 143.6,
+       "bateria": 9.45,
+       "recarga": 0.0,
+       "salida": 158.6
+      },
+      {
+       "id": "D1",
+       "llegada": 183.9,
+       "inicio": 183.9,
+       "bateria": 4.19,
+       "recarga": 0.0,
+       "salida": 183.9
+      }
+     ]
+    },
+    {
+     "distancia": 125.66,
+     "carga": 85.0,
+     "paradas": [
+      {
+       "id": "M5",
+       "llegada": 33.0,
+       "inicio": 33.0,
+       "bateria": 23.12,
+       "recarga": 0.0,
+       "salida": 48.0
+      },
+      {
+       "id": "E1",
+       "llegada": 60.5,
+       "inicio": 60.5,
+       "bateria": 20.52,
+       "recarga": 1.41,
+       "salida": 62.6
+      },
+      {
+       "id": "M8",
+       "llegada": 91.6,
+       "inicio": 91.6,
+       "bateria": 15.89,
+       "recarga": 0.0,
+       "salida": 106.6
+      },
+      {
+       "id": "M10",
+       "llegada": 136.3,
+       "inicio": 136.3,
+       "bateria": 9.71,
+       "recarga": 0.0,
+       "salida": 151.3
+      },
+      {
+       "id": "M7",
+       "llegada": 162.9,
+       "inicio": 162.9,
+       "bateria": 7.28,
+       "recarga": 0.0,
+       "salida": 177.9
+      },
+      {
+       "id": "D1",
+       "llegada": 212.9,
+       "inicio": 212.9,
+       "bateria": -0.0,
+       "recarga": 0.0,
+       "salida": 212.9
+      }
+     ]
+    }
+   ],
+   "coste": 178.95
+  },
+  {
+   "Q": 30,
+   "variante": "ELRP-TWPR",
+   "o_ub": 1,
+   "sitios": [
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "estado": "optimo",
+   "tiempo_s": 0.08,
+   "etiquetas": 428,
+   "distancia": 325.11,
+   "cargadores": [
+    "E1"
+   ],
+   "rutas": [
+    {
+     "distancia": 96.2,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M2",
+       "llegada": 29.8,
+       "inicio": 29.8,
+       "bateria": 23.8,
+       "recarga": 0.0,
+       "salida": 44.8
+      },
+      {
+       "id": "M9",
+       "llegada": 57.3,
+       "inicio": 57.3,
+       "bateria": 21.18,
+       "recarga": 0.0,
+       "salida": 72.3
+      },
+      {
+       "id": "M3",
+       "llegada": 90.9,
+       "inicio": 90.9,
+       "bateria": 17.31,
+       "recarga": 0.0,
+       "salida": 105.9
+      },
+      {
+       "id": "M11",
+       "llegada": 119.5,
+       "inicio": 180,
+       "bateria": 14.48,
+       "recarga": 0.0,
+       "salida": 195
+      },
+      {
+       "id": "D1",
+       "llegada": 235.9,
+       "inicio": 235.9,
+       "bateria": 5.95,
+       "recarga": 0.0,
+       "salida": 235.9
+      }
+     ]
+    },
+    {
+     "distancia": 103.25,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M4",
+       "llegada": 21.8,
+       "inicio": 21.8,
+       "bateria": 25.45,
+       "recarga": 0.0,
+       "salida": 36.8
+      },
+      {
+       "id": "M12",
+       "llegada": 56.7,
+       "inicio": 56.7,
+       "bateria": 21.31,
+       "recarga": 0.0,
+       "salida": 71.7
+      },
+      {
+       "id": "M1",
+       "llegada": 97.2,
+       "inicio": 97.2,
+       "bateria": 16.01,
+       "recarga": 0.0,
+       "salida": 112.2
+      },
+      {
+       "id": "M6",
+       "llegada": 143.6,
+       "inicio": 143.6,
+       "bateria": 9.45,
+       "recarga": 0.0,
+       "salida": 158.6
+      },
+      {
+       "id": "D1",
+       "llegada": 183.9,
+       "inicio": 183.9,
+       "bateria": 4.19,
+       "recarga": 0.0,
+       "salida": 183.9
+      }
+     ]
+    },
+    {
+     "distancia": 125.66,
+     "carga": 85.0,
+     "paradas": [
+      {
+       "id": "M5",
+       "llegada": 33.0,
+       "inicio": 33.0,
+       "bateria": 23.12,
+       "recarga": 0.0,
+       "salida": 48.0
+      },
+      {
+       "id": "E1",
+       "llegada": 60.5,
+       "inicio": 60.5,
+       "bateria": 20.52,
+       "recarga": 1.41,
+       "salida": 62.6
+      },
+      {
+       "id": "M8",
+       "llegada": 91.6,
+       "inicio": 91.6,
+       "bateria": 15.89,
+       "recarga": 0.0,
+       "salida": 106.6
+      },
+      {
+       "id": "M10",
+       "llegada": 136.3,
+       "inicio": 136.3,
+       "bateria": 9.71,
+       "recarga": 0.0,
+       "salida": 151.3
+      },
+      {
+       "id": "M7",
+       "llegada": 162.9,
+       "inicio": 162.9,
+       "bateria": 7.28,
+       "recarga": 0.0,
+       "salida": 177.9
+      },
+      {
+       "id": "D1",
+       "llegada": 212.9,
+       "inicio": 212.9,
+       "bateria": -0.0,
+       "recarga": 0.0,
+       "salida": 212.9
+      }
+     ]
+    }
+   ],
+   "coste": 178.95
+  },
+  {
+   "Q": 30,
+   "variante": "ELRP-TWPR",
+   "o_ub": 2,
+   "sitios": [
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "estado": "optimo",
+   "tiempo_s": 0.08,
+   "etiquetas": 448,
+   "distancia": 325.11,
+   "cargadores": [
+    "E1"
+   ],
+   "rutas": [
+    {
+     "distancia": 96.2,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M2",
+       "llegada": 29.8,
+       "inicio": 29.8,
+       "bateria": 23.8,
+       "recarga": 0.0,
+       "salida": 44.8
+      },
+      {
+       "id": "M9",
+       "llegada": 57.3,
+       "inicio": 57.3,
+       "bateria": 21.18,
+       "recarga": 0.0,
+       "salida": 72.3
+      },
+      {
+       "id": "M3",
+       "llegada": 90.9,
+       "inicio": 90.9,
+       "bateria": 17.31,
+       "recarga": 0.0,
+       "salida": 105.9
+      },
+      {
+       "id": "M11",
+       "llegada": 119.5,
+       "inicio": 180,
+       "bateria": 14.48,
+       "recarga": 0.0,
+       "salida": 195
+      },
+      {
+       "id": "D1",
+       "llegada": 235.9,
+       "inicio": 235.9,
+       "bateria": 5.95,
+       "recarga": 0.0,
+       "salida": 235.9
+      }
+     ]
+    },
+    {
+     "distancia": 103.25,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M4",
+       "llegada": 21.8,
+       "inicio": 21.8,
+       "bateria": 25.45,
+       "recarga": 0.0,
+       "salida": 36.8
+      },
+      {
+       "id": "M12",
+       "llegada": 56.7,
+       "inicio": 56.7,
+       "bateria": 21.31,
+       "recarga": 0.0,
+       "salida": 71.7
+      },
+      {
+       "id": "M1",
+       "llegada": 97.2,
+       "inicio": 97.2,
+       "bateria": 16.01,
+       "recarga": 0.0,
+       "salida": 112.2
+      },
+      {
+       "id": "M6",
+       "llegada": 143.6,
+       "inicio": 143.6,
+       "bateria": 9.45,
+       "recarga": 0.0,
+       "salida": 158.6
+      },
+      {
+       "id": "D1",
+       "llegada": 183.9,
+       "inicio": 183.9,
+       "bateria": 4.19,
+       "recarga": 0.0,
+       "salida": 183.9
+      }
+     ]
+    },
+    {
+     "distancia": 125.66,
+     "carga": 85.0,
+     "paradas": [
+      {
+       "id": "M5",
+       "llegada": 33.0,
+       "inicio": 33.0,
+       "bateria": 23.12,
+       "recarga": 0.0,
+       "salida": 48.0
+      },
+      {
+       "id": "E1",
+       "llegada": 60.5,
+       "inicio": 60.5,
+       "bateria": 20.52,
+       "recarga": 1.41,
+       "salida": 62.6
+      },
+      {
+       "id": "M8",
+       "llegada": 91.6,
+       "inicio": 91.6,
+       "bateria": 15.89,
+       "recarga": 0.0,
+       "salida": 106.6
+      },
+      {
+       "id": "M10",
+       "llegada": 136.3,
+       "inicio": 136.3,
+       "bateria": 9.71,
+       "recarga": 0.0,
+       "salida": 151.3
+      },
+      {
+       "id": "M7",
+       "llegada": 162.9,
+       "inicio": 162.9,
+       "bateria": 7.28,
+       "recarga": 0.0,
+       "salida": 177.9
+      },
+      {
+       "id": "D1",
+       "llegada": 212.9,
+       "inicio": 212.9,
+       "bateria": -0.0,
+       "recarga": 0.0,
+       "salida": 212.9
+      }
+     ]
+    }
+   ],
+   "coste": 178.95
+  },
+  {
+   "Q": 30,
+   "variante": "ELRP-TWPR",
+   "o_ub": 3,
+   "sitios": [
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "estado": "optimo",
+   "tiempo_s": 0.08,
+   "etiquetas": 448,
+   "distancia": 325.11,
+   "cargadores": [
+    "E1"
+   ],
+   "rutas": [
+    {
+     "distancia": 96.2,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M2",
+       "llegada": 29.8,
+       "inicio": 29.8,
+       "bateria": 23.8,
+       "recarga": 0.0,
+       "salida": 44.8
+      },
+      {
+       "id": "M9",
+       "llegada": 57.3,
+       "inicio": 57.3,
+       "bateria": 21.18,
+       "recarga": 0.0,
+       "salida": 72.3
+      },
+      {
+       "id": "M3",
+       "llegada": 90.9,
+       "inicio": 90.9,
+       "bateria": 17.31,
+       "recarga": 0.0,
+       "salida": 105.9
+      },
+      {
+       "id": "M11",
+       "llegada": 119.5,
+       "inicio": 180,
+       "bateria": 14.48,
+       "recarga": 0.0,
+       "salida": 195
+      },
+      {
+       "id": "D1",
+       "llegada": 235.9,
+       "inicio": 235.9,
+       "bateria": 5.95,
+       "recarga": 0.0,
+       "salida": 235.9
+      }
+     ]
+    },
+    {
+     "distancia": 103.25,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M4",
+       "llegada": 21.8,
+       "inicio": 21.8,
+       "bateria": 25.45,
+       "recarga": 0.0,
+       "salida": 36.8
+      },
+      {
+       "id": "M12",
+       "llegada": 56.7,
+       "inicio": 56.7,
+       "bateria": 21.31,
+       "recarga": 0.0,
+       "salida": 71.7
+      },
+      {
+       "id": "M1",
+       "llegada": 97.2,
+       "inicio": 97.2,
+       "bateria": 16.01,
+       "recarga": 0.0,
+       "salida": 112.2
+      },
+      {
+       "id": "M6",
+       "llegada": 143.6,
+       "inicio": 143.6,
+       "bateria": 9.45,
+       "recarga": 0.0,
+       "salida": 158.6
+      },
+      {
+       "id": "D1",
+       "llegada": 183.9,
+       "inicio": 183.9,
+       "bateria": 4.19,
+       "recarga": 0.0,
+       "salida": 183.9
+      }
+     ]
+    },
+    {
+     "distancia": 125.66,
+     "carga": 85.0,
+     "paradas": [
+      {
+       "id": "M5",
+       "llegada": 33.0,
+       "inicio": 33.0,
+       "bateria": 23.12,
+       "recarga": 0.0,
+       "salida": 48.0
+      },
+      {
+       "id": "E1",
+       "llegada": 60.5,
+       "inicio": 60.5,
+       "bateria": 20.52,
+       "recarga": 1.41,
+       "salida": 62.6
+      },
+      {
+       "id": "M8",
+       "llegada": 91.6,
+       "inicio": 91.6,
+       "bateria": 15.89,
+       "recarga": 0.0,
+       "salida": 106.6
+      },
+      {
+       "id": "M10",
+       "llegada": 136.3,
+       "inicio": 136.3,
+       "bateria": 9.71,
+       "recarga": 0.0,
+       "salida": 151.3
+      },
+      {
+       "id": "M7",
+       "llegada": 162.9,
+       "inicio": 162.9,
+       "bateria": 7.28,
+       "recarga": 0.0,
+       "salida": 177.9
+      },
+      {
+       "id": "D1",
+       "llegada": 212.9,
+       "inicio": 212.9,
+       "bateria": -0.0,
+       "recarga": 0.0,
+       "salida": 212.9
+      }
+     ]
+    }
+   ],
+   "coste": 178.95
+  },
+  {
+   "Q": 30,
+   "variante": "ELRP-TW",
+   "o_ub": 1,
+   "sitios": null,
+   "estado": "optimo",
+   "tiempo_s": 0.1,
+   "etiquetas": 1443,
+   "distancia": 324.98,
+   "cargadores": [
+    "M5"
+   ],
+   "rutas": [
+    {
+     "distancia": 96.2,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M2",
+       "llegada": 29.8,
+       "inicio": 29.8,
+       "bateria": 23.8,
+       "recarga": 0.0,
+       "salida": 44.8
+      },
+      {
+       "id": "M9",
+       "llegada": 57.3,
+       "inicio": 57.3,
+       "bateria": 21.18,
+       "recarga": 0.0,
+       "salida": 72.3
+      },
+      {
+       "id": "M3",
+       "llegada": 90.9,
+       "inicio": 90.9,
+       "bateria": 17.31,
+       "recarga": 0.0,
+       "salida": 105.9
+      },
+      {
+       "id": "M11",
+       "llegada": 119.5,
+       "inicio": 180,
+       "bateria": 14.48,
+       "recarga": 0.0,
+       "salida": 195
+      },
+      {
+       "id": "D1",
+       "llegada": 235.9,
+       "inicio": 235.9,
+       "bateria": 5.95,
+       "recarga": 0.0,
+       "salida": 235.9
+      }
+     ]
+    },
+    {
+     "distancia": 103.25,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M4",
+       "llegada": 21.8,
+       "inicio": 21.8,
+       "bateria": 25.45,
+       "recarga": 0.0,
+       "salida": 36.8
+      },
+      {
+       "id": "M12",
+       "llegada": 56.7,
+       "inicio": 56.7,
+       "bateria": 21.31,
+       "recarga": 0.0,
+       "salida": 71.7
+      },
+      {
+       "id": "M1",
+       "llegada": 97.2,
+       "inicio": 97.2,
+       "bateria": 16.01,
+       "recarga": 0.0,
+       "salida": 112.2
+      },
+      {
+       "id": "M6",
+       "llegada": 143.6,
+       "inicio": 143.6,
+       "bateria": 9.45,
+       "recarga": 0.0,
+       "salida": 158.6
+      },
+      {
+       "id": "D1",
+       "llegada": 183.9,
+       "inicio": 183.9,
+       "bateria": 4.19,
+       "recarga": 0.0,
+       "salida": 183.9
+      }
+     ]
+    },
+    {
+     "distancia": 125.53,
+     "carga": 85.0,
+     "paradas": [
+      {
+       "id": "M5",
+       "llegada": 33.0,
+       "inicio": 33.0,
+       "bateria": 23.12,
+       "recarga": 6.88,
+       "salida": 48.0
+      },
+      {
+       "id": "M8",
+       "llegada": 89.4,
+       "inicio": 89.4,
+       "bateria": 21.39,
+       "recarga": 0.0,
+       "salida": 104.4
+      },
+      {
+       "id": "M10",
+       "llegada": 134.0,
+       "inicio": 134.0,
+       "bateria": 15.21,
+       "recarga": 0.0,
+       "salida": 149.0
+      },
+      {
+       "id": "M7",
+       "llegada": 160.7,
+       "inicio": 160.7,
+       "bateria": 12.79,
+       "recarga": 0.0,
+       "salida": 175.7
+      },
+      {
+       "id": "D1",
+       "llegada": 210.6,
+       "inicio": 210.6,
+       "bateria": 5.5,
+       "recarga": 0.0,
+       "salida": 210.6
+      }
+     ]
+    }
+   ],
+   "coste": 178.94
+  },
+  {
+   "Q": 30,
+   "variante": "ELRP-TW",
+   "o_ub": 2,
+   "sitios": null,
+   "estado": "optimo",
+   "tiempo_s": 0.12,
+   "etiquetas": 3124,
+   "distancia": 324.98,
+   "cargadores": [
+    "M5"
+   ],
+   "rutas": [
+    {
+     "distancia": 96.2,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M2",
+       "llegada": 29.8,
+       "inicio": 29.8,
+       "bateria": 23.8,
+       "recarga": 0.0,
+       "salida": 44.8
+      },
+      {
+       "id": "M9",
+       "llegada": 57.3,
+       "inicio": 57.3,
+       "bateria": 21.18,
+       "recarga": 0.0,
+       "salida": 72.3
+      },
+      {
+       "id": "M3",
+       "llegada": 90.9,
+       "inicio": 90.9,
+       "bateria": 17.31,
+       "recarga": 0.0,
+       "salida": 105.9
+      },
+      {
+       "id": "M11",
+       "llegada": 119.5,
+       "inicio": 180,
+       "bateria": 14.48,
+       "recarga": 0.0,
+       "salida": 195
+      },
+      {
+       "id": "D1",
+       "llegada": 235.9,
+       "inicio": 235.9,
+       "bateria": 5.95,
+       "recarga": 0.0,
+       "salida": 235.9
+      }
+     ]
+    },
+    {
+     "distancia": 103.25,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M4",
+       "llegada": 21.8,
+       "inicio": 21.8,
+       "bateria": 25.45,
+       "recarga": 0.0,
+       "salida": 36.8
+      },
+      {
+       "id": "M12",
+       "llegada": 56.7,
+       "inicio": 56.7,
+       "bateria": 21.31,
+       "recarga": 0.0,
+       "salida": 71.7
+      },
+      {
+       "id": "M1",
+       "llegada": 97.2,
+       "inicio": 97.2,
+       "bateria": 16.01,
+       "recarga": 0.0,
+       "salida": 112.2
+      },
+      {
+       "id": "M6",
+       "llegada": 143.6,
+       "inicio": 143.6,
+       "bateria": 9.45,
+       "recarga": 0.0,
+       "salida": 158.6
+      },
+      {
+       "id": "D1",
+       "llegada": 183.9,
+       "inicio": 183.9,
+       "bateria": 4.19,
+       "recarga": 0.0,
+       "salida": 183.9
+      }
+     ]
+    },
+    {
+     "distancia": 125.53,
+     "carga": 85.0,
+     "paradas": [
+      {
+       "id": "M5",
+       "llegada": 33.0,
+       "inicio": 33.0,
+       "bateria": 23.12,
+       "recarga": 6.88,
+       "salida": 48.0
+      },
+      {
+       "id": "M8",
+       "llegada": 89.4,
+       "inicio": 89.4,
+       "bateria": 21.39,
+       "recarga": 0.0,
+       "salida": 104.4
+      },
+      {
+       "id": "M10",
+       "llegada": 134.0,
+       "inicio": 134.0,
+       "bateria": 15.21,
+       "recarga": 0.0,
+       "salida": 149.0
+      },
+      {
+       "id": "M7",
+       "llegada": 160.7,
+       "inicio": 160.7,
+       "bateria": 12.79,
+       "recarga": 0.0,
+       "salida": 175.7
+      },
+      {
+       "id": "D1",
+       "llegada": 210.6,
+       "inicio": 210.6,
+       "bateria": 5.5,
+       "recarga": 0.0,
+       "salida": 210.6
+      }
+     ]
+    }
+   ],
+   "coste": 178.94
+  },
+  {
+   "Q": 30,
+   "variante": "ELRP-TW",
+   "o_ub": 3,
+   "sitios": null,
+   "estado": "optimo",
+   "tiempo_s": 0.15,
+   "etiquetas": 3688,
+   "distancia": 324.98,
+   "cargadores": [
+    "M5"
+   ],
+   "rutas": [
+    {
+     "distancia": 96.2,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M2",
+       "llegada": 29.8,
+       "inicio": 29.8,
+       "bateria": 23.8,
+       "recarga": 0.0,
+       "salida": 44.8
+      },
+      {
+       "id": "M9",
+       "llegada": 57.3,
+       "inicio": 57.3,
+       "bateria": 21.18,
+       "recarga": 0.0,
+       "salida": 72.3
+      },
+      {
+       "id": "M3",
+       "llegada": 90.9,
+       "inicio": 90.9,
+       "bateria": 17.31,
+       "recarga": 0.0,
+       "salida": 105.9
+      },
+      {
+       "id": "M11",
+       "llegada": 119.5,
+       "inicio": 180,
+       "bateria": 14.48,
+       "recarga": 0.0,
+       "salida": 195
+      },
+      {
+       "id": "D1",
+       "llegada": 235.9,
+       "inicio": 235.9,
+       "bateria": 5.95,
+       "recarga": 0.0,
+       "salida": 235.9
+      }
+     ]
+    },
+    {
+     "distancia": 103.25,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M4",
+       "llegada": 21.8,
+       "inicio": 21.8,
+       "bateria": 25.45,
+       "recarga": 0.0,
+       "salida": 36.8
+      },
+      {
+       "id": "M12",
+       "llegada": 56.7,
+       "inicio": 56.7,
+       "bateria": 21.31,
+       "recarga": 0.0,
+       "salida": 71.7
+      },
+      {
+       "id": "M1",
+       "llegada": 97.2,
+       "inicio": 97.2,
+       "bateria": 16.01,
+       "recarga": 0.0,
+       "salida": 112.2
+      },
+      {
+       "id": "M6",
+       "llegada": 143.6,
+       "inicio": 143.6,
+       "bateria": 9.45,
+       "recarga": 0.0,
+       "salida": 158.6
+      },
+      {
+       "id": "D1",
+       "llegada": 183.9,
+       "inicio": 183.9,
+       "bateria": 4.19,
+       "recarga": 0.0,
+       "salida": 183.9
+      }
+     ]
+    },
+    {
+     "distancia": 125.53,
+     "carga": 85.0,
+     "paradas": [
+      {
+       "id": "M5",
+       "llegada": 33.0,
+       "inicio": 33.0,
+       "bateria": 23.12,
+       "recarga": 6.88,
+       "salida": 48.0
+      },
+      {
+       "id": "M8",
+       "llegada": 89.4,
+       "inicio": 89.4,
+       "bateria": 21.39,
+       "recarga": 0.0,
+       "salida": 104.4
+      },
+      {
+       "id": "M10",
+       "llegada": 134.0,
+       "inicio": 134.0,
+       "bateria": 15.21,
+       "recarga": 0.0,
+       "salida": 149.0
+      },
+      {
+       "id": "M7",
+       "llegada": 160.7,
+       "inicio": 160.7,
+       "bateria": 12.79,
+       "recarga": 0.0,
+       "salida": 175.7
+      },
+      {
+       "id": "D1",
+       "llegada": 210.6,
+       "inicio": 210.6,
+       "bateria": 5.5,
+       "recarga": 0.0,
+       "salida": 210.6
+      }
+     ]
+    }
+   ],
+   "coste": 178.94
+  },
+  {
+   "Q": 30,
+   "variante": "ELRP-TWPR",
+   "o_ub": 0,
+   "sitios": null,
+   "estado": "infactible",
+   "tiempo_s": 0.35,
+   "etiquetas": 6607
+  },
+  {
+   "Q": 30,
+   "variante": "ELRP-TWPR",
+   "o_ub": 1,
+   "sitios": null,
+   "estado": "optimo",
+   "tiempo_s": 0.09,
+   "etiquetas": 1439,
+   "distancia": 324.98,
+   "cargadores": [
+    "M5"
+   ],
+   "rutas": [
+    {
+     "distancia": 96.2,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M2",
+       "llegada": 29.8,
+       "inicio": 29.8,
+       "bateria": 23.8,
+       "recarga": 0.0,
+       "salida": 44.8
+      },
+      {
+       "id": "M9",
+       "llegada": 57.3,
+       "inicio": 57.3,
+       "bateria": 21.18,
+       "recarga": 0.0,
+       "salida": 72.3
+      },
+      {
+       "id": "M3",
+       "llegada": 90.9,
+       "inicio": 90.9,
+       "bateria": 17.31,
+       "recarga": 0.0,
+       "salida": 105.9
+      },
+      {
+       "id": "M11",
+       "llegada": 119.5,
+       "inicio": 180,
+       "bateria": 14.48,
+       "recarga": 0.0,
+       "salida": 195
+      },
+      {
+       "id": "D1",
+       "llegada": 235.9,
+       "inicio": 235.9,
+       "bateria": 5.95,
+       "recarga": 0.0,
+       "salida": 235.9
+      }
+     ]
+    },
+    {
+     "distancia": 103.25,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M4",
+       "llegada": 21.8,
+       "inicio": 21.8,
+       "bateria": 25.45,
+       "recarga": 0.0,
+       "salida": 36.8
+      },
+      {
+       "id": "M12",
+       "llegada": 56.7,
+       "inicio": 56.7,
+       "bateria": 21.31,
+       "recarga": 0.0,
+       "salida": 71.7
+      },
+      {
+       "id": "M1",
+       "llegada": 97.2,
+       "inicio": 97.2,
+       "bateria": 16.01,
+       "recarga": 0.0,
+       "salida": 112.2
+      },
+      {
+       "id": "M6",
+       "llegada": 143.6,
+       "inicio": 143.6,
+       "bateria": 9.45,
+       "recarga": 0.0,
+       "salida": 158.6
+      },
+      {
+       "id": "D1",
+       "llegada": 183.9,
+       "inicio": 183.9,
+       "bateria": 4.19,
+       "recarga": 0.0,
+       "salida": 183.9
+      }
+     ]
+    },
+    {
+     "distancia": 125.53,
+     "carga": 85.0,
+     "paradas": [
+      {
+       "id": "M5",
+       "llegada": 33.0,
+       "inicio": 33.0,
+       "bateria": 23.12,
+       "recarga": 1.38,
+       "salida": 48.0
+      },
+      {
+       "id": "M8",
+       "llegada": 89.4,
+       "inicio": 89.4,
+       "bateria": 15.89,
+       "recarga": 0.0,
+       "salida": 104.4
+      },
+      {
+       "id": "M10",
+       "llegada": 134.0,
+       "inicio": 134.0,
+       "bateria": 9.71,
+       "recarga": 0.0,
+       "salida": 149.0
+      },
+      {
+       "id": "M7",
+       "llegada": 160.7,
+       "inicio": 160.7,
+       "bateria": 7.28,
+       "recarga": 0.0,
+       "salida": 175.7
+      },
+      {
+       "id": "D1",
+       "llegada": 210.6,
+       "inicio": 210.6,
+       "bateria": -0.0,
+       "recarga": 0.0,
+       "salida": 210.6
+      }
+     ]
+    }
+   ],
+   "coste": 178.94
+  },
+  {
+   "Q": 30,
+   "variante": "ELRP-TWPR",
+   "o_ub": 2,
+   "sitios": null,
+   "estado": "optimo",
+   "tiempo_s": 0.12,
+   "etiquetas": 3177,
+   "distancia": 324.98,
+   "cargadores": [
+    "M5"
+   ],
+   "rutas": [
+    {
+     "distancia": 96.2,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M2",
+       "llegada": 29.8,
+       "inicio": 29.8,
+       "bateria": 23.8,
+       "recarga": 0.0,
+       "salida": 44.8
+      },
+      {
+       "id": "M9",
+       "llegada": 57.3,
+       "inicio": 57.3,
+       "bateria": 21.18,
+       "recarga": 0.0,
+       "salida": 72.3
+      },
+      {
+       "id": "M3",
+       "llegada": 90.9,
+       "inicio": 90.9,
+       "bateria": 17.31,
+       "recarga": 0.0,
+       "salida": 105.9
+      },
+      {
+       "id": "M11",
+       "llegada": 119.5,
+       "inicio": 180,
+       "bateria": 14.48,
+       "recarga": 0.0,
+       "salida": 195
+      },
+      {
+       "id": "D1",
+       "llegada": 235.9,
+       "inicio": 235.9,
+       "bateria": 5.95,
+       "recarga": 0.0,
+       "salida": 235.9
+      }
+     ]
+    },
+    {
+     "distancia": 103.25,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M4",
+       "llegada": 21.8,
+       "inicio": 21.8,
+       "bateria": 25.45,
+       "recarga": 0.0,
+       "salida": 36.8
+      },
+      {
+       "id": "M12",
+       "llegada": 56.7,
+       "inicio": 56.7,
+       "bateria": 21.31,
+       "recarga": 0.0,
+       "salida": 71.7
+      },
+      {
+       "id": "M1",
+       "llegada": 97.2,
+       "inicio": 97.2,
+       "bateria": 16.01,
+       "recarga": 0.0,
+       "salida": 112.2
+      },
+      {
+       "id": "M6",
+       "llegada": 143.6,
+       "inicio": 143.6,
+       "bateria": 9.45,
+       "recarga": 0.0,
+       "salida": 158.6
+      },
+      {
+       "id": "D1",
+       "llegada": 183.9,
+       "inicio": 183.9,
+       "bateria": 4.19,
+       "recarga": 0.0,
+       "salida": 183.9
+      }
+     ]
+    },
+    {
+     "distancia": 125.53,
+     "carga": 85.0,
+     "paradas": [
+      {
+       "id": "M5",
+       "llegada": 33.0,
+       "inicio": 33.0,
+       "bateria": 23.12,
+       "recarga": 1.38,
+       "salida": 48.0
+      },
+      {
+       "id": "M8",
+       "llegada": 89.4,
+       "inicio": 89.4,
+       "bateria": 15.89,
+       "recarga": 0.0,
+       "salida": 104.4
+      },
+      {
+       "id": "M10",
+       "llegada": 134.0,
+       "inicio": 134.0,
+       "bateria": 9.71,
+       "recarga": 0.0,
+       "salida": 149.0
+      },
+      {
+       "id": "M7",
+       "llegada": 160.7,
+       "inicio": 160.7,
+       "bateria": 7.28,
+       "recarga": 0.0,
+       "salida": 175.7
+      },
+      {
+       "id": "D1",
+       "llegada": 210.6,
+       "inicio": 210.6,
+       "bateria": -0.0,
+       "recarga": 0.0,
+       "salida": 210.6
+      }
+     ]
+    }
+   ],
+   "coste": 178.94
+  },
+  {
+   "Q": 30,
+   "variante": "ELRP-TWPR",
+   "o_ub": 3,
+   "sitios": null,
+   "estado": "optimo",
+   "tiempo_s": 0.15,
+   "etiquetas": 3772,
+   "distancia": 324.98,
+   "cargadores": [
+    "M5"
+   ],
+   "rutas": [
+    {
+     "distancia": 96.2,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M2",
+       "llegada": 29.8,
+       "inicio": 29.8,
+       "bateria": 23.8,
+       "recarga": 0.0,
+       "salida": 44.8
+      },
+      {
+       "id": "M9",
+       "llegada": 57.3,
+       "inicio": 57.3,
+       "bateria": 21.18,
+       "recarga": 0.0,
+       "salida": 72.3
+      },
+      {
+       "id": "M3",
+       "llegada": 90.9,
+       "inicio": 90.9,
+       "bateria": 17.31,
+       "recarga": 0.0,
+       "salida": 105.9
+      },
+      {
+       "id": "M11",
+       "llegada": 119.5,
+       "inicio": 180,
+       "bateria": 14.48,
+       "recarga": 0.0,
+       "salida": 195
+      },
+      {
+       "id": "D1",
+       "llegada": 235.9,
+       "inicio": 235.9,
+       "bateria": 5.95,
+       "recarga": 0.0,
+       "salida": 235.9
+      }
+     ]
+    },
+    {
+     "distancia": 103.25,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M4",
+       "llegada": 21.8,
+       "inicio": 21.8,
+       "bateria": 25.45,
+       "recarga": 0.0,
+       "salida": 36.8
+      },
+      {
+       "id": "M12",
+       "llegada": 56.7,
+       "inicio": 56.7,
+       "bateria": 21.31,
+       "recarga": 0.0,
+       "salida": 71.7
+      },
+      {
+       "id": "M1",
+       "llegada": 97.2,
+       "inicio": 97.2,
+       "bateria": 16.01,
+       "recarga": 0.0,
+       "salida": 112.2
+      },
+      {
+       "id": "M6",
+       "llegada": 143.6,
+       "inicio": 143.6,
+       "bateria": 9.45,
+       "recarga": 0.0,
+       "salida": 158.6
+      },
+      {
+       "id": "D1",
+       "llegada": 183.9,
+       "inicio": 183.9,
+       "bateria": 4.19,
+       "recarga": 0.0,
+       "salida": 183.9
+      }
+     ]
+    },
+    {
+     "distancia": 125.53,
+     "carga": 85.0,
+     "paradas": [
+      {
+       "id": "M5",
+       "llegada": 33.0,
+       "inicio": 33.0,
+       "bateria": 23.12,
+       "recarga": 1.38,
+       "salida": 48.0
+      },
+      {
+       "id": "M8",
+       "llegada": 89.4,
+       "inicio": 89.4,
+       "bateria": 15.89,
+       "recarga": 0.0,
+       "salida": 104.4
+      },
+      {
+       "id": "M10",
+       "llegada": 134.0,
+       "inicio": 134.0,
+       "bateria": 9.71,
+       "recarga": 0.0,
+       "salida": 149.0
+      },
+      {
+       "id": "M7",
+       "llegada": 160.7,
+       "inicio": 160.7,
+       "bateria": 7.28,
+       "recarga": 0.0,
+       "salida": 175.7
+      },
+      {
+       "id": "D1",
+       "llegada": 210.6,
+       "inicio": 210.6,
+       "bateria": -0.0,
+       "recarga": 0.0,
+       "salida": 210.6
+      }
+     ]
+    }
+   ],
+   "coste": 178.94
+  },
+  {
+   "Q": 30,
+   "variante": "ELRP-TWPR",
+   "o_ub": 4,
+   "sitios": null,
+   "estado": "optimo",
+   "tiempo_s": 0.14,
+   "etiquetas": 3818,
+   "distancia": 324.98,
+   "cargadores": [
+    "M5"
+   ],
+   "rutas": [
+    {
+     "distancia": 96.2,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M2",
+       "llegada": 29.8,
+       "inicio": 29.8,
+       "bateria": 23.8,
+       "recarga": 0.0,
+       "salida": 44.8
+      },
+      {
+       "id": "M9",
+       "llegada": 57.3,
+       "inicio": 57.3,
+       "bateria": 21.18,
+       "recarga": 0.0,
+       "salida": 72.3
+      },
+      {
+       "id": "M3",
+       "llegada": 90.9,
+       "inicio": 90.9,
+       "bateria": 17.31,
+       "recarga": 0.0,
+       "salida": 105.9
+      },
+      {
+       "id": "M11",
+       "llegada": 119.5,
+       "inicio": 180,
+       "bateria": 14.48,
+       "recarga": 0.0,
+       "salida": 195
+      },
+      {
+       "id": "D1",
+       "llegada": 235.9,
+       "inicio": 235.9,
+       "bateria": 5.95,
+       "recarga": 0.0,
+       "salida": 235.9
+      }
+     ]
+    },
+    {
+     "distancia": 103.25,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M4",
+       "llegada": 21.8,
+       "inicio": 21.8,
+       "bateria": 25.45,
+       "recarga": 0.0,
+       "salida": 36.8
+      },
+      {
+       "id": "M12",
+       "llegada": 56.7,
+       "inicio": 56.7,
+       "bateria": 21.31,
+       "recarga": 0.0,
+       "salida": 71.7
+      },
+      {
+       "id": "M1",
+       "llegada": 97.2,
+       "inicio": 97.2,
+       "bateria": 16.01,
+       "recarga": 0.0,
+       "salida": 112.2
+      },
+      {
+       "id": "M6",
+       "llegada": 143.6,
+       "inicio": 143.6,
+       "bateria": 9.45,
+       "recarga": 0.0,
+       "salida": 158.6
+      },
+      {
+       "id": "D1",
+       "llegada": 183.9,
+       "inicio": 183.9,
+       "bateria": 4.19,
+       "recarga": 0.0,
+       "salida": 183.9
+      }
+     ]
+    },
+    {
+     "distancia": 125.53,
+     "carga": 85.0,
+     "paradas": [
+      {
+       "id": "M5",
+       "llegada": 33.0,
+       "inicio": 33.0,
+       "bateria": 23.12,
+       "recarga": 1.38,
+       "salida": 48.0
+      },
+      {
+       "id": "M8",
+       "llegada": 89.4,
+       "inicio": 89.4,
+       "bateria": 15.89,
+       "recarga": 0.0,
+       "salida": 104.4
+      },
+      {
+       "id": "M10",
+       "llegada": 134.0,
+       "inicio": 134.0,
+       "bateria": 9.71,
+       "recarga": 0.0,
+       "salida": 149.0
+      },
+      {
+       "id": "M7",
+       "llegada": 160.7,
+       "inicio": 160.7,
+       "bateria": 7.28,
+       "recarga": 0.0,
+       "salida": 175.7
+      },
+      {
+       "id": "D1",
+       "llegada": 210.6,
+       "inicio": 210.6,
+       "bateria": -0.0,
+       "recarga": 0.0,
+       "salida": 210.6
+      }
+     ]
+    }
+   ],
+   "coste": 178.94
+  },
+  {
+   "Q": 40,
+   "variante": "EVRP-TW",
+   "o_ub": 3,
+   "sitios": [
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "estado": "optimo",
+   "tiempo_s": 0.08,
+   "etiquetas": 454,
+   "distancia": 324.98,
+   "cargadores": [],
+   "rutas": [
+    {
+     "distancia": 96.2,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M2",
+       "llegada": 29.8,
+       "inicio": 29.8,
+       "bateria": 33.8,
+       "recarga": 0.0,
+       "salida": 44.8
+      },
+      {
+       "id": "M9",
+       "llegada": 57.3,
+       "inicio": 57.3,
+       "bateria": 31.18,
+       "recarga": 0.0,
+       "salida": 72.3
+      },
+      {
+       "id": "M3",
+       "llegada": 90.9,
+       "inicio": 90.9,
+       "bateria": 27.31,
+       "recarga": 0.0,
+       "salida": 105.9
+      },
+      {
+       "id": "M11",
+       "llegada": 119.5,
+       "inicio": 180,
+       "bateria": 24.48,
+       "recarga": 0.0,
+       "salida": 195
+      },
+      {
+       "id": "D1",
+       "llegada": 235.9,
+       "inicio": 235.9,
+       "bateria": 15.95,
+       "recarga": 0.0,
+       "salida": 235.9
+      }
+     ]
+    },
+    {
+     "distancia": 103.25,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M4",
+       "llegada": 21.8,
+       "inicio": 21.8,
+       "bateria": 35.45,
+       "recarga": 0.0,
+       "salida": 36.8
+      },
+      {
+       "id": "M12",
+       "llegada": 56.7,
+       "inicio": 56.7,
+       "bateria": 31.31,
+       "recarga": 0.0,
+       "salida": 71.7
+      },
+      {
+       "id": "M1",
+       "llegada": 97.2,
+       "inicio": 97.2,
+       "bateria": 26.01,
+       "recarga": 0.0,
+       "salida": 112.2
+      },
+      {
+       "id": "M6",
+       "llegada": 143.6,
+       "inicio": 143.6,
+       "bateria": 19.45,
+       "recarga": 0.0,
+       "salida": 158.6
+      },
+      {
+       "id": "D1",
+       "llegada": 183.9,
+       "inicio": 183.9,
+       "bateria": 14.19,
+       "recarga": 0.0,
+       "salida": 183.9
+      }
+     ]
+    },
+    {
+     "distancia": 125.53,
+     "carga": 85.0,
+     "paradas": [
+      {
+       "id": "M5",
+       "llegada": 33.0,
+       "inicio": 33.0,
+       "bateria": 33.12,
+       "recarga": 0.0,
+       "salida": 48.0
+      },
+      {
+       "id": "M8",
+       "llegada": 89.4,
+       "inicio": 89.4,
+       "bateria": 24.51,
+       "recarga": 0.0,
+       "salida": 104.4
+      },
+      {
+       "id": "M10",
+       "llegada": 134.0,
+       "inicio": 134.0,
+       "bateria": 18.32,
+       "recarga": 0.0,
+       "salida": 149.0
+      },
+      {
+       "id": "M7",
+       "llegada": 160.7,
+       "inicio": 160.7,
+       "bateria": 15.9,
+       "recarga": 0.0,
+       "salida": 175.7
+      },
+      {
+       "id": "D1",
+       "llegada": 210.6,
+       "inicio": 210.6,
+       "bateria": 8.62,
+       "recarga": 0.0,
+       "salida": 210.6
+      }
+     ]
+    }
+   ],
+   "coste": 176.47
+  },
+  {
+   "Q": 40,
+   "variante": "EVRP-TWPR",
+   "o_ub": 3,
+   "sitios": [
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "estado": "optimo",
+   "tiempo_s": 0.08,
+   "etiquetas": 448,
+   "distancia": 324.98,
+   "cargadores": [],
+   "rutas": [
+    {
+     "distancia": 96.2,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M2",
+       "llegada": 29.8,
+       "inicio": 29.8,
+       "bateria": 33.8,
+       "recarga": 0.0,
+       "salida": 44.8
+      },
+      {
+       "id": "M9",
+       "llegada": 57.3,
+       "inicio": 57.3,
+       "bateria": 31.18,
+       "recarga": 0.0,
+       "salida": 72.3
+      },
+      {
+       "id": "M3",
+       "llegada": 90.9,
+       "inicio": 90.9,
+       "bateria": 27.31,
+       "recarga": 0.0,
+       "salida": 105.9
+      },
+      {
+       "id": "M11",
+       "llegada": 119.5,
+       "inicio": 180,
+       "bateria": 24.48,
+       "recarga": 0.0,
+       "salida": 195
+      },
+      {
+       "id": "D1",
+       "llegada": 235.9,
+       "inicio": 235.9,
+       "bateria": 15.95,
+       "recarga": 0.0,
+       "salida": 235.9
+      }
+     ]
+    },
+    {
+     "distancia": 103.25,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M4",
+       "llegada": 21.8,
+       "inicio": 21.8,
+       "bateria": 35.45,
+       "recarga": 0.0,
+       "salida": 36.8
+      },
+      {
+       "id": "M12",
+       "llegada": 56.7,
+       "inicio": 56.7,
+       "bateria": 31.31,
+       "recarga": 0.0,
+       "salida": 71.7
+      },
+      {
+       "id": "M1",
+       "llegada": 97.2,
+       "inicio": 97.2,
+       "bateria": 26.01,
+       "recarga": 0.0,
+       "salida": 112.2
+      },
+      {
+       "id": "M6",
+       "llegada": 143.6,
+       "inicio": 143.6,
+       "bateria": 19.45,
+       "recarga": 0.0,
+       "salida": 158.6
+      },
+      {
+       "id": "D1",
+       "llegada": 183.9,
+       "inicio": 183.9,
+       "bateria": 14.19,
+       "recarga": 0.0,
+       "salida": 183.9
+      }
+     ]
+    },
+    {
+     "distancia": 125.53,
+     "carga": 85.0,
+     "paradas": [
+      {
+       "id": "M5",
+       "llegada": 33.0,
+       "inicio": 33.0,
+       "bateria": 33.12,
+       "recarga": 0.0,
+       "salida": 48.0
+      },
+      {
+       "id": "M8",
+       "llegada": 89.4,
+       "inicio": 89.4,
+       "bateria": 24.51,
+       "recarga": 0.0,
+       "salida": 104.4
+      },
+      {
+       "id": "M10",
+       "llegada": 134.0,
+       "inicio": 134.0,
+       "bateria": 18.32,
+       "recarga": 0.0,
+       "salida": 149.0
+      },
+      {
+       "id": "M7",
+       "llegada": 160.7,
+       "inicio": 160.7,
+       "bateria": 15.9,
+       "recarga": 0.0,
+       "salida": 175.7
+      },
+      {
+       "id": "D1",
+       "llegada": 210.6,
+       "inicio": 210.6,
+       "bateria": 8.62,
+       "recarga": 0.0,
+       "salida": 210.6
+      }
+     ]
+    }
+   ],
+   "coste": 176.47
+  },
+  {
+   "Q": 40,
+   "variante": "ELRP-TWPR",
+   "o_ub": 1,
+   "sitios": [
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "estado": "optimo",
+   "tiempo_s": 0.09,
+   "etiquetas": 428,
+   "distancia": 324.98,
+   "cargadores": [],
+   "rutas": [
+    {
+     "distancia": 96.2,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M2",
+       "llegada": 29.8,
+       "inicio": 29.8,
+       "bateria": 33.8,
+       "recarga": 0.0,
+       "salida": 44.8
+      },
+      {
+       "id": "M9",
+       "llegada": 57.3,
+       "inicio": 57.3,
+       "bateria": 31.18,
+       "recarga": 0.0,
+       "salida": 72.3
+      },
+      {
+       "id": "M3",
+       "llegada": 90.9,
+       "inicio": 90.9,
+       "bateria": 27.31,
+       "recarga": 0.0,
+       "salida": 105.9
+      },
+      {
+       "id": "M11",
+       "llegada": 119.5,
+       "inicio": 180,
+       "bateria": 24.48,
+       "recarga": 0.0,
+       "salida": 195
+      },
+      {
+       "id": "D1",
+       "llegada": 235.9,
+       "inicio": 235.9,
+       "bateria": 15.95,
+       "recarga": 0.0,
+       "salida": 235.9
+      }
+     ]
+    },
+    {
+     "distancia": 103.25,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M4",
+       "llegada": 21.8,
+       "inicio": 21.8,
+       "bateria": 35.45,
+       "recarga": 0.0,
+       "salida": 36.8
+      },
+      {
+       "id": "M12",
+       "llegada": 56.7,
+       "inicio": 56.7,
+       "bateria": 31.31,
+       "recarga": 0.0,
+       "salida": 71.7
+      },
+      {
+       "id": "M1",
+       "llegada": 97.2,
+       "inicio": 97.2,
+       "bateria": 26.01,
+       "recarga": 0.0,
+       "salida": 112.2
+      },
+      {
+       "id": "M6",
+       "llegada": 143.6,
+       "inicio": 143.6,
+       "bateria": 19.45,
+       "recarga": 0.0,
+       "salida": 158.6
+      },
+      {
+       "id": "D1",
+       "llegada": 183.9,
+       "inicio": 183.9,
+       "bateria": 14.19,
+       "recarga": 0.0,
+       "salida": 183.9
+      }
+     ]
+    },
+    {
+     "distancia": 125.53,
+     "carga": 85.0,
+     "paradas": [
+      {
+       "id": "M5",
+       "llegada": 33.0,
+       "inicio": 33.0,
+       "bateria": 33.12,
+       "recarga": 0.0,
+       "salida": 48.0
+      },
+      {
+       "id": "M8",
+       "llegada": 89.4,
+       "inicio": 89.4,
+       "bateria": 24.51,
+       "recarga": 0.0,
+       "salida": 104.4
+      },
+      {
+       "id": "M10",
+       "llegada": 134.0,
+       "inicio": 134.0,
+       "bateria": 18.32,
+       "recarga": 0.0,
+       "salida": 149.0
+      },
+      {
+       "id": "M7",
+       "llegada": 160.7,
+       "inicio": 160.7,
+       "bateria": 15.9,
+       "recarga": 0.0,
+       "salida": 175.7
+      },
+      {
+       "id": "D1",
+       "llegada": 210.6,
+       "inicio": 210.6,
+       "bateria": 8.62,
+       "recarga": 0.0,
+       "salida": 210.6
+      }
+     ]
+    }
+   ],
+   "coste": 176.47
+  },
+  {
+   "Q": 40,
+   "variante": "ELRP-TWPR",
+   "o_ub": 2,
+   "sitios": [
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "estado": "optimo",
+   "tiempo_s": 0.08,
+   "etiquetas": 448,
+   "distancia": 324.98,
+   "cargadores": [],
+   "rutas": [
+    {
+     "distancia": 96.2,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M2",
+       "llegada": 29.8,
+       "inicio": 29.8,
+       "bateria": 33.8,
+       "recarga": 0.0,
+       "salida": 44.8
+      },
+      {
+       "id": "M9",
+       "llegada": 57.3,
+       "inicio": 57.3,
+       "bateria": 31.18,
+       "recarga": 0.0,
+       "salida": 72.3
+      },
+      {
+       "id": "M3",
+       "llegada": 90.9,
+       "inicio": 90.9,
+       "bateria": 27.31,
+       "recarga": 0.0,
+       "salida": 105.9
+      },
+      {
+       "id": "M11",
+       "llegada": 119.5,
+       "inicio": 180,
+       "bateria": 24.48,
+       "recarga": 0.0,
+       "salida": 195
+      },
+      {
+       "id": "D1",
+       "llegada": 235.9,
+       "inicio": 235.9,
+       "bateria": 15.95,
+       "recarga": 0.0,
+       "salida": 235.9
+      }
+     ]
+    },
+    {
+     "distancia": 103.25,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M4",
+       "llegada": 21.8,
+       "inicio": 21.8,
+       "bateria": 35.45,
+       "recarga": 0.0,
+       "salida": 36.8
+      },
+      {
+       "id": "M12",
+       "llegada": 56.7,
+       "inicio": 56.7,
+       "bateria": 31.31,
+       "recarga": 0.0,
+       "salida": 71.7
+      },
+      {
+       "id": "M1",
+       "llegada": 97.2,
+       "inicio": 97.2,
+       "bateria": 26.01,
+       "recarga": 0.0,
+       "salida": 112.2
+      },
+      {
+       "id": "M6",
+       "llegada": 143.6,
+       "inicio": 143.6,
+       "bateria": 19.45,
+       "recarga": 0.0,
+       "salida": 158.6
+      },
+      {
+       "id": "D1",
+       "llegada": 183.9,
+       "inicio": 183.9,
+       "bateria": 14.19,
+       "recarga": 0.0,
+       "salida": 183.9
+      }
+     ]
+    },
+    {
+     "distancia": 125.53,
+     "carga": 85.0,
+     "paradas": [
+      {
+       "id": "M5",
+       "llegada": 33.0,
+       "inicio": 33.0,
+       "bateria": 33.12,
+       "recarga": 0.0,
+       "salida": 48.0
+      },
+      {
+       "id": "M8",
+       "llegada": 89.4,
+       "inicio": 89.4,
+       "bateria": 24.51,
+       "recarga": 0.0,
+       "salida": 104.4
+      },
+      {
+       "id": "M10",
+       "llegada": 134.0,
+       "inicio": 134.0,
+       "bateria": 18.32,
+       "recarga": 0.0,
+       "salida": 149.0
+      },
+      {
+       "id": "M7",
+       "llegada": 160.7,
+       "inicio": 160.7,
+       "bateria": 15.9,
+       "recarga": 0.0,
+       "salida": 175.7
+      },
+      {
+       "id": "D1",
+       "llegada": 210.6,
+       "inicio": 210.6,
+       "bateria": 8.62,
+       "recarga": 0.0,
+       "salida": 210.6
+      }
+     ]
+    }
+   ],
+   "coste": 176.47
+  },
+  {
+   "Q": 40,
+   "variante": "ELRP-TWPR",
+   "o_ub": 3,
+   "sitios": [
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "estado": "optimo",
+   "tiempo_s": 0.08,
+   "etiquetas": 448,
+   "distancia": 324.98,
+   "cargadores": [],
+   "rutas": [
+    {
+     "distancia": 96.2,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M2",
+       "llegada": 29.8,
+       "inicio": 29.8,
+       "bateria": 33.8,
+       "recarga": 0.0,
+       "salida": 44.8
+      },
+      {
+       "id": "M9",
+       "llegada": 57.3,
+       "inicio": 57.3,
+       "bateria": 31.18,
+       "recarga": 0.0,
+       "salida": 72.3
+      },
+      {
+       "id": "M3",
+       "llegada": 90.9,
+       "inicio": 90.9,
+       "bateria": 27.31,
+       "recarga": 0.0,
+       "salida": 105.9
+      },
+      {
+       "id": "M11",
+       "llegada": 119.5,
+       "inicio": 180,
+       "bateria": 24.48,
+       "recarga": 0.0,
+       "salida": 195
+      },
+      {
+       "id": "D1",
+       "llegada": 235.9,
+       "inicio": 235.9,
+       "bateria": 15.95,
+       "recarga": 0.0,
+       "salida": 235.9
+      }
+     ]
+    },
+    {
+     "distancia": 103.25,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M4",
+       "llegada": 21.8,
+       "inicio": 21.8,
+       "bateria": 35.45,
+       "recarga": 0.0,
+       "salida": 36.8
+      },
+      {
+       "id": "M12",
+       "llegada": 56.7,
+       "inicio": 56.7,
+       "bateria": 31.31,
+       "recarga": 0.0,
+       "salida": 71.7
+      },
+      {
+       "id": "M1",
+       "llegada": 97.2,
+       "inicio": 97.2,
+       "bateria": 26.01,
+       "recarga": 0.0,
+       "salida": 112.2
+      },
+      {
+       "id": "M6",
+       "llegada": 143.6,
+       "inicio": 143.6,
+       "bateria": 19.45,
+       "recarga": 0.0,
+       "salida": 158.6
+      },
+      {
+       "id": "D1",
+       "llegada": 183.9,
+       "inicio": 183.9,
+       "bateria": 14.19,
+       "recarga": 0.0,
+       "salida": 183.9
+      }
+     ]
+    },
+    {
+     "distancia": 125.53,
+     "carga": 85.0,
+     "paradas": [
+      {
+       "id": "M5",
+       "llegada": 33.0,
+       "inicio": 33.0,
+       "bateria": 33.12,
+       "recarga": 0.0,
+       "salida": 48.0
+      },
+      {
+       "id": "M8",
+       "llegada": 89.4,
+       "inicio": 89.4,
+       "bateria": 24.51,
+       "recarga": 0.0,
+       "salida": 104.4
+      },
+      {
+       "id": "M10",
+       "llegada": 134.0,
+       "inicio": 134.0,
+       "bateria": 18.32,
+       "recarga": 0.0,
+       "salida": 149.0
+      },
+      {
+       "id": "M7",
+       "llegada": 160.7,
+       "inicio": 160.7,
+       "bateria": 15.9,
+       "recarga": 0.0,
+       "salida": 175.7
+      },
+      {
+       "id": "D1",
+       "llegada": 210.6,
+       "inicio": 210.6,
+       "bateria": 8.62,
+       "recarga": 0.0,
+       "salida": 210.6
+      }
+     ]
+    }
+   ],
+   "coste": 176.47
+  },
+  {
+   "Q": 40,
+   "variante": "ELRP-TW",
+   "o_ub": 1,
+   "sitios": null,
+   "estado": "optimo",
+   "tiempo_s": 0.09,
+   "etiquetas": 1443,
+   "distancia": 324.98,
+   "cargadores": [],
+   "rutas": [
+    {
+     "distancia": 96.2,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M2",
+       "llegada": 29.8,
+       "inicio": 29.8,
+       "bateria": 33.8,
+       "recarga": 0.0,
+       "salida": 44.8
+      },
+      {
+       "id": "M9",
+       "llegada": 57.3,
+       "inicio": 57.3,
+       "bateria": 31.18,
+       "recarga": 0.0,
+       "salida": 72.3
+      },
+      {
+       "id": "M3",
+       "llegada": 90.9,
+       "inicio": 90.9,
+       "bateria": 27.31,
+       "recarga": 0.0,
+       "salida": 105.9
+      },
+      {
+       "id": "M11",
+       "llegada": 119.5,
+       "inicio": 180,
+       "bateria": 24.48,
+       "recarga": 0.0,
+       "salida": 195
+      },
+      {
+       "id": "D1",
+       "llegada": 235.9,
+       "inicio": 235.9,
+       "bateria": 15.95,
+       "recarga": 0.0,
+       "salida": 235.9
+      }
+     ]
+    },
+    {
+     "distancia": 103.25,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M4",
+       "llegada": 21.8,
+       "inicio": 21.8,
+       "bateria": 35.45,
+       "recarga": 0.0,
+       "salida": 36.8
+      },
+      {
+       "id": "M12",
+       "llegada": 56.7,
+       "inicio": 56.7,
+       "bateria": 31.31,
+       "recarga": 0.0,
+       "salida": 71.7
+      },
+      {
+       "id": "M1",
+       "llegada": 97.2,
+       "inicio": 97.2,
+       "bateria": 26.01,
+       "recarga": 0.0,
+       "salida": 112.2
+      },
+      {
+       "id": "M6",
+       "llegada": 143.6,
+       "inicio": 143.6,
+       "bateria": 19.45,
+       "recarga": 0.0,
+       "salida": 158.6
+      },
+      {
+       "id": "D1",
+       "llegada": 183.9,
+       "inicio": 183.9,
+       "bateria": 14.19,
+       "recarga": 0.0,
+       "salida": 183.9
+      }
+     ]
+    },
+    {
+     "distancia": 125.53,
+     "carga": 85.0,
+     "paradas": [
+      {
+       "id": "M5",
+       "llegada": 33.0,
+       "inicio": 33.0,
+       "bateria": 33.12,
+       "recarga": 0.0,
+       "salida": 48.0
+      },
+      {
+       "id": "M8",
+       "llegada": 89.4,
+       "inicio": 89.4,
+       "bateria": 24.51,
+       "recarga": 0.0,
+       "salida": 104.4
+      },
+      {
+       "id": "M10",
+       "llegada": 134.0,
+       "inicio": 134.0,
+       "bateria": 18.32,
+       "recarga": 0.0,
+       "salida": 149.0
+      },
+      {
+       "id": "M7",
+       "llegada": 160.7,
+       "inicio": 160.7,
+       "bateria": 15.9,
+       "recarga": 0.0,
+       "salida": 175.7
+      },
+      {
+       "id": "D1",
+       "llegada": 210.6,
+       "inicio": 210.6,
+       "bateria": 8.62,
+       "recarga": 0.0,
+       "salida": 210.6
+      }
+     ]
+    }
+   ],
+   "coste": 176.47
+  },
+  {
+   "Q": 40,
+   "variante": "ELRP-TW",
+   "o_ub": 2,
+   "sitios": null,
+   "estado": "optimo",
+   "tiempo_s": 0.12,
+   "etiquetas": 3124,
+   "distancia": 324.98,
+   "cargadores": [],
+   "rutas": [
+    {
+     "distancia": 96.2,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M2",
+       "llegada": 29.8,
+       "inicio": 29.8,
+       "bateria": 33.8,
+       "recarga": 0.0,
+       "salida": 44.8
+      },
+      {
+       "id": "M9",
+       "llegada": 57.3,
+       "inicio": 57.3,
+       "bateria": 31.18,
+       "recarga": 0.0,
+       "salida": 72.3
+      },
+      {
+       "id": "M3",
+       "llegada": 90.9,
+       "inicio": 90.9,
+       "bateria": 27.31,
+       "recarga": 0.0,
+       "salida": 105.9
+      },
+      {
+       "id": "M11",
+       "llegada": 119.5,
+       "inicio": 180,
+       "bateria": 24.48,
+       "recarga": 0.0,
+       "salida": 195
+      },
+      {
+       "id": "D1",
+       "llegada": 235.9,
+       "inicio": 235.9,
+       "bateria": 15.95,
+       "recarga": 0.0,
+       "salida": 235.9
+      }
+     ]
+    },
+    {
+     "distancia": 103.25,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M4",
+       "llegada": 21.8,
+       "inicio": 21.8,
+       "bateria": 35.45,
+       "recarga": 0.0,
+       "salida": 36.8
+      },
+      {
+       "id": "M12",
+       "llegada": 56.7,
+       "inicio": 56.7,
+       "bateria": 31.31,
+       "recarga": 0.0,
+       "salida": 71.7
+      },
+      {
+       "id": "M1",
+       "llegada": 97.2,
+       "inicio": 97.2,
+       "bateria": 26.01,
+       "recarga": 0.0,
+       "salida": 112.2
+      },
+      {
+       "id": "M6",
+       "llegada": 143.6,
+       "inicio": 143.6,
+       "bateria": 19.45,
+       "recarga": 0.0,
+       "salida": 158.6
+      },
+      {
+       "id": "D1",
+       "llegada": 183.9,
+       "inicio": 183.9,
+       "bateria": 14.19,
+       "recarga": 0.0,
+       "salida": 183.9
+      }
+     ]
+    },
+    {
+     "distancia": 125.53,
+     "carga": 85.0,
+     "paradas": [
+      {
+       "id": "M5",
+       "llegada": 33.0,
+       "inicio": 33.0,
+       "bateria": 33.12,
+       "recarga": 0.0,
+       "salida": 48.0
+      },
+      {
+       "id": "M8",
+       "llegada": 89.4,
+       "inicio": 89.4,
+       "bateria": 24.51,
+       "recarga": 0.0,
+       "salida": 104.4
+      },
+      {
+       "id": "M10",
+       "llegada": 134.0,
+       "inicio": 134.0,
+       "bateria": 18.32,
+       "recarga": 0.0,
+       "salida": 149.0
+      },
+      {
+       "id": "M7",
+       "llegada": 160.7,
+       "inicio": 160.7,
+       "bateria": 15.9,
+       "recarga": 0.0,
+       "salida": 175.7
+      },
+      {
+       "id": "D1",
+       "llegada": 210.6,
+       "inicio": 210.6,
+       "bateria": 8.62,
+       "recarga": 0.0,
+       "salida": 210.6
+      }
+     ]
+    }
+   ],
+   "coste": 176.47
+  },
+  {
+   "Q": 40,
+   "variante": "ELRP-TW",
+   "o_ub": 3,
+   "sitios": null,
+   "estado": "optimo",
+   "tiempo_s": 0.14,
+   "etiquetas": 3688,
+   "distancia": 324.98,
+   "cargadores": [],
+   "rutas": [
+    {
+     "distancia": 96.2,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M2",
+       "llegada": 29.8,
+       "inicio": 29.8,
+       "bateria": 33.8,
+       "recarga": 0.0,
+       "salida": 44.8
+      },
+      {
+       "id": "M9",
+       "llegada": 57.3,
+       "inicio": 57.3,
+       "bateria": 31.18,
+       "recarga": 0.0,
+       "salida": 72.3
+      },
+      {
+       "id": "M3",
+       "llegada": 90.9,
+       "inicio": 90.9,
+       "bateria": 27.31,
+       "recarga": 0.0,
+       "salida": 105.9
+      },
+      {
+       "id": "M11",
+       "llegada": 119.5,
+       "inicio": 180,
+       "bateria": 24.48,
+       "recarga": 0.0,
+       "salida": 195
+      },
+      {
+       "id": "D1",
+       "llegada": 235.9,
+       "inicio": 235.9,
+       "bateria": 15.95,
+       "recarga": 0.0,
+       "salida": 235.9
+      }
+     ]
+    },
+    {
+     "distancia": 103.25,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M4",
+       "llegada": 21.8,
+       "inicio": 21.8,
+       "bateria": 35.45,
+       "recarga": 0.0,
+       "salida": 36.8
+      },
+      {
+       "id": "M12",
+       "llegada": 56.7,
+       "inicio": 56.7,
+       "bateria": 31.31,
+       "recarga": 0.0,
+       "salida": 71.7
+      },
+      {
+       "id": "M1",
+       "llegada": 97.2,
+       "inicio": 97.2,
+       "bateria": 26.01,
+       "recarga": 0.0,
+       "salida": 112.2
+      },
+      {
+       "id": "M6",
+       "llegada": 143.6,
+       "inicio": 143.6,
+       "bateria": 19.45,
+       "recarga": 0.0,
+       "salida": 158.6
+      },
+      {
+       "id": "D1",
+       "llegada": 183.9,
+       "inicio": 183.9,
+       "bateria": 14.19,
+       "recarga": 0.0,
+       "salida": 183.9
+      }
+     ]
+    },
+    {
+     "distancia": 125.53,
+     "carga": 85.0,
+     "paradas": [
+      {
+       "id": "M5",
+       "llegada": 33.0,
+       "inicio": 33.0,
+       "bateria": 33.12,
+       "recarga": 0.0,
+       "salida": 48.0
+      },
+      {
+       "id": "M8",
+       "llegada": 89.4,
+       "inicio": 89.4,
+       "bateria": 24.51,
+       "recarga": 0.0,
+       "salida": 104.4
+      },
+      {
+       "id": "M10",
+       "llegada": 134.0,
+       "inicio": 134.0,
+       "bateria": 18.32,
+       "recarga": 0.0,
+       "salida": 149.0
+      },
+      {
+       "id": "M7",
+       "llegada": 160.7,
+       "inicio": 160.7,
+       "bateria": 15.9,
+       "recarga": 0.0,
+       "salida": 175.7
+      },
+      {
+       "id": "D1",
+       "llegada": 210.6,
+       "inicio": 210.6,
+       "bateria": 8.62,
+       "recarga": 0.0,
+       "salida": 210.6
+      }
+     ]
+    }
+   ],
+   "coste": 176.47
+  },
+  {
+   "Q": 40,
+   "variante": "ELRP-TWPR",
+   "o_ub": 0,
+   "sitios": null,
+   "estado": "optimo",
+   "tiempo_s": 0.08,
+   "etiquetas": 115,
+   "distancia": 324.98,
+   "cargadores": [],
+   "rutas": [
+    {
+     "distancia": 96.2,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M2",
+       "llegada": 29.8,
+       "inicio": 29.8,
+       "bateria": 33.8,
+       "recarga": 0.0,
+       "salida": 44.8
+      },
+      {
+       "id": "M9",
+       "llegada": 57.3,
+       "inicio": 57.3,
+       "bateria": 31.18,
+       "recarga": 0.0,
+       "salida": 72.3
+      },
+      {
+       "id": "M3",
+       "llegada": 90.9,
+       "inicio": 90.9,
+       "bateria": 27.31,
+       "recarga": 0.0,
+       "salida": 105.9
+      },
+      {
+       "id": "M11",
+       "llegada": 119.5,
+       "inicio": 180,
+       "bateria": 24.48,
+       "recarga": 0.0,
+       "salida": 195
+      },
+      {
+       "id": "D1",
+       "llegada": 235.9,
+       "inicio": 235.9,
+       "bateria": 15.95,
+       "recarga": 0.0,
+       "salida": 235.9
+      }
+     ]
+    },
+    {
+     "distancia": 103.25,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M4",
+       "llegada": 21.8,
+       "inicio": 21.8,
+       "bateria": 35.45,
+       "recarga": 0.0,
+       "salida": 36.8
+      },
+      {
+       "id": "M12",
+       "llegada": 56.7,
+       "inicio": 56.7,
+       "bateria": 31.31,
+       "recarga": 0.0,
+       "salida": 71.7
+      },
+      {
+       "id": "M1",
+       "llegada": 97.2,
+       "inicio": 97.2,
+       "bateria": 26.01,
+       "recarga": 0.0,
+       "salida": 112.2
+      },
+      {
+       "id": "M6",
+       "llegada": 143.6,
+       "inicio": 143.6,
+       "bateria": 19.45,
+       "recarga": 0.0,
+       "salida": 158.6
+      },
+      {
+       "id": "D1",
+       "llegada": 183.9,
+       "inicio": 183.9,
+       "bateria": 14.19,
+       "recarga": 0.0,
+       "salida": 183.9
+      }
+     ]
+    },
+    {
+     "distancia": 125.53,
+     "carga": 85.0,
+     "paradas": [
+      {
+       "id": "M5",
+       "llegada": 33.0,
+       "inicio": 33.0,
+       "bateria": 33.12,
+       "recarga": 0.0,
+       "salida": 48.0
+      },
+      {
+       "id": "M8",
+       "llegada": 89.4,
+       "inicio": 89.4,
+       "bateria": 24.51,
+       "recarga": 0.0,
+       "salida": 104.4
+      },
+      {
+       "id": "M10",
+       "llegada": 134.0,
+       "inicio": 134.0,
+       "bateria": 18.32,
+       "recarga": 0.0,
+       "salida": 149.0
+      },
+      {
+       "id": "M7",
+       "llegada": 160.7,
+       "inicio": 160.7,
+       "bateria": 15.9,
+       "recarga": 0.0,
+       "salida": 175.7
+      },
+      {
+       "id": "D1",
+       "llegada": 210.6,
+       "inicio": 210.6,
+       "bateria": 8.62,
+       "recarga": 0.0,
+       "salida": 210.6
+      }
+     ]
+    }
+   ],
+   "coste": 176.47
+  },
+  {
+   "Q": 40,
+   "variante": "ELRP-TWPR",
+   "o_ub": 1,
+   "sitios": null,
+   "estado": "optimo",
+   "tiempo_s": 0.1,
+   "etiquetas": 1439,
+   "distancia": 324.98,
+   "cargadores": [],
+   "rutas": [
+    {
+     "distancia": 96.2,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M2",
+       "llegada": 29.8,
+       "inicio": 29.8,
+       "bateria": 33.8,
+       "recarga": 0.0,
+       "salida": 44.8
+      },
+      {
+       "id": "M9",
+       "llegada": 57.3,
+       "inicio": 57.3,
+       "bateria": 31.18,
+       "recarga": 0.0,
+       "salida": 72.3
+      },
+      {
+       "id": "M3",
+       "llegada": 90.9,
+       "inicio": 90.9,
+       "bateria": 27.31,
+       "recarga": 0.0,
+       "salida": 105.9
+      },
+      {
+       "id": "M11",
+       "llegada": 119.5,
+       "inicio": 180,
+       "bateria": 24.48,
+       "recarga": 0.0,
+       "salida": 195
+      },
+      {
+       "id": "D1",
+       "llegada": 235.9,
+       "inicio": 235.9,
+       "bateria": 15.95,
+       "recarga": 0.0,
+       "salida": 235.9
+      }
+     ]
+    },
+    {
+     "distancia": 103.25,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M4",
+       "llegada": 21.8,
+       "inicio": 21.8,
+       "bateria": 35.45,
+       "recarga": 0.0,
+       "salida": 36.8
+      },
+      {
+       "id": "M12",
+       "llegada": 56.7,
+       "inicio": 56.7,
+       "bateria": 31.31,
+       "recarga": 0.0,
+       "salida": 71.7
+      },
+      {
+       "id": "M1",
+       "llegada": 97.2,
+       "inicio": 97.2,
+       "bateria": 26.01,
+       "recarga": 0.0,
+       "salida": 112.2
+      },
+      {
+       "id": "M6",
+       "llegada": 143.6,
+       "inicio": 143.6,
+       "bateria": 19.45,
+       "recarga": 0.0,
+       "salida": 158.6
+      },
+      {
+       "id": "D1",
+       "llegada": 183.9,
+       "inicio": 183.9,
+       "bateria": 14.19,
+       "recarga": 0.0,
+       "salida": 183.9
+      }
+     ]
+    },
+    {
+     "distancia": 125.53,
+     "carga": 85.0,
+     "paradas": [
+      {
+       "id": "M5",
+       "llegada": 33.0,
+       "inicio": 33.0,
+       "bateria": 33.12,
+       "recarga": 0.0,
+       "salida": 48.0
+      },
+      {
+       "id": "M8",
+       "llegada": 89.4,
+       "inicio": 89.4,
+       "bateria": 24.51,
+       "recarga": 0.0,
+       "salida": 104.4
+      },
+      {
+       "id": "M10",
+       "llegada": 134.0,
+       "inicio": 134.0,
+       "bateria": 18.32,
+       "recarga": 0.0,
+       "salida": 149.0
+      },
+      {
+       "id": "M7",
+       "llegada": 160.7,
+       "inicio": 160.7,
+       "bateria": 15.9,
+       "recarga": 0.0,
+       "salida": 175.7
+      },
+      {
+       "id": "D1",
+       "llegada": 210.6,
+       "inicio": 210.6,
+       "bateria": 8.62,
+       "recarga": 0.0,
+       "salida": 210.6
+      }
+     ]
+    }
+   ],
+   "coste": 176.47
+  },
+  {
+   "Q": 40,
+   "variante": "ELRP-TWPR",
+   "o_ub": 2,
+   "sitios": null,
+   "estado": "optimo",
+   "tiempo_s": 0.12,
+   "etiquetas": 3177,
+   "distancia": 324.98,
+   "cargadores": [],
+   "rutas": [
+    {
+     "distancia": 96.2,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M2",
+       "llegada": 29.8,
+       "inicio": 29.8,
+       "bateria": 33.8,
+       "recarga": 0.0,
+       "salida": 44.8
+      },
+      {
+       "id": "M9",
+       "llegada": 57.3,
+       "inicio": 57.3,
+       "bateria": 31.18,
+       "recarga": 0.0,
+       "salida": 72.3
+      },
+      {
+       "id": "M3",
+       "llegada": 90.9,
+       "inicio": 90.9,
+       "bateria": 27.31,
+       "recarga": 0.0,
+       "salida": 105.9
+      },
+      {
+       "id": "M11",
+       "llegada": 119.5,
+       "inicio": 180,
+       "bateria": 24.48,
+       "recarga": 0.0,
+       "salida": 195
+      },
+      {
+       "id": "D1",
+       "llegada": 235.9,
+       "inicio": 235.9,
+       "bateria": 15.95,
+       "recarga": 0.0,
+       "salida": 235.9
+      }
+     ]
+    },
+    {
+     "distancia": 103.25,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M4",
+       "llegada": 21.8,
+       "inicio": 21.8,
+       "bateria": 35.45,
+       "recarga": 0.0,
+       "salida": 36.8
+      },
+      {
+       "id": "M12",
+       "llegada": 56.7,
+       "inicio": 56.7,
+       "bateria": 31.31,
+       "recarga": 0.0,
+       "salida": 71.7
+      },
+      {
+       "id": "M1",
+       "llegada": 97.2,
+       "inicio": 97.2,
+       "bateria": 26.01,
+       "recarga": 0.0,
+       "salida": 112.2
+      },
+      {
+       "id": "M6",
+       "llegada": 143.6,
+       "inicio": 143.6,
+       "bateria": 19.45,
+       "recarga": 0.0,
+       "salida": 158.6
+      },
+      {
+       "id": "D1",
+       "llegada": 183.9,
+       "inicio": 183.9,
+       "bateria": 14.19,
+       "recarga": 0.0,
+       "salida": 183.9
+      }
+     ]
+    },
+    {
+     "distancia": 125.53,
+     "carga": 85.0,
+     "paradas": [
+      {
+       "id": "M5",
+       "llegada": 33.0,
+       "inicio": 33.0,
+       "bateria": 33.12,
+       "recarga": 0.0,
+       "salida": 48.0
+      },
+      {
+       "id": "M8",
+       "llegada": 89.4,
+       "inicio": 89.4,
+       "bateria": 24.51,
+       "recarga": 0.0,
+       "salida": 104.4
+      },
+      {
+       "id": "M10",
+       "llegada": 134.0,
+       "inicio": 134.0,
+       "bateria": 18.32,
+       "recarga": 0.0,
+       "salida": 149.0
+      },
+      {
+       "id": "M7",
+       "llegada": 160.7,
+       "inicio": 160.7,
+       "bateria": 15.9,
+       "recarga": 0.0,
+       "salida": 175.7
+      },
+      {
+       "id": "D1",
+       "llegada": 210.6,
+       "inicio": 210.6,
+       "bateria": 8.62,
+       "recarga": 0.0,
+       "salida": 210.6
+      }
+     ]
+    }
+   ],
+   "coste": 176.47
+  },
+  {
+   "Q": 40,
+   "variante": "ELRP-TWPR",
+   "o_ub": 3,
+   "sitios": null,
+   "estado": "optimo",
+   "tiempo_s": 0.14,
+   "etiquetas": 3772,
+   "distancia": 324.98,
+   "cargadores": [],
+   "rutas": [
+    {
+     "distancia": 96.2,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M2",
+       "llegada": 29.8,
+       "inicio": 29.8,
+       "bateria": 33.8,
+       "recarga": 0.0,
+       "salida": 44.8
+      },
+      {
+       "id": "M9",
+       "llegada": 57.3,
+       "inicio": 57.3,
+       "bateria": 31.18,
+       "recarga": 0.0,
+       "salida": 72.3
+      },
+      {
+       "id": "M3",
+       "llegada": 90.9,
+       "inicio": 90.9,
+       "bateria": 27.31,
+       "recarga": 0.0,
+       "salida": 105.9
+      },
+      {
+       "id": "M11",
+       "llegada": 119.5,
+       "inicio": 180,
+       "bateria": 24.48,
+       "recarga": 0.0,
+       "salida": 195
+      },
+      {
+       "id": "D1",
+       "llegada": 235.9,
+       "inicio": 235.9,
+       "bateria": 15.95,
+       "recarga": 0.0,
+       "salida": 235.9
+      }
+     ]
+    },
+    {
+     "distancia": 103.25,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M4",
+       "llegada": 21.8,
+       "inicio": 21.8,
+       "bateria": 35.45,
+       "recarga": 0.0,
+       "salida": 36.8
+      },
+      {
+       "id": "M12",
+       "llegada": 56.7,
+       "inicio": 56.7,
+       "bateria": 31.31,
+       "recarga": 0.0,
+       "salida": 71.7
+      },
+      {
+       "id": "M1",
+       "llegada": 97.2,
+       "inicio": 97.2,
+       "bateria": 26.01,
+       "recarga": 0.0,
+       "salida": 112.2
+      },
+      {
+       "id": "M6",
+       "llegada": 143.6,
+       "inicio": 143.6,
+       "bateria": 19.45,
+       "recarga": 0.0,
+       "salida": 158.6
+      },
+      {
+       "id": "D1",
+       "llegada": 183.9,
+       "inicio": 183.9,
+       "bateria": 14.19,
+       "recarga": 0.0,
+       "salida": 183.9
+      }
+     ]
+    },
+    {
+     "distancia": 125.53,
+     "carga": 85.0,
+     "paradas": [
+      {
+       "id": "M5",
+       "llegada": 33.0,
+       "inicio": 33.0,
+       "bateria": 33.12,
+       "recarga": 0.0,
+       "salida": 48.0
+      },
+      {
+       "id": "M8",
+       "llegada": 89.4,
+       "inicio": 89.4,
+       "bateria": 24.51,
+       "recarga": 0.0,
+       "salida": 104.4
+      },
+      {
+       "id": "M10",
+       "llegada": 134.0,
+       "inicio": 134.0,
+       "bateria": 18.32,
+       "recarga": 0.0,
+       "salida": 149.0
+      },
+      {
+       "id": "M7",
+       "llegada": 160.7,
+       "inicio": 160.7,
+       "bateria": 15.9,
+       "recarga": 0.0,
+       "salida": 175.7
+      },
+      {
+       "id": "D1",
+       "llegada": 210.6,
+       "inicio": 210.6,
+       "bateria": 8.62,
+       "recarga": 0.0,
+       "salida": 210.6
+      }
+     ]
+    }
+   ],
+   "coste": 176.47
+  },
+  {
+   "Q": 40,
+   "variante": "ELRP-TWPR",
+   "o_ub": 4,
+   "sitios": null,
+   "estado": "optimo",
+   "tiempo_s": 0.14,
+   "etiquetas": 3818,
+   "distancia": 324.98,
+   "cargadores": [],
+   "rutas": [
+    {
+     "distancia": 96.2,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M2",
+       "llegada": 29.8,
+       "inicio": 29.8,
+       "bateria": 33.8,
+       "recarga": 0.0,
+       "salida": 44.8
+      },
+      {
+       "id": "M9",
+       "llegada": 57.3,
+       "inicio": 57.3,
+       "bateria": 31.18,
+       "recarga": 0.0,
+       "salida": 72.3
+      },
+      {
+       "id": "M3",
+       "llegada": 90.9,
+       "inicio": 90.9,
+       "bateria": 27.31,
+       "recarga": 0.0,
+       "salida": 105.9
+      },
+      {
+       "id": "M11",
+       "llegada": 119.5,
+       "inicio": 180,
+       "bateria": 24.48,
+       "recarga": 0.0,
+       "salida": 195
+      },
+      {
+       "id": "D1",
+       "llegada": 235.9,
+       "inicio": 235.9,
+       "bateria": 15.95,
+       "recarga": 0.0,
+       "salida": 235.9
+      }
+     ]
+    },
+    {
+     "distancia": 103.25,
+     "carga": 100.0,
+     "paradas": [
+      {
+       "id": "M4",
+       "llegada": 21.8,
+       "inicio": 21.8,
+       "bateria": 35.45,
+       "recarga": 0.0,
+       "salida": 36.8
+      },
+      {
+       "id": "M12",
+       "llegada": 56.7,
+       "inicio": 56.7,
+       "bateria": 31.31,
+       "recarga": 0.0,
+       "salida": 71.7
+      },
+      {
+       "id": "M1",
+       "llegada": 97.2,
+       "inicio": 97.2,
+       "bateria": 26.01,
+       "recarga": 0.0,
+       "salida": 112.2
+      },
+      {
+       "id": "M6",
+       "llegada": 143.6,
+       "inicio": 143.6,
+       "bateria": 19.45,
+       "recarga": 0.0,
+       "salida": 158.6
+      },
+      {
+       "id": "D1",
+       "llegada": 183.9,
+       "inicio": 183.9,
+       "bateria": 14.19,
+       "recarga": 0.0,
+       "salida": 183.9
+      }
+     ]
+    },
+    {
+     "distancia": 125.53,
+     "carga": 85.0,
+     "paradas": [
+      {
+       "id": "M5",
+       "llegada": 33.0,
+       "inicio": 33.0,
+       "bateria": 33.12,
+       "recarga": 0.0,
+       "salida": 48.0
+      },
+      {
+       "id": "M8",
+       "llegada": 89.4,
+       "inicio": 89.4,
+       "bateria": 24.51,
+       "recarga": 0.0,
+       "salida": 104.4
+      },
+      {
+       "id": "M10",
+       "llegada": 134.0,
+       "inicio": 134.0,
+       "bateria": 18.32,
+       "recarga": 0.0,
+       "salida": 149.0
+      },
+      {
+       "id": "M7",
+       "llegada": 160.7,
+       "inicio": 160.7,
+       "bateria": 15.9,
+       "recarga": 0.0,
+       "salida": 175.7
+      },
+      {
+       "id": "D1",
+       "llegada": 210.6,
+       "inicio": 210.6,
+       "bateria": 8.62,
+       "recarga": 0.0,
+       "salida": 210.6
+      }
+     ]
+    }
+   ],
+   "coste": 176.47
+  }
+ ]
+}

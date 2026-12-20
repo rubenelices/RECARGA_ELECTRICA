@@ -1,0 +1,382 @@
+% ======================================================================
+\chapter{Resultados y discusión}\label{sec:resultados}
+% ======================================================================
+
+Los experimentos del artículo miden el efecto de la formulación reforzada, lo que aportan la localización y la recarga parcial, y el impacto de la función objetivo. Los explicamos en ese orden. Después presentamos nuestra propia implementación, validada con las instancias originales y aplicada a un ejemplo pequeño y a un caso con doce municipios de Madrid, y terminamos con una discusión crítica.
+
+% ----------------------------------------------------------------------
+\section{Diseño experimental del artículo}
+
+Los autores usan las instancias de \citet{SchneiderStengerGoeke2014}, que adaptan las de \citet{Solomon1987} a flotas eléctricas añadiendo estaciones de recarga. Como el modelo es costoso de resolver incluso en tamaños pequeños, se limitan a las de 5, 10 y 15 clientes, 36 instancias en total, y consideran que cualquier vértice puede tener un cargador. Implementan los modelos con Gurobi 6.0.5 desde Python, con un límite de 7200 segundos por instancia. Las soluciones que agotan ese límite no tienen garantía de ser óptimas, y para ellas se informa del \textit{gap} entre la mejor solución y la mejor cota inferior.
+
+Para que las comparaciones entre variantes sean justas, en los modelos con localización el número máximo de estaciones $O^{UB}$ se fija en el número de estaciones de la instancia EVRP correspondiente, con una de ellas en el depósito, y el número máximo de vehículos en el que obtuvieron \citet{SchneiderStengerGoeke2014} \citep[apartado 5.2]{SchifferWalther2017}. El texto no dice si el depósito entra en esa cuenta, pero sus figuras~2 a~5 (rc105-5) y las instancias originales confirman que sí: con ese criterio reproducimos sus resultados (apartado~\ref{sec:validacion}). Además, cada modelo con localización arranca desde la solución de su versión sin localización.
+
+% ----------------------------------------------------------------------
+\section{Efecto de la formulación reforzada}
+
+La tabla~\ref{tab:reforzada-res} reproduce los resultados de la formulación reforzada. Para cada objetivo y cada tamaño de instancia, recoge cuánto mejora el tiempo medio de cálculo y el \textit{gap} medio respecto a la formulación básica, y cuántas instancias se resuelven hasta el óptimo con cada una.
+
+{\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{xltabular}{\textwidth}{@{}L{0.09\textwidth} *{15}{>{\centering\arraybackslash}X}@{}}
+\caption[Efecto de la formulación reforzada]{Efecto de la formulación reforzada sobre el ELRP-TWPR \citep[tabla 6]{SchifferWalther2017}. $\Delta t$ y $\Delta g$: mejora, en \%, del tiempo medio y del \textit{gap} medio; $\mathrm{opt}^w$ y $\mathrm{opt}^s$: instancias (de 12) resueltas hasta el óptimo con la formulación básica y con la reforzada.}\label{tab:reforzada-res}\\
+\toprule
+ & \multicolumn{3}{c}{Obj. (1)} & \multicolumn{3}{c}{Obj. (2)} & \multicolumn{3}{c}{Obj. (3)} & \multicolumn{3}{c}{Obj. (4)} & \multicolumn{3}{c}{Obj. (5)} \\
+ \cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(lr){8-10}\cmidrule(lr){11-13}\cmidrule(lr){14-16}
+Clientes & 5 & 10 & 15 & 5 & 10 & 15 & 5 & 10 & 15 & 5 & 10 & 15 & 5 & 10 & 15 \\
+\midrule
+\endfirsthead
+\bottomrule
+\endlastfoot
+$\Delta t$ & $-99{,}9$ & $-70{,}3$ & $-13{,}0$ & $-78{,}1$ & $-32{,}4$ & $0{,}0$ & $-99{,}0$ & $-67{,}2$ & $-16{,}5$ & $-89{,}5$ & $-40{,}3$ & $0{,}0$ & $-74{,}8$ & $-15{,}0$ & $0{,}0$ \\
+$\Delta g$ & $-62{,}9$ & $-59{,}1$ & $-72{,}2$ & $-91{,}7$ & $-69{,}4$ & $-55{,}4$ & $-66{,}7$ & $-56{,}9$ & $-48{,}1$ & $-63{,}9$ & $-53{,}3$ & $-36{,}4$ & $-47{,}8$ & $-43{,}9$ & $-58{,}2$ \\
+$\mathrm{opt}^w$ & 0 & 0 & 0 & 0 & 0 & 0 & 1 & 0 & 0 & 1 & 0 & 0 & 0 & 0 & 0 \\
+$\mathrm{opt}^s$ & 12 & 9 & 2 & 10 & 4 & 0 & 12 & 9 & 1 & 11 & 6 & 0 & 9 & 2 & 0 \\
+\end{xltabular}
+}
+
+La formulación reforzada mejora todos los indicadores. Con la básica casi ninguna instancia se resuelve hasta el óptimo, ni siquiera las de cinco clientes, y con la reforzada se resuelven todas las de cinco clientes con los objetivos (1) y (3). El \textit{gap} baja entre un 36~\% y un 92~\% en todos los casos. Aun así, con 15 clientes la mejora de tiempo desaparece porque casi todas las instancias agotan las dos horas, y solo se resuelven hasta el óptimo tres de las sesenta combinaciones de instancia y objetivo. Los propios autores concluyen que para tamaños mayores hacen falta métodos heurísticos.
+
+
+% ----------------------------------------------------------------------
+\section{Recarga parcial y localización}\label{sec:parcial-loc}
+
+El segundo bloque compara las cuatro variantes de la tabla~\ref{tab:variantes} minimizando la distancia. Los autores lo explican primero con una instancia de cinco clientes, la rc105-5. Con estaciones fijas y recarga completa, una de las rutas no puede atender a un cliente a tiempo porque pierde demasiado en la carga. Si se permite la recarga parcial, el vehículo carga solo lo necesario, llega dentro de la ventana y la distancia baja. Si además el modelo puede decidir dónde poner los cargadores, los traslada a clientes por los que ya pasan las rutas, de modo que la carga coincide con el servicio y hay menos desvíos.
+
+En el conjunto de las 36 instancias:
+\begin{itemize}[leftmargin=1.4em,itemsep=0.15em,topsep=0.2em]
+\item La recarga parcial mejora la distancia en 7 de las 36 instancias sin localización (EVRP-TWPR frente a EVRP-TW) y en 8 de las 36 con localización (ELRP-TWPR frente a ELRP-TW). Como c101-10, c103-15 y rc105-5 están en los dos grupos, son 12 instancias distintas. Los autores advierten que en 4 de las 8 la mejora es pequeña \citep[p.~1006]{SchifferWalther2017}. Además, de esas 8 solo en r105-5 y rc105-5 están demostrados los dos óptimos; en las otras seis al menos una de las dos soluciones agotó las dos horas, así que parte de la diferencia puede deberse al solucionador y no al modelo.
+\item El ELRP-TWPR mejora la distancia del EVRP-TW y del EVRP-TWPR en las 36 instancias, y en r105-15 usa además un vehículo menos. El artículo dice lo mismo del ELRP-TW, pero en c103-15 su solución (363,97, sin óptimo demostrado) es peor que la del EVRP-TWPR (348,46) \citep[tabla~7]{SchifferWalther2017}.
+\item Según los autores, la mejora de la localización se debe sobre todo a que amplía las opciones de carga a los clientes, donde se puede cargar mientras se reparte.
+\end{itemize}
+
+La conclusión del artículo es que decidir dónde cargar aporta mucho más que la recarga parcial. Sus datos lo apoyan en 34 de las 36 instancias; en c103-15 y rc105-5, la recarga parcial ahorra más que la localización que se añade después. Los autores advierten además de que la recarga parcial podría pesar más en instancias más grandes o con más ventanas ajustadas.
+
+Para ver el tamaño de estos efectos hemos resumido la tabla~7 del artículo (tabla~\ref{tab:resumen-t7}). Con óptimos demostrados, elegir dónde cargar ahorra un 2--3~\% de distancia en una instancia típica. La media sube con el tamaño, del 2,2~\% con 5 clientes al 4,7~\% con 15, pero con 15 clientes solo 3 de los 12 pares tienen los dos óptimos demostrados y el ahorro máximo, un 16,8~\% en rc204-15, corresponde a soluciones que agotaron el tiempo. No hay diferencias claras entre las familias c, r y rc. La recarga parcial sin localización no mejora la mediana en ningún grupo, y entre las 31 instancias con los dos óptimos demostrados su mejora media es del 0,17~\%.
+
+\begin{table}[!htb]
+\centering\small
+\caption[Ahorro de distancia en la tabla 7 del artículo]{Ahorro de distancia (\%) en la tabla~7 del artículo: media, mediana y máximo por grupo. Localización: ELRP-TWPR frente a EVRP-TWPR. Recarga parcial: EVRP-TWPR frente a EVRP-TW. «Ambos óptimos»: los dos modelos comparados terminan con el óptimo demostrado. Elaborada por el autor a partir de \citet[tabla~7]{SchifferWalther2017}.}\label{tab:resumen-t7}
+\begin{tabular}{@{}lcccccccc@{}}
+\toprule
+ & \multicolumn{4}{c}{\textbf{Localización}} & \multicolumn{4}{c}{\textbf{Recarga parcial}} \\
+\cmidrule(lr){2-5}\cmidrule(l){6-9}
+\textbf{Grupo} & $n$ & Media & Mediana & Máx. & $n$ & Media & Mediana & Máx. \\
+\midrule
+Todas & 36 & 3,37 & 2,70 & 16,76 & 36 & 0,50 & 0,00 & 9,32 \\
+Ambos óptimos & 24 & 2,63 & 2,48 & 7,06 & 31 & 0,17 & 0,00 & 3,12 \\
+5 clientes & 12 & 2,15 & 2,22 & 4,83 & 12 & 0,29 & 0,00 & 3,12 \\
+10 clientes & 12 & 3,28 & 3,26 & 7,11 & 12 & 0,15 & 0,00 & 1,40 \\
+15 clientes & 12 & 4,67 & 2,80 & 16,76 & 12 & 1,06 & 0,00 & 9,32 \\
+Familia c & 12 & 3,49 & 3,00 & 7,11 & 12 & 0,93 & 0,00 & 9,32 \\
+Familia r & 12 & 2,99 & 2,03 & 8,48 & 12 & 0,06 & 0,00 & 0,45 \\
+Familia rc & 12 & 3,62 & 2,76 & 16,76 & 12 & 0,52 & 0,00 & 3,12 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+La columna st. de la tabla~7 (estaciones distintas) es mayor en los modelos con localización en 27 de las 36 instancias, y nunca menor, lo que sugeriría que parte de la mejora viene de cargar en más sitios. Pero las instancias originales (apartado~\ref{sec:validacion}) muestran que en esos modelos st. coincide en los 72 casos con el número de estaciones de la instancia, depósito incluido, es decir, con $O^{UB}$: mide el presupuesto de cargadores, mientras que en los de estaciones fijas cuenta las que visitan las rutas. La columna no permite, por tanto, esa conclusión. En nuestras soluciones de 5 clientes, el ELRP-TWPR carga en más sitios que el EVRP-TWPR en 4 instancias, en los mismos en 7 y en menos en 1, aunque hay soluciones empatadas.
+
+% ----------------------------------------------------------------------
+\section{Impacto de la función objetivo}
+
+El tercer bloque resuelve el modelo con los objetivos (2) a (5). Al minimizar el número de vehículos no se consigue reducirlo en ninguna instancia respecto a la solución que minimiza la distancia. Al minimizar el número de estaciones, en cambio, se reducen en 32 de las 36 instancias, pero la distancia aumenta en todas ellas, y en una se necesita además un vehículo más. Con la combinación (4), al dar más peso a las estaciones ($\beta$ alto) se instalan menos cargadores a cambio de más vehículos y más distancia; con $\beta\in\{0{,}25;\,0{,}5\}$ el aumento de distancia es menor que con $\beta=0{,}75$.
+
+Por último, los autores calculan el coste diario de cada solución con los costes del objetivo (5). Tomando como referencia la solución de coste mínimo, las soluciones de los otros objetivos llegan a costar hasta un 70~\% más en algunas instancias, aunque la mediana de ese sobrecoste es baja. Concluyen que la red óptima depende de cuánto cuestan vehículos, estaciones y kilómetros, y recomiendan el objetivo de coste para cualquier caso concreto.
+
+% ----------------------------------------------------------------------
+\section{Validación con las instancias del artículo}\label{sec:validacion}
+
+Para comprobar que nuestra implementación es la del artículo, resolvemos las instancias de \citet{SchneiderStengerGoeke2014}, descargadas del repositorio que publicó uno de sus autores \citep{Goeke2019Instancias}, con el diseño del apartado 5.2 del artículo: $O^{UB}$ igual al número de estaciones de la instancia contando la del depósito, que es obligatoria en los modelos con localización; $N^{UB}$ igual a los vehículos de la tabla~7; distancias euclídeas sin redondear y objetivo (1).
+
+Con el modelo compacto, la formulación reforzada y dos copias de cada punto de carga, las 12 instancias de 5 clientes reproducen en las cuatro variantes los 48 valores de la tabla~7, todos con el óptimo demostrado; en rc105-5 obtenemos 241,30, 233,77, 228,95 y 227,18.
+
+Con 10 clientes el modelo compacto ya es lento, así que usamos la enumeración de rutas del apartado~\ref{sec:madrid}. No resolvemos así el ELRP-TW, porque (54) obliga a llenar la batería al vehículo que reparte a un cliente con cargador y la enumeración no lo impone. La enumeración no limita las visitas a un mismo cargador ni exige una carga mínima, así que su óptimo es una cota inferior del modelo del artículo; además, cada solución se fija en el modelo compacto y pasa el verificador.
+
+La tabla~\ref{tab:validacion} recoge el resultado. Los 24 valores con estaciones fijas coinciden con el artículo, y en el ELRP-TWPR coinciden todos salvo uno. En r103-10, c202-10 y rc201-10, donde el artículo agotó las dos horas con \textit{gaps} del 9,6, el 13,1 y el 21,9~\%, demostramos que sus soluciones eran óptimas.
+
+Con 15 clientes resolvimos además 15 casos con estaciones fijas de ocho instancias: todos coinciden, y en c103-15, r102-15, rc103-15 y rc108-15 demostramos óptimas las soluciones que el artículo dejó con \textit{gap}.
+
+La excepción es rc102-10. La enumeración encuentra 388,01, frente a los 407,20 que el artículo da como óptimos. La diferencia está en una de sus rutas. El vehículo llega a C44 en el minuto 35,3, antes de que abra su ventana (36). Carga en la copia de C44 mientras espera, sigue cargando durante el servicio y llega a C45 en el minuto 82,9, justo antes de que cierre (83). Si solo cargase durante el servicio, llegaría en el 83,5.
+
+La ruta cumple (6)--(24) y pasa el verificador, pero usa el arco de la copia de C44 a C44, que (29) elimina. El valor del artículo es, por tanto, óptimo para la formulación reforzada, pero no para (6)--(24).
+
+\input{secciones/tabla_validacion}
+
+% ----------------------------------------------------------------------
+\section{Reproducción en un ejemplo propio}\label{sec:ejemplo}
+
+Para comprobar que entendemos el modelo, lo hemos programado tal como aparece en el artículo, con las restricciones (6) a (24), y lo resolvemos con el solucionador libre HiGHS \citep{HuangfuHall2018} desde Python. También hemos escrito un verificador independiente, que reconstruye cada ruta siguiendo los arcos y simula la hora, la batería y la mercancía sin usar los valores del solucionador. Todas las soluciones que presentamos lo han superado. El código se adjunta como archivo aparte.
+
+La instancia es inventada y no procede del artículo. Tiene un depósito en $(0,0)$, cinco clientes y dos estaciones candidatas, con coordenadas en kilómetros (tabla~\ref{tab:instancia}). Las furgonetas tienen una batería de $Q=20$ kWh, consumen $o=0{,}25$ kWh/km, así que su autonomía es de 80 km, llevan hasta $F=100$ cajas y circulan a 40 km/h. Los cargadores son de 40 kW ($r=1{,}5$ min/kWh), la jornada va del minuto 0 al 480, cada servicio dura 10 minutos y hay $N^{UB}=2$ vehículos. Las demandas suman 150 cajas, de modo que hacen falta al menos dos vehículos, y con dos no se puede repartir sin cargar por el camino.
+
+\begin{table}[!htb]
+\centering\small
+\caption[Datos del ejemplo]{Datos del ejemplo. Elaborada por el autor.}\label{tab:instancia}
+\begin{tabular}{@{}lccccccc@{}}
+\toprule
+ & \textbf{C1} & \textbf{C2} & \textbf{C3} & \textbf{C4} & \textbf{C5} & \textbf{E1} & \textbf{E2} \\
+\midrule
+Coordenadas (km) & (22, 4) & (30, 20) & (14, 30) & ($-16$, 26) & ($-28$, 6) & (36, 34) & ($-30$, 30) \\
+Demanda (cajas) & 30 & 25 & 30 & 35 & 30 & & \\
+Ventana (min) & [0, 480] & [0, 480] & [0, 100] & [0, 480] & [0, 195] & & \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Las cuatro variantes}
+
+La tabla~\ref{tab:variantes-ej} y la figura~\ref{fig:rutas} recogen la solución óptima de cada variante con el objetivo (1) y un máximo de dos estaciones. Todas se resuelven hasta el óptimo en menos de dos segundos.
+
+\begin{table}[!htb]
+\centering\small
+\caption[Solución óptima de cada variante en el ejemplo]{Solución óptima de cada variante en el ejemplo. Elaborada por el autor.}\label{tab:variantes-ej}
+\begin{tabularx}{\textwidth}{@{}L{0.25\textwidth} L{0.3\textwidth} Y r@{}}
+\toprule
+\textbf{Modelo} & \textbf{Rutas} & \textbf{Dónde se carga} & \textbf{Distancia} \\
+\midrule
+EVRP-TW (fijas, completa) & D-C3-E1-C2-C1-D, D-C5-E2-C4-D & E1 y E2, carga completa & 208,76 km \\
+EVRP-TWPR (fijas, parcial) & D-C2-C1-D, D-C3-C4-E2-C5-D & E2 (13,18 kWh) & 206,96 km \\
+ELRP-TW (elige, completa) & D-C3-C2-C1-D, D-C5-C4-D & C2 y C4, carga completa & 174,71 km \\
+ELRP-TWPR (modelo completo) & D-C3-C2-C1-D, D-C5-C4-D & C1 (5,59 kWh) y C5 (6,30 kWh) & 174,71 km \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{figure}[!htb]
+\centering
+\includegraphics[width=0.74\textwidth]{figuras/ejemplo_informe2_rutas.png}
+\caption[Rutas óptimas del ejemplo]{Rutas óptimas del ejemplo con estaciones fijas y recarga completa (izquierda) y con el modelo completo (derecha). Los triángulos son las estaciones candidatas; un borde verde marca un cliente con cargador. Figura elaborada por el autor.}
+\label{fig:rutas}
+\end{figure}
+
+El ejemplo se comporta como las instancias del artículo. La recarga parcial solo importa cuando una ventana va justa. Con estaciones fijas, el segundo vehículo hace D-C3-C4-E2-C5-D, llega a E2 casi sin batería, carga solo los 13,18 kWh que necesita y llega a C5 en el minuto 193, dos minutos antes de que cierre su ventana. Si tuviera que llenar la batería, tardaría 9,5 minutos más y llegaría hacia el minuto 202. Con recarga completa hay que reorganizar las rutas, que salen 1,8 km más largas.
+
+Decidir dónde cargar aporta mucho más: la distancia baja de 206,96 a 174,71 km, un 15,6~\% menos. El modelo instala los cargadores en C1 y C5, dos clientes por los que ya pasan las rutas, y carga 5,59 kWh en C1 (8,4 minutos) y 6,30 kWh en C5 (9,5 minutos). Las dos cargas duran menos que los 10 minutos del servicio, así que la parada dura $\max\{s_i,\,r\,w_i\}=10$ minutos y la recarga no añade ni un minuto a la ruta. Con los cargadores en clientes, la recarga completa da la misma distancia, porque llenar la batería alarga algunas paradas pero ninguna ventana se incumple.
+
+Con este ejemplo no se puede separar cuánto del ahorro se debe a elegir la ubicación y cuánto a cargar en clientes. Hay dos estaciones candidatas y $O^{UB}=2$, así que el modelo con localización restringido a E1 y E2 coincide por construcción con el de estaciones fijas (da los mismos 206,96 km). Toda la mejora a igual número de cargadores procede de añadir los clientes como candidatos.
+
+\subsection{Número de estaciones, objetivos y tecnología}
+
+Con el objetivo (1) y un solo cargador, el mejor sitio es C4 (191,64 km); sin ninguno no hay solución, y un tercero no mejora los 174,71 km de dos.
+
+La tabla~\ref{tab:objetivos-ej} compara los objetivos dejando libre el número de estaciones, con todos los puntos como candidatos y hasta tres vehículos. El coste diario está calculado con los costes del artículo.
+
+\begin{table}[!htb]
+\centering\small
+\caption[Solución óptima con cada objetivo en el ejemplo]{Solución óptima con cada objetivo en el ejemplo. Elaborada por el autor.}\label{tab:objetivos-ej}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+\textbf{Objetivo} & \textbf{Vehículos} & \textbf{Distancia} & \textbf{Estaciones} & \textbf{Coste diario} \\
+\midrule
+(1) Distancia & 2 & 174,71 km & 7 (todas) & 132,81 € \\
+(2) Vehículos & 2 & 287,62 km & 7 (todas) & 138,54 € \\
+(3) Estaciones & 3 & 232,58 km & 1 (C1) & 174,25 € \\
+(5) Coste total & 2 & 191,64 km & 1 (C4) & 118,85 € \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+El objetivo (1) instala los siete cargadores porque no le cuestan nada, y el (2) acepta rutas de casi 288 km porque solo cuenta vehículos. El (3) se queda con un único cargador a cambio de un tercer vehículo, la opción más cara. El de coste usa dos vehículos y un cargador, y coincide con la solución de (1) con un máximo de una estación.
+
+Por último, repetimos el cálculo para 200 combinaciones de tecnología: cinco baterías (de 60 a 120 km de autonomía), cuatro potencias de cargador (de 22 a 150 kW), las cuatro variantes y de cero a tres estaciones, con un límite de 60 segundos por resolución. De ellas, 160 se resuelven hasta el óptimo, 24 no tienen solución y en 16 no se encuentra ninguna en el tiempo límite. La tabla~\ref{tab:tecnologia} recoge las más ilustrativas.
+
+\begin{table}[!htb]
+\centering\small
+\caption[Distancia óptima según la autonomía y la potencia]{Distancia óptima (km) según la autonomía y la potencia del cargador, con un máximo de dos estaciones. Elaborada por el autor.}\label{tab:tecnologia}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+ & \textbf{EVRP-TW} & \textbf{EVRP-TWPR} & \textbf{ELRP-TW} & \textbf{ELRP-TWPR} \\
+\midrule
+\multicolumn{5}{@{}l}{\textit{Autonomía, con cargadores de 40 kW}} \\
+60 y 70 km & 208,76 & 208,76 & 174,71 & 174,71 \\
+80 km & 208,76 & 206,96 & 174,71 & 174,71 \\
+100 y 120 km & 174,71 & 174,71 & 174,71 & 174,71 \\
+\midrule
+\multicolumn{5}{@{}l}{\textit{Potencia del cargador, con 80 km de autonomía}} \\
+22 kW & 208,76 & 208,76 & 174,71 & 174,71 \\
+40 y 50 kW & 208,76 & 206,96 & 174,71 & 174,71 \\
+150 kW & 206,96 & 206,96 & 174,71 & 174,71 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+La recarga parcial solo aporta en una franja estrecha, con 80 km de autonomía y cargadores de 40 o 50 kW. Con menos autonomía o cargadores más lentos, las rutas con estaciones fijas no pueden aprovecharla. Con cargadores de 150 kW, la recarga completa ya alcanza la misma distancia. Desde 100 km de autonomía las rutas óptimas no necesitan cargar y la localización deja de tener valor.
+
+% ----------------------------------------------------------------------
+\section{Un caso más realista: doce municipios de Madrid}\label{sec:madrid}
+
+El ejemplo anterior sirve para seguir el modelo paso a paso, pero tiene cinco clientes colocados a mano y un 15,6~\% de ahorro que podría deberse a esa colocación. Para comprobarlo planteamos un caso mayor sobre un mapa real. Una empresa con depósito en Coslada reparte en doce municipios de la Comunidad de Madrid y tiene tres estaciones posibles, una en cada corredor de salida: Las Rozas (A-6), San Sebastián de los Reyes (A-1) y Pinto (A-4).
+
+Las coordenadas de los municipios son las de OpenStreetMap. La empresa, las demandas y los horarios son supuestos nuestros (tabla~\ref{tab:madrid-datos}). Medimos las distancias en línea recta y las aumentamos un 25~\% para aproximar el rodeo de las carreteras. La velocidad media es de 50 km/h, cada entrega dura 15 minutos, la jornada va de 8:00 a 16:00 y los cargadores son de 40 kW. Las furgonetas llevan hasta 100 cajas y consumen 0,25 kWh/km. Las demandas suman 285 cajas, así que hacen falta tres vehículos. Como la batería es el dato que más pesa, la variamos de 17,5 a 40 kWh, es decir, de 70 a 160 km de autonomía.
+
+\begin{table}[!htb]
+\centering\small
+\caption[Clientes del caso de Madrid]{Clientes del caso de Madrid: demanda en cajas y horario de entrega. Los que no tienen horario se pueden visitar durante toda la jornada. Elaborada por el autor.}\label{tab:madrid-datos}
+\begin{tabular}{@{}lcc@{\hspace{2.2em}}lcc@{}}
+\toprule
+\textbf{Cliente} & \textbf{Cajas} & \textbf{Horario} & \textbf{Cliente} & \textbf{Cajas} & \textbf{Horario} \\
+\midrule
+Alcalá de Henares & 30 & & Tres Cantos & 20 & \\
+Getafe & 25 & & Collado Villalba & 25 & 9:00 a 13:00 \\
+Móstoles & 30 & hasta 11:30 & Parla & 25 & \\
+Alcobendas & 25 & & Colmenar Viejo & 20 & \\
+Pozuelo de Alarcón & 20 & hasta 12:00 & Boadilla del Monte & 20 & desde 11:00 \\
+Arganda del Rey & 30 & desde 10:00 & Algete & 15 & hasta 10:30 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Cómo lo resolvemos}\label{sec:metodo}
+
+Medimos primero el modelo compacto con 100 km de autonomía, dos cargadores como mucho y los primeros clientes de la tabla, con cada resolución lanzada sola en el mismo equipo y un límite de 15 minutos.
+
+Con (6)--(24) y solo la cota de vehículos (31), HiGHS tarda 1,3 segundos con seis clientes, 7,9 con ocho y 26 con diez; con los doce agota el límite con la mejor solución ya encontrada, pero con un \textit{gap} del 5,3~\%. Con la formulación reforzada completa, (25)--(32), los tiempos bajan a 0,6, 4,4 y 10,6 segundos, y los doce clientes se resuelven hasta el óptimo en 233 segundos. La formulación reforzada basta, por tanto, para un día, pero no para recorrer muchas combinaciones de autonomía, cargadores y días.
+
+Por eso usamos un segundo método exacto, la descomposición por rutas en la que se apoyan los algoritmos de \citet{DesaulniersEtAl2016}. Primero enumeramos las rutas que respetan capacidad, horarios y batería con un algoritmo de etiquetas, y de cada grupo de clientes y cada conjunto de cargadores guardamos la más corta. Después elegimos la mejor combinación con un modelo de partición de conjuntos. Si $\Omega$ es el conjunto de rutas, $d_\rho$ la longitud de la ruta $\rho$, $S_\rho$ los puntos donde carga y $z_\rho$ vale 1 cuando se hace:
+\begin{align*}
+\min\ & \sum_{\rho\in\Omega} d_\rho z_\rho \\
+\text{sujeto a}\ & \sum_{\rho\ni i} z_\rho = 1 \quad \forall i\in\Cc, \qquad \sum_{\rho\in\Omega} z_\rho \le N^{UB}, \\
+& z_\rho \le y_s \quad \forall \rho,\, s\in S_\rho, \qquad \sum_{s} y_s \le O^{UB}.
+\end{align*}
+La recarga parcial y los horarios quedan dentro de las rutas, y el modelo final solo decide cuáles se hacen y qué cargadores se instalan.
+
+Con este método los doce clientes se resuelven en 0,12 segundos, y ningún caso de la tabla~\ref{tab:madrid} pasa de seis. Con seis, ocho, diez y doce clientes los dos métodos dan el mismo óptimo. Además, fijamos en el modelo compacto las soluciones de la tabla~\ref{tab:madrid}: todas cumplen las restricciones (6) a (24), dan la misma distancia y pasan el verificador.
+
+\subsection{Por qué la enumeración es exacta}
+
+Cada etiqueta representa una ruta parcial. Guarda los clientes servidos, el último vértice, los cargadores usados, la distancia y tres números:
+\begin{itemize}[leftmargin=1.4em,itemsep=0.15em,topsep=0.2em]
+\item la hora de salida más temprana, $h$;
+\item la batería con la que se sale a esa hora, $b$;
+\item el tope de batería, $t$, que se alcanzaría retrasando la salida para cargar más en el último cargador sin incumplir ninguna ventana posterior.
+\end{itemize}
+Como todos los cargadores tienen la misma potencia, la batería disponible si se sale a la hora $T\ge h$ es $\min\{t,\,b+(T-h)/r\}$.
+
+Una etiqueta $A$ domina a otra $B$, con los mismos clientes y en el mismo vértice, si no ha recorrido más, usa un subconjunto de sus cargadores, puede salir igual de pronto o antes y tiene al menos la misma batería a cualquier hora. Para esto último basta con que $h_A\le h_B$, $b_A\ge b_B$ y $t_A\ge t_B$. Cualquier forma de terminar $B$ termina también $A$ con la misma distancia o menos y sin más cargadores, así que descartar $B$ no pierde el óptimo.
+
+Para no enumerar rutas demasiado largas usamos una cota. En una solución de longitud total $U$, cada ruta mide como mucho $U$ menos lo mínimo que necesitan las demás para cubrir al resto de clientes. Ese mínimo se calcula con la capacidad y el algoritmo de Held y Karp, sin batería ni ventanas, así que es una cota inferior válida. Si la mejor combinación no supera $U$, es óptima; si la supera, se aumenta $U$ y se repite.
+
+\subsection{Cuánto vale elegir dónde cargar}
+
+La tabla~\ref{tab:madrid} recoge la distancia óptima según la autonomía y el número de cargadores. La mejor solución sin límite de batería ni horarios mide 324,98 km, así que ninguna red de cargadores puede bajar de ahí.
+
+\begin{table}[!htb]
+\centering\small
+\caption[Distancia óptima en el caso de Madrid]{Distancia óptima (km) en el caso de Madrid según la autonomía y el número máximo de cargadores $O^{UB}$, con recarga parcial. El guion indica que no hay solución. Con solo estaciones y $O^{UB}=3$ se tienen las tres, que es el modelo de estaciones fijas. Elaborada por el autor.}\label{tab:madrid}
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+ & \multicolumn{3}{c}{\textbf{Cargadores solo en estaciones}} & \multicolumn{3}{c}{\textbf{En estaciones o en clientes}} \\
+\cmidrule(lr){2-4}\cmidrule(l){5-7}
+\textbf{Autonomía} & 1 & 2 & 3 & 1 & 2 & 3 \\
+\midrule
+70 km & -- & -- & 349,19 & -- & 354,50 & 324,98 \\
+80 km & 441,93 & 353,09 & 346,64 & 432,57 & 340,72 & 324,98 \\
+100 km & 353,52 & 325,18 & 325,18 & 334,44 & 324,98 & 324,98 \\
+120 km & 325,11 & 325,11 & 325,11 & 324,98 & 324,98 & 324,98 \\
+160 km & 324,98 & 324,98 & 324,98 & 324,98 & 324,98 & 324,98 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Con 80 km de autonomía y tres cargadores, poder ponerlos en clientes baja la distancia de 346,64 a 324,98 km, un 6,2~\%. Son las rutas de la figura~\ref{fig:madrid}. Con las estaciones fijas, las tres furgonetas se desvían para cargar. Con los cargadores en Alcalá, Getafe y Collado Villalba cargan mientras entregan, y la flota recorre lo mismo que si la batería no tuviera límite. En los 15 minutos de una entrega caben 10 kWh, unos 40 km. En Alcalá y en Getafe basta con unos 6 y 4 kWh, así que la carga no añade tiempo. En Collado Villalba hacen falta 11,4 kWh y la parada se alarga dos minutos.
+
+Con 100 km, en cambio, las estaciones de Las Rozas y San Sebastián de los Reyes están casi en el camino, y elegir otros sitios ahorra solo 200 metros. La elección pesa más si hay un único cargador. Los mejores sitios son entonces Tres Cantos, Colmenar Viejo y Collado Villalba, que empatan con 334,44 km frente a los 353,52 de la mejor estación, un 5,4~\% menos. Con 120 km basta un cargador en la ruta más larga, la de Collado Villalba, y con 160 no hace falta ninguno. La recarga parcial apenas influye: con las estaciones fijas ahorra 1,2 km con 80 km de autonomía y nada en los demás casos.
+
+
+\begin{figure}[!htb]
+\centering
+\includegraphics[width=0.88\textwidth]{figuras/madrid_rutas.pdf}
+\caption[Rutas óptimas del caso de Madrid con 80 km de autonomía]{Rutas óptimas del caso de Madrid con 80 km de autonomía: con las tres estaciones fijas (izquierda) y eligiendo dónde poner tres cargadores (derecha). En verde, los puntos donde se carga. Los triángulos son las estaciones. Figura elaborada por el autor con datos de OpenStreetMap.}
+\label{fig:madrid}
+\end{figure}
+
+\subsection{Cuántos cargadores compensan}
+
+Con los costes del objetivo (5), un cargador cuesta 2,47~€ al día y un kilómetro 0,0508~€. Un cargador más solo compensa si ahorra al menos 48,6 km diarios. Un cuarto vehículo no compensa nunca, porque sus 53,32~€ superan todo lo que la flota gasta en kilómetros y cargadores.
+
+El óptimo del objetivo (5) sale entonces de comparar las columnas de la tabla~\ref{tab:madrid}: dos cargadores con 70 u 80 km de autonomía (182,91 y 182,21~€ al día), uno con 100 o 120 (179,42 y 178,94~€) y ninguno con 160 (176,47~€). Con 80 km, el tercer cargador ahorra 15,7 km y no se paga, aunque dé la menor distancia. Casi el 90~\% del coste son las furgonetas, así que las diferencias entre redes son de pocos euros al día.
+
+\subsection{Sensibilidad a los supuestos}\label{sec:sensibilidad}
+
+Repetimos las cifras principales con factores de rodeo de 1,15 y 1,35, con velocidades de 40 y 60 km/h y con el coste del cargador a la mitad y al doble. El supuesto que más pesa es el rodeo (tabla~\ref{tab:sensibilidad}).
+
+\begin{table}[!htb]
+\centering\small
+\setlength{\tabcolsep}{3.5pt}
+\caption[Sensibilidad del caso de Madrid al factor de rodeo]{Sensibilidad del caso de Madrid al factor de rodeo: distancia óptima (km) con los cargadores solo en estaciones (Est.) y en estaciones o clientes (Libre), y ahorro (\%). Elaborada por el autor.}\label{tab:sensibilidad}
+\begin{tabular}{@{}lccccccccc@{}}
+\toprule
+ & \multicolumn{3}{c}{\textbf{Rodeo 1,15}} & \multicolumn{3}{c}{\textbf{Rodeo 1,25}} & \multicolumn{3}{c}{\textbf{Rodeo 1,35}} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(l){8-10}
+ & Est. & Libre & \% & Est. & Libre & \% & Est. & Libre & \% \\
+\midrule
+80 km, tres cargadores & 306,06 & 298,97 & 2,3 & 346,64 & 324,98 & 6,2 & 377,12 & 350,97 & 6,9 \\
+100 km, tres cargadores & 299,09 & 298,97 & 0,0 & 325,18 & 324,98 & 0,1 & 358,62 & 350,97 & 2,1 \\
+100 km, un cargador & 299,09 & 298,97 & 0,0 & 353,52 & 334,44 & 5,4 & 403,09 & 400,47 & 0,6 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Con 80 km de autonomía, tres cargadores bien situados igualan la distancia sin límite de batería con los tres factores. Con 100 km, la ventaja de situar un único cargador fuera de las estaciones aparece con el rodeo de 1,25 y casi desaparece con los otros dos.
+
+La velocidad apenas influye: a 40 km/h las estaciones fijas recorren 1,2 km más con 80 km de autonomía, y lo demás no cambia. En cuanto al coste, con 80 km el óptimo pasa de dos cargadores a uno si el cargador cuesta el doble, y con un rodeo de 1,35 pasa a tres si cuesta la mitad.
+
+En general, elegir dónde cargar ahorra más cuanto más justa va la batería. Las cifras concretas son orientativas, sobre todo las de 100 km y la de un único cargador.
+
+\subsection{Qué pasa en otros días}\label{sec:dias}
+
+El modelo elige los cargadores mirando un solo día, pero un cargador se queda donde está durante años. Además, ese día no basta para decidir: con 80 km de autonomía hay ocho redes de tres cargadores que empatan en 324,98 km, y con 100 km hay 16 de dos. Para compararlas, dejamos fija cada red y calculamos las rutas óptimas de días simulados. En cada uno cambian las demandas, hasta un 20~\% arriba o abajo mientras quepan en tres furgonetas, y cinco clientes al azar tienen una franja de entrega de cuatro horas.
+
+Para no elegir y evaluar con los mismos datos, elegimos la red con 100 días y la evaluamos con otros 200 distintos. Los intervalos son de confianza al 95~\% para la media de las diferencias diarias, emparejadas por día. La tabla~\ref{tab:dias} resume los resultados.
+
+\begin{table}[!htb]
+\centering\small
+\caption[Redes elegidas con 100 días y evaluadas con otros 200]{Redes elegidas con 100 días y evaluadas con otros 200, frente a las tres estaciones fijas. Un ahorro negativo indica que la red recorre más. Elaborada por el autor.}\label{tab:dias}
+\begin{tabularx}{\textwidth}{@{}L{0.36\textwidth} Y Y@{}}
+\toprule
+ & \textbf{80 km de autonomía} & \textbf{100 km de autonomía} \\
+\midrule
+Red elegida & Getafe, Collado Villalba y Algete & Arganda del Rey y Collado Villalba \\
+Ahorro medio (IC 95~\%) & 4,36~\% (4,04 a 4,69) & 0,29~\% (0,02 a 0,56) \\
+Días en que recorre menos & 192 de 200 & 180 de 200 \\
+Peor día & 2,3~\% más & 8,5~\% más \\
+Ahorro medio de las redes empatadas & de 3,01 a 4,36~\% (8 redes) & de $-1{,}35$ a 0,29~\% (16 redes) \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Con 80 km de autonomía, las ocho redes mejoran a las estaciones fijas y todos los intervalos quedan por encima de cero, aunque alguna recorre un 13,1~\% más en su peor día. La elegida supera a seis de las otras siete por 1,3 a 5,1 km diarios (prueba $t$ pareada con corrección de Holm, $p<0{,}01$). Frente a la segunda, la de Móstoles, Collado Villalba y Algete, la diferencia es de 0,57 km, con un intervalo de $-0{,}02$ a $1{,}16$, y no es concluyente.
+
+Con 100 km, la red elegida es la única con un intervalo por encima de cero, y no se distingue de las tres siguientes. En ambos casos el orden de las redes se mantiene entre la selección y la evaluación (correlación de Spearman de 0,95). Simular varios días sirve para descartar las redes claramente peores, pero no para distinguir entre las mejores.
+
+% ----------------------------------------------------------------------
+\section{Discusión crítica}
+
+\subsection{Qué muestran los resultados}
+
+El mensaje principal del artículo es que decidir dónde cargar importa más que cuánto cargar. Se cumple en 34 de sus 36 instancias y en nuestros dos casos. El tamaño del ahorro, en cambio, depende mucho de los datos: un 15,6~\% en el ejemplo pequeño, un 6,2~\% en Madrid con 80 km de autonomía y casi nada con 100.
+
+A una empresa que electrifica su flota le interesa, por tanto, estudiar dónde instalar cargadores propios, sobre todo en clientes donde sus vehículos ya paran. Como la red óptima cambia con el peso de vehículos, estaciones y distancia, conviene usar el modelo para comparar varios escenarios.
+
+\subsection{Limitaciones del modelo}
+
+Cada supuesto simplificador ha dado lugar a una línea de investigación posterior (capítulo~\ref{sec:literatura}). La carga lineal sobrestima la velocidad de las cargas largas \citep{MontoyaEtAl2017}, y la ausencia de colas es optimista si varios vehículos comparten cargador \citep{KeskinLaporteCatay2019}. Los datos se suponen conocidos, y nuestros días simulados muestran la consecuencia: redes que el modelo da por iguales rinden distinto cuando cambian los pedidos \citep[véase la versión robusta de][]{SchifferWalther2018Robust}. La velocidad es constante, la flota homogénea y el artículo no dice cuántas copias usa.
+
+A esto se suman los detalles de la formulación del apartado~\ref{sec:comentarios}: en nuestro ejemplo, por la estimación pesimista de la batería, el solucionador anotó una recarga de 20 kWh donde solo cabían 13,87; la ruta es válida, pero ese $w_i$ no es la carga real.
+
+\subsection{Limitaciones de los experimentos}
+
+Con 15 clientes, casi ninguna instancia se resuelve hasta el óptimo en dos horas, y una flota real tiene cientos de clientes.
+
+Además, todos los vértices se consideran candidatos a cargador. Instalar un cargador en un cliente exige su acuerdo, un coste y un espacio, y el modelo no lo distingue de una estación.
+
+La limitación que más afecta a la interpretación viene del propio diseño. Al pasar de los modelos con estaciones fijas a los modelos con localización cambian dos cosas a la vez, la posibilidad de elegir dónde poner los cargadores y la de cargar en clientes. El artículo atribuye la mejora sobre todo a lo segundo. Si, como indican sus figuras, $O^{UB}$ es el número de estaciones de la instancia, el modelo con localización restringido a las estaciones puede instalarlas todas y coincide con el de estaciones fijas, de modo que esa atribución es cierta por construcción y no una medición.
+
+Lo mismo ocurre en nuestro ejemplo y en Madrid con tres cargadores, donde el 6,2~\% mide lo que aporta añadir los clientes como candidatos. Con menos cargadores que estaciones, elegir entre estaciones sirve para ahorrar cargadores, y añadir los clientes sigue bajando la distancia (un 3,5~\% con 80 km y dos cargadores, un 5,4~\% con 100 km y uno). Medir aparte el valor de elegir la ubicación exigiría más estaciones candidatas que cargadores. A esto se suma que la columna de estaciones de la tabla~7 no mide lo mismo en los dos tipos de modelo (apartado~\ref{sec:parcial-loc}).
+
+Por último, las instancias derivan de las de Solomon, pensadas para rutas con ventanas y no para redes de carga reales. El caso de Madrid corrige esto solo en parte: las ubicaciones son reales, pero las distancias son aproximadas y la demanda y los horarios son supuestos.
+
+\subsection{Posibles mejoras}
+
+Lo primero que añadiríamos son experimentos con más estaciones candidatas que cargadores, para poder medir lo que vale elegir la ubicación. También habría que elegir la red con varios días, distinguir el coste de un cargador en un cliente y en una estación, y usar heurísticas para llegar al tamaño real. Lo retomamos en el capítulo~\ref{sec:conclusiones}.

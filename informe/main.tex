@@ -1,0 +1,121 @@
+% Entrega final del proyecto de Optimización en Redes.
+% Rubén Elices Rodríguez (NP 154381).
+% Compila con pdfLaTeX + BibTeX (lo que usa Overleaf por defecto). Cada apartado está en secciones/.
+
+\documentclass[11pt,a4paper,oneside]{report}
+
+% ---------- Idioma y tipografía ----------
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english,spanish,es-nodecimaldot,es-tabla,es-noshorthands]{babel}
+\usepackage{amsmath}
+\usepackage{newtxtext,newtxmath}   % Times, como los informes anteriores
+\usepackage{microtype}
+
+% ---------- Página ----------
+\usepackage[a4paper,top=27mm,bottom=26mm,left=25mm,right=25mm,headsep=8mm,footskip=12mm,headheight=14pt]{geometry}
+\usepackage{fancyhdr}
+\fancypagestyle{normal}{\fancyhf{}\fancyhead[L]{\small\nouppercase{\leftmark}}\fancyfoot[L]{\small Optimización en Redes · Proyecto final}\fancyfoot[R]{\small\thepage}\renewcommand{\headrulewidth}{0.3pt}}
+\fancypagestyle{plain}{\fancyhf{}\fancyfoot[L]{\small Optimización en Redes · Proyecto final}\fancyfoot[R]{\small\thepage}\renewcommand{\headrulewidth}{0pt}}
+\pagestyle{normal}
+\renewcommand{\chaptermark}[1]{\markboth{\thechapter. #1}{}}
+
+% ---------- Tablas, figuras y enlaces ----------
+\usepackage{array,booktabs,xltabular,multirow}
+\usepackage{graphicx}
+\usepackage[font=small,labelfont=bf]{caption}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,shapes.geometric,positioning}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Dónde cargar la flota: análisis del modelo ELRP-TWPR},pdfauthor={Rubén Elices Rodríguez}}
+\urlstyle{same}
+
+% ---------- Bibliografía en formato APA ----------
+\usepackage[natbibapa]{apacite}
+% Ajustes al español de APA. Van en \AtBeginDocument porque babel redefine estos textos al empezar
+% el documento (sin esto saldría "y cols." en lugar de "et al." y una coma antes de la "y").
+\AtBeginDocument{%
+  \renewcommand{\BBAA}{y}%
+  \renewcommand{\BBAB}{y}%
+  \renewcommand{\BAnd}{y}%
+  \renewcommand{\BCBT}{}%
+  \renewcommand{\BCBL}{}%
+  \renewcommand{\BOthers}[1]{et al.\hbox{}}%
+  \renewcommand{\BOthersPeriod}[1]{et al.\hbox{}}%
+  \renewcommand{\BRetrievedFrom}{Recuperado de\ }%
+  \renewcommand{\BIn}{En}%
+}
+
+% ---------- Títulos ----------
+\usepackage{titlesec}
+\titleformat{\chapter}[hang]{\LARGE\bfseries}{\thechapter}{0.7em}{}
+\titleformat{\section}{\large\bfseries}{\thesection}{0.7em}{}
+\titleformat{\subsection}{\normalsize\bfseries}{\thesubsection}{0.7em}{}
+\titlespacing*{\chapter}{0pt}{0pt}{1.2em}
+\titlespacing*{\section}{0pt}{1.3em}{0.5em}
+\titlespacing*{\subsection}{0pt}{1em}{0.35em}
+\usepackage{needspace}
+\usepackage{setspace}
+\setstretch{1.08}
+% Índice: título sin el corte de página de cada lista y entradas compactas
+\usepackage[titles]{tocloft}
+\setlength{\cftbeforechapskip}{0.5em}
+\setlength{\cftfignumwidth}{2.6em}
+\setlength{\cfttabnumwidth}{2.6em}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.5em}
+\renewcommand{\arraystretch}{1.25}
+\setlength{\tabcolsep}{4pt}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcolumntype{C}[1]{>{\centering\arraybackslash}p{#1}}
+
+% ---------- Notación del artículo ----------
+\newcommand{\Vc}{\mathcal{V}}
+\newcommand{\Cc}{\mathcal{C}}
+\newcommand{\Rc}{\mathcal{R}}
+\newcommand{\Sc}{\mathcal{S}}
+\newcommand{\Ac}{\mathcal{A}}
+
+\begin{document}
+
+\input{portada}
+
+\pagenumbering{roman}
+\input{secciones/00_resumen}
+
+\setcounter{tocdepth}{2}
+{\setlength{\parskip}{0pt}\tableofcontents}
+
+\clearpage
+{\setlength{\parskip}{0pt}
+\listoffigures
+\addcontentsline{toc}{chapter}{\listfigurename}
+\vspace{1.5em}
+\begingroup\let\clearpage\relax\let\cleardoublepage\relax
+\listoftables
+\addcontentsline{toc}{chapter}{\listtablename}
+\endgroup}
+
+\clearpage
+\pagenumbering{arabic}
+\input{secciones/01_introduccion}
+\input{secciones/02_literatura}
+\input{secciones/03_formulacion}
+\input{secciones/04_resultados}
+\input{secciones/05_conclusiones}
+
+% ---------- Bibliografía, en página aparte ----------
+\clearpage
+\renewcommand{\bibsection}{\chapter*{Bibliografía}\addcontentsline{toc}{chapter}{Bibliografía}\markboth{Bibliografía}{}}
+\bibliographystyle{apacite}
+\bibliography{referencias}
+
+\appendix
+\titleformat{\chapter}[hang]{\LARGE\bfseries}{Anexo \thechapter}{0.7em}{}
+\input{secciones/06_anexo}
+
+\end{document}

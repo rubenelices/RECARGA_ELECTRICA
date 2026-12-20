@@ -1,0 +1,70 @@
+% ======================================================================
+\chapter{Revisión de la literatura}\label{sec:literatura}
+% ======================================================================
+
+El problema que estudian Schiffer y Walther está en el cruce de varias líneas de investigación que hasta 2017 avanzaban por separado. Los propios autores organizan los trabajos previos en cuatro: los caminos más cortos para vehículos eléctricos, las rutas de flotas eléctricas, la localización de estaciones de recarga y los problemas de localización y rutas. Seguimos ese mismo orden y terminamos con la aportación del artículo y lo que se ha publicado a partir de él.
+
+% ----------------------------------------------------------------------
+\section{Rutas para vehículos eléctricos}
+
+La línea más antigua trata el vehículo eléctrico de forma aislada: busca el camino que gasta menos energía entre dos puntos. \citet{ArtmeierEtAl2010} plantean este problema de camino más corto con una particularidad, los arcos de peso negativo que aparecen cuando el vehículo recupera energía al frenar o bajar una pendiente. Son modelos de un solo vehículo y un solo trayecto, sin clientes ni horarios.
+
+El salto a las flotas de reparto llega con el problema de rutas de vehículos eléctricos (EVRP). \citet{ErdoganMillerHooks2012} proponen el problema de rutas verde, la primera formulación en la que las estaciones de repostaje son vértices explícitos del grafo que las rutas pueden visitar. Muestran que la factibilidad de las rutas depende mucho de dónde estén esas estaciones, aunque las toman como dadas. \citet{ConradFigliozzi2011} estudian el caso contrario: los vehículos solo pueden cargar en los clientes, con un tiempo de carga fijo, y no hay estaciones específicas.
+
+La formulación de referencia es la de \citet{SchneiderStengerGoeke2014}, que añaden ventanas temporales, capacidad de carga y un tiempo de recarga que depende de la energía que falta. La recarga es siempre completa y las estaciones están fijadas de antemano. Sus instancias, construidas a partir de las de \citet{Solomon1987}, son las que usan Schiffer y Walther en sus experimentos. A partir de ahí la literatura relaja la recarga completa. \citet{FelipeEtAl2014} son los primeros en permitir la recarga parcial, aunque sin ventanas temporales. \citet{KeskinCatay2016} la incorporan al problema con ventanas y la resuelven con una búsqueda en entornos grandes adaptativa, y \citet{DesaulniersEtAl2016} proponen algoritmos exactos de ramificación, precio y corte para las variantes con recarga completa y parcial. Otros trabajos amplían la flota: \citet{HiermannEtAl2016} deciden el tamaño y la composición de una flota eléctrica heterogénea, y \citet{GoekeSchneider2015} combinan vehículos eléctricos y de combustión. En todos ellos la red de estaciones es un dato.
+
+% ----------------------------------------------------------------------
+\section{Localización de estaciones de recarga}
+
+La segunda línea hace lo contrario: decide dónde poner las estaciones, pero sin diseñar rutas. Los modelos por vértices (cobertura, $p$-mediana o $p$-centro) estiman antes una demanda de recarga en cada punto y eligen las ubicaciones que mejor la atienden. Los modelos por flujos, que parten del modelo de captura de flujos de \citet{Hodgson1990}, representan la demanda como trayectos entre un origen y un destino. \citet{KubyLim2005} lo adaptan a vehículos con autonomía limitada: un trayecto solo queda cubierto si hay estaciones suficientes a lo largo del camino para recorrerlo entero. Son modelos más cercanos a nuestro problema, pero los trayectos se conocen de antemano y no dependen de dónde se instalen las estaciones. Esta línea ha seguido creciendo después de 2017: \citet{KinayGzaraAlumur2021} cubren todos los viajes de una red permitiendo que se desvíen del camino más corto y eligiendo para cada uno la ruta que menos recarga necesita, aunque siguen pensando en viajes de larga distancia y no en reparto con clientes y horarios.
+
+% ----------------------------------------------------------------------
+\section{Localización y rutas}
+
+La tercera línea, el problema de localización y rutas (LRP), sí decide a la vez las instalaciones y las rutas \citep{ProdhonPrins2014,DrexlSchneider2015}. En su versión clásica, las instalaciones que se localizan son depósitos: los puntos de donde salen y adonde vuelven los vehículos. El único LRP eléctrico anterior a Schiffer y Walther es el de \citet{YangSun2015}, que decide dónde poner estaciones de intercambio de baterías y diseña las rutas a la vez. Como se cambia la batería entera, no hay recarga parcial ni tiempos de carga, y tampoco considera ventanas temporales ni la posibilidad de cargar en los clientes.
+
+% ----------------------------------------------------------------------
+\section{La aportación de Schiffer y Walther}
+
+Ninguna formulación anterior reunía todas las características del ELRP-TWPR (tabla~\ref{tab:literatura}). La recarga parcial aparece en tres de ellos y la carga en clientes solo en uno, el de Conrad y Figliozzi, que a cambio no tiene estaciones. La decisión de localización solo la toma Yang y Sun, con una tecnología distinta y sin ventanas temporales.
+
+{\footnotesize
+\begin{xltabular}{\textwidth}{@{}Y *{7}{C{0.088\textwidth}}@{}}
+\caption[Características de las formulaciones previas]{Características de las formulaciones previas. Elaborada por el autor a partir de \citet[tabla 2]{SchifferWalther2017}.}\label{tab:literatura}\\
+\toprule
+\textbf{Trabajo} & \textbf{Recarga parcial} & \textbf{Carga en clientes} & \textbf{Estaciones en ruta} & \textbf{Tiempo según energía} & \textbf{Elige dónde cargar} & \textbf{Ventanas} & \textbf{Capacidad} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Trabajo} & \textbf{Recarga parcial} & \textbf{Carga en clientes} & \textbf{Estaciones en ruta} & \textbf{Tiempo según energía} & \textbf{Elige dónde cargar} & \textbf{Ventanas} & \textbf{Capacidad} \\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot
+\citet{ConradFigliozzi2011} & & Sí & & & & Sí & Sí \\
+\citet{ErdoganMillerHooks2012} & & & Sí & & & & \\
+\citet{SchneiderStengerGoeke2014} & & & Sí & Sí & & Sí & Sí \\
+\citet{FelipeEtAl2014} & Sí & & Sí & Sí & & & Sí \\
+\citet{YangSun2015} & & & Sí & & Sí & & Sí \\
+\citet{HiermannEtAl2016} & & & Sí & Sí & & Sí & Sí \\
+\citet{DesaulniersEtAl2016} & Sí & & Sí & Sí & & Sí & Sí \\
+\citet{KeskinCatay2016} & Sí & & Sí & Sí & & Sí & \\
+\midrule
+\textbf{\citet{SchifferWalther2017}} & \textbf{Sí} & \textbf{Sí} & \textbf{Sí} & \textbf{Sí} & \textbf{Sí} & \textbf{Sí} & \textbf{Sí} \\
+\end{xltabular}
+}
+
+El artículo junta todas estas piezas en un único modelo. El ELRP-TWPR decide dónde instalar los cargadores al mismo tiempo que diseña las rutas, respeta las ventanas temporales y la capacidad de los vehículos y admite todas las formas de cargar: en estaciones o en clientes, de forma completa o parcial, con un tiempo que depende de la energía cargada. Además, el problema que localiza es distinto del LRP clásico: las instalaciones son paradas intermedias que las rutas atraviesan, y una misma ruta puede usar varias. A esto el artículo añade una formulación reforzada con cotas de vehículos y estaciones, la comparación con versiones recortadas del modelo para medir lo que aporta cada novedad y el análisis de cinco funciones objetivo, para ver cómo cambia la red según lo que pese más.
+
+% ----------------------------------------------------------------------
+\section{Desarrollos posteriores}
+
+Tres revisiones permiten seguir lo publicado después: \citet{SchifferEtAl2019} ordenan los problemas de rutas y de localización y rutas con paradas intermedias, la familia del ELRP-TWPR, y \citet{ErdelicCaric2019} y \citet{KucukogluEtAl2021} revisan las variantes del problema de rutas eléctricas. La mayoría de los trabajos posteriores relaja alguno de los supuestos con los que el ELRP-TWPR simplifica el problema: tamaño pequeño, carga lineal, ausencia de colas y datos ciertos.
+
+El tamaño es el más limitante para un caso real, porque la formulación compacta solo llega a unos 15 clientes. Los mismos autores desarrollaron una heurística de búsqueda en entornos grandes adaptativa para la localización y rutas con paradas intermedias, que obtiene nuevas mejores soluciones conocidas para el ELRP-TWPR \citep{SchifferWalther2018ALNS}. En el problema de rutas sin localización, los métodos exactos más recientes generan rutas con algoritmos de etiquetas dentro de esquemas de ramificación, precio y corte \citep{DumanTasCatay2022}, la misma descomposición en rutas que usamos en el apartado~\ref{sec:madrid}.
+
+Sobre la recarga, \citet{MontoyaEtAl2017} sustituyen el tiempo de carga lineal por una función no lineal, porque la potencia baja a medida que la batería se llena. \citet{FrogerEtAl2019} mejoran las formulaciones de ese problema y proponen un modelo basado en caminos que evita replicar los vértices de las estaciones, una de las dificultades del ELRP-TWPR. \citet{LamDesaulniersStuckey2022} modelan la energía recargada como una función lineal a trozos del tiempo de carga y limitan cuántos vehículos pueden cargar a la vez en cada estación, y \citet{NafstadEtAl2025} admiten cargadores de distintas tecnologías, algo que el ELRP-TWPR, con una única tasa de recarga, no contempla. \citet{KeskinLaporteCatay2019} eliminan el supuesto de que no hay colas y modelan tiempos de espera en las estaciones que dependen de la hora: la espera llega a encarecer las soluciones entre un 1~\% y un 26~\%.
+
+Para tratar la incertidumbre, \citet{SchifferWalther2018Robust} formulan una versión robusta del problema en la que la demanda, las ventanas y la ubicación de los clientes no se conocen con certeza. Los cargadores se fijan antes y las rutas se adaptan a cada escenario.
+
+También hay aplicaciones a casos reales. \citet{SchifferEtAl2021} integran el diseño de la red y las rutas en un horizonte de varios periodos, con flotas mixtas y degradación de la batería, y lo aplican a la red de distribución de una cadena de supermercados. Concluyen que, en ciertos casos, electrificar una flota de media distancia ya es factible y rentable.

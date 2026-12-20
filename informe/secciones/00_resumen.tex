@@ -1,0 +1,29 @@
+\chapter*{Resumen}
+\addcontentsline{toc}{chapter}{Resumen}
+\markboth{Resumen}{Resumen}
+
+Una empresa que electrifica su flota de reparto tiene que decidir a la vez dónde instalar los cargadores y qué rutas hacen sus vehículos, porque cada decisión condiciona a la otra. Este trabajo analiza el modelo con el que \citet{SchifferWalther2017} abordan ese problema, el ELRP-TWPR: un programa lineal entero mixto que localiza estaciones de recarga y diseña rutas con ventanas temporales, capacidad de carga, recarga parcial y carga en clientes.
+
+Situamos el artículo en la literatura, explicamos cada conjunto, variable, objetivo y restricción del modelo, y discutimos sus resultados computacionales. Además, lo programamos en Python, lo verificamos de forma independiente y lo aplicamos a un ejemplo pequeño y a un caso con doce municipios de Madrid.
+
+Los resultados confirman que, en casi todas las instancias, decidir dónde cargar ahorra más distancia que la recarga parcial. Con el mismo número de cargadores, ese ahorro procede de poder instalarlos en clientes, donde se carga durante la entrega. Su tamaño depende mucho del caso: un 15,6~\% en el ejemplo, un 6,2~\% en Madrid con 80 km de autonomía y casi nada con 100. Con tan pocas estaciones candidatas, ni el artículo ni nuestros casos pueden medir aparte el valor de elegir entre estaciones.
+
+Con las instancias originales más pequeñas reproducimos las cifras publicadas y demostramos óptimas varias soluciones que el artículo dejó abiertas. También mostramos que una de las reducciones de su formulación reforzada puede excluir soluciones mejores.
+
+\medskip
+\textbf{Palabras clave:} localización y rutas, vehículos eléctricos, estaciones de recarga, recarga parcial, ventanas temporales, programación lineal entera mixta.
+
+\begin{otherlanguage}{english}
+\section*{Abstract}
+
+A company that electrifies its delivery fleet has to decide where to install chargers and which routes its vehicles follow at the same time, because each decision affects the other. This project analyses the model that \citet{SchifferWalther2017} propose for this problem, the ELRP-TWPR: a mixed-integer linear program that locates charging stations and designs routes with time windows, load capacity, partial recharging and charging at customers.
+
+We place the paper in the literature, explain every set, variable, objective and constraint, and discuss its computational results. We also implement the model in Python, verify it independently and apply it to a small example and to a case with twelve municipalities in Madrid.
+
+The results confirm that, in almost all instances, deciding where to charge saves more distance than partial recharging. For the same number of chargers, the saving comes from being able to install them at customers, where vehicles charge while they deliver. Its size depends heavily on the case: 15.6\,\% in the example, 6.2\,\% in Madrid with a range of 80 km, and almost nothing with 100 km. With so few candidate stations, neither the paper nor our cases can measure separately the value of choosing between stations.
+
+Using the smallest original instances, we reproduce the published figures and prove the optimality of several solutions that the paper left open. We also show that one of the reductions in its strengthened formulation can exclude better solutions.
+
+\medskip
+\textbf{Keywords:} location routing, electric vehicles, charging stations, partial recharging, time windows, mixed-integer linear programming.
+\end{otherlanguage}

@@ -1,0 +1,202 @@
+{
+ "nombre": "Caso de la Comunidad de Madrid (municipios reales; empresa, demandas y horarios supuestos)",
+ "unidades": "distancias en km con un factor de rodeo de 1,25; tiempos en minutos desde las 8:00; energía en kWh",
+ "fuente_coordenadas": "OpenStreetMap (Nominatim), 19 de diciembre de 2026, licencia ODbL",
+ "deposito_nombre": "Coslada",
+ "deposito_latlon": [
+  40.4238,
+  -3.55529
+ ],
+ "deposito": [
+  0,
+  0
+ ],
+ "horizonte": [
+  0,
+  480
+ ],
+ "velocidad_kmh": 50,
+ "consumo_kWh_km": 0.25,
+ "potencia_cargador_kW": 40,
+ "Q": 25,
+ "F": 100,
+ "N_UB": 3,
+ "O_UB": 3,
+ "costes": {
+  "vehiculo": 53.32,
+  "distancia": 0.0508,
+  "estacion": 2.47
+ },
+ "clientes": [
+  {
+   "id": "M1",
+   "nombre": "Alcalá de Henares",
+   "lat": 40.48195,
+   "lon": -3.36398,
+   "x": 20.27,
+   "y": 8.04,
+   "p": 30,
+   "s": 15,
+   "e": 0,
+   "l": 480
+  },
+  {
+   "id": "M2",
+   "nombre": "Getafe",
+   "lat": 40.30706,
+   "lon": -3.73318,
+   "x": -18.84,
+   "y": -16.13,
+   "p": 25,
+   "s": 15,
+   "e": 0,
+   "l": 480
+  },
+  {
+   "id": "M3",
+   "nombre": "Móstoles",
+   "lat": 40.32385,
+   "lon": -3.86492,
+   "x": -32.8,
+   "y": -13.81,
+   "p": 30,
+   "s": 15,
+   "e": 0,
+   "l": 210
+  },
+  {
+   "id": "M4",
+   "nombre": "Alcobendas",
+   "lat": 40.54001,
+   "lon": -3.63585,
+   "x": -8.53,
+   "y": 16.06,
+   "p": 25,
+   "s": 15,
+   "e": 0,
+   "l": 480
+  },
+  {
+   "id": "M5",
+   "nombre": "Pozuelo de Alarcón",
+   "lat": 40.43465,
+   "lon": -3.81483,
+   "x": -27.49,
+   "y": 1.5,
+   "p": 20,
+   "s": 15,
+   "e": 0,
+   "l": 240
+  },
+  {
+   "id": "M6",
+   "nombre": "Arganda del Rey",
+   "lat": 40.30079,
+   "lon": -3.43816,
+   "x": 12.41,
+   "y": -17.0,
+   "p": 30,
+   "s": 15,
+   "e": 120,
+   "l": 480
+  },
+  {
+   "id": "M7",
+   "nombre": "Tres Cantos",
+   "lat": 40.60124,
+   "lon": -3.70385,
+   "x": -15.74,
+   "y": 24.52,
+   "p": 20,
+   "s": 15,
+   "e": 0,
+   "l": 480
+  },
+  {
+   "id": "M8",
+   "nombre": "Collado Villalba",
+   "lat": 40.64835,
+   "lon": -3.98198,
+   "x": -45.2,
+   "y": 31.04,
+   "p": 25,
+   "s": 15,
+   "e": 60,
+   "l": 300
+  },
+  {
+   "id": "M9",
+   "nombre": "Parla",
+   "lat": 40.2374,
+   "lon": -3.77189,
+   "x": -22.94,
+   "y": -25.76,
+   "p": 25,
+   "s": 15,
+   "e": 0,
+   "l": 480
+  },
+  {
+   "id": "M10",
+   "nombre": "Colmenar Viejo",
+   "lat": 40.66206,
+   "lon": -3.74921,
+   "x": -20.54,
+   "y": 32.93,
+   "p": 20,
+   "s": 15,
+   "e": 0,
+   "l": 480
+  },
+  {
+   "id": "M11",
+   "nombre": "Boadilla del Monte",
+   "lat": 40.40535,
+   "lon": -3.87647,
+   "x": -34.02,
+   "y": -2.55,
+   "p": 20,
+   "s": 15,
+   "e": 180,
+   "l": 480
+  },
+  {
+   "id": "M12",
+   "nombre": "Algete",
+   "lat": 40.59613,
+   "lon": -3.49745,
+   "x": 6.13,
+   "y": 23.82,
+   "p": 15,
+   "s": 15,
+   "e": 0,
+   "l": 150
+  }
+ ],
+ "estaciones": [
+  {
+   "id": "E1",
+   "nombre": "Las Rozas",
+   "lat": 40.49331,
+   "lon": -3.87584,
+   "x": -33.96,
+   "y": 9.61
+  },
+  {
+   "id": "E2",
+   "nombre": "San Sebastián de los Reyes",
+   "lat": 40.54737,
+   "lon": -3.62606,
+   "x": -7.5,
+   "y": 17.08
+  },
+  {
+   "id": "E3",
+   "nombre": "Pinto",
+   "lat": 40.24099,
+   "lon": -3.70051,
+   "x": -15.38,
+   "y": -25.27
+  }
+ ]
+}
